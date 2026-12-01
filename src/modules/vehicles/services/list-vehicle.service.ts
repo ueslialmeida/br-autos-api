@@ -4,7 +4,7 @@ import {
   VehiclesRepository,
 } from '@modules/vehicles/repositories/vehicles.repository';
 import { Vehicle } from '@modules/vehicles/vehicles.schema';
-import { buildPaginationMeta, PaginatedResult } from '@shared/pagination';
+import { buildPaginationMeta, PaginatedResult } from '@shared/utils/pagination';
 
 export class ListVehicleService {
   constructor(private readonly repository: VehiclesRepository) {}

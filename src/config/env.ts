@@ -15,8 +15,10 @@ const envSchema = z.object({
   DATABASE_URL: z.url(''),
 
   // Secret and expiration for the JWT
-  JWT_SECRET: z.string().min(8, ''),
-  JWT_EXPIRES_IN: z.string().default('1d'),
+  JWT_SECRET: z
+    .string()
+    .min(32, 'JWT_SECRET deve ter pelo menos 32 caracteres para segurança adequada'),
+  JWT_EXPIRES_IN: z.string().min(1).default('1h'),
 });
 
 const _env = envSchema.safeParse(process.env);

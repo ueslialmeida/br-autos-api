@@ -1,6 +1,5 @@
+import { buildPaginationMeta, paginationQuerySchema } from '@shared/utils/pagination';
 import { ZodError } from 'zod';
-
-import { buildPaginationMeta, paginationQuerySchema } from './pagination';
 
 describe('paginationQuerySchema', () => {
   it('deve aplicar valores padrão quando page e limit não forem informados', () => {

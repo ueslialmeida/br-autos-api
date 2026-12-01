@@ -1,8 +1,10 @@
 import logger from '@config/logger';
-import { enginesRoutes } from '@modules/engines/engines.routes';
-import { manufacturersRoutes } from '@modules/manufacturers/manufacturers.routes';
-import { vehiclesRoutes } from '@modules/vehicles/vehicles.routes';
-import { errorHandler } from '@shared/http/middlewares/errorHandler';
+import { authRouter } from '@modules/auth/auth.routes';
+import { enginesRouter } from '@modules/engines/engines.routes';
+import { manufacturersRouter } from '@modules/manufacturers/manufacturers.routes';
+import { usersRouter } from '@modules/users/users.routes';
+import { vehiclesRouter } from '@modules/vehicles/vehicles.routes';
+import { errorHandler } from '@shared/http/middlewares/error-handler.middleware';
 import express from 'express';
 import helmet from 'helmet';
 import morgan from 'morgan';
@@ -16,9 +18,11 @@ app.use(express.urlencoded({ extended: true }));
 app.use(morgan('combined', { stream: { write: (message) => logger.info(message.trim()) } })); // HTTP request logging
 
 // API routes
-app.use('/manufacturers', manufacturersRoutes);
-app.use('/engines', enginesRoutes);
-app.use('/vehicles', vehiclesRoutes);
+app.use('/manufacturers', manufacturersRouter);
+app.use('/engines', enginesRouter);
+app.use('/vehicles', vehiclesRouter);
+app.use('/users', usersRouter);
+app.use('/auth', authRouter);
 
 // Default routes
 app.get('/', (req, res) => {
