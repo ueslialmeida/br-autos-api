@@ -4,7 +4,7 @@ import {
   EnginePaginationOptions,
   EnginesRepository,
 } from '@modules/engines/repositories/engines.repository';
-import { buildPaginationMeta, PaginatedResult } from '@shared/pagination';
+import { buildPaginationMeta, PaginatedResult } from '@shared/utils/pagination';
 
 export class ListEngineService {
   constructor(private readonly repository: EnginesRepository) {}

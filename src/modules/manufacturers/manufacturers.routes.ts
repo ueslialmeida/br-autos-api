@@ -6,6 +6,7 @@ import {
   ListManufacturerService,
   UpdateManufacturerService,
 } from '@modules/manufacturers/services/index';
+import { authMiddleware } from '@shared/http/middlewares/auth.middleware';
 import { Router } from 'express';
 
 import { ManufacturersController } from './manufacturers.controller';
@@ -29,13 +30,13 @@ const controller = new ManufacturersController(
   deleteManufacturerService,
 );
 
-const manufacturersRoutes = Router();
+const manufacturersRouter = Router();
 
-manufacturersRoutes.post('/', (req, res) => controller.create(req, res));
-manufacturersRoutes.get('/', (req, res) => controller.list(req, res));
-manufacturersRoutes.get('/:id', (req, res) => controller.getById(req, res));
-manufacturersRoutes.get('/name/:name', (req, res) => controller.getByName(req, res));
-manufacturersRoutes.patch('/:id', (req, res) => controller.update(req, res));
-manufacturersRoutes.delete('/:id', (req, res) => controller.delete(req, res));
+manufacturersRouter.post('/', authMiddleware, (req, res) => controller.create(req, res));
+manufacturersRouter.get('/', (req, res) => controller.list(req, res));
+manufacturersRouter.get('/:id', (req, res) => controller.getById(req, res));
+manufacturersRouter.get('/name/:name', (req, res) => controller.getByName(req, res));
+manufacturersRouter.patch('/:id', authMiddleware, (req, res) => controller.update(req, res));
+manufacturersRouter.delete('/:id', authMiddleware, (req, res) => controller.delete(req, res));
 
-export { manufacturersRoutes };
+export { manufacturersRouter };

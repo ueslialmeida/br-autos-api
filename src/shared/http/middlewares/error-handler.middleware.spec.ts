@@ -1,6 +1,6 @@
 import logger from '@config/logger';
 import { AppError, ConflictError, NotFoundError } from '@shared/errors/AppError';
-import { errorHandler } from '@shared/http/middlewares/errorHandler';
+import { errorHandler } from '@shared/http/middlewares/error-handler.middleware';
 import type { NextFunction, Request, Response } from 'express';
 import { z } from 'zod';
 

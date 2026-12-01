@@ -1,3 +1,4 @@
+import { authMiddleware } from '@shared/http/middlewares/auth.middleware';
 import { Router } from 'express';
 
 import { VehiclesRepository } from './repositories/vehicles.repository';
@@ -32,14 +33,14 @@ const controller = new VehiclesController(
   deleteVehicleService,
 );
 
-const vehiclesRoutes = Router();
+const vehiclesRouter = Router();
 
-vehiclesRoutes.post('/', (req, res) => controller.create(req, res));
-vehiclesRoutes.get('/', (req, res) => controller.list(req, res)); // Atende /vehicles e /vehicles?filtros...
-vehiclesRoutes.get('/:id', (req, res) => controller.getById(req, res));
-vehiclesRoutes.get('/manufacturer/id/:id', (req, res) => controller.getByManufacturerId(req, res));
-vehiclesRoutes.get('/engine/id/:id', (req, res) => controller.getByEngineId(req, res));
-vehiclesRoutes.patch('/:id', (req, res) => controller.update(req, res));
-vehiclesRoutes.delete('/:id', (req, res) => controller.delete(req, res));
+vehiclesRouter.post('/', authMiddleware, (req, res) => controller.create(req, res));
+vehiclesRouter.get('/', (req, res) => controller.list(req, res)); // Atende /vehicles e /vehicles?filtros...
+vehiclesRouter.get('/:id', (req, res) => controller.getById(req, res));
+vehiclesRouter.get('/manufacturer/id/:id', (req, res) => controller.getByManufacturerId(req, res));
+vehiclesRouter.get('/engine/id/:id', (req, res) => controller.getByEngineId(req, res));
+vehiclesRouter.patch('/:id', authMiddleware, (req, res) => controller.update(req, res));
+vehiclesRouter.delete('/:id', authMiddleware, (req, res) => controller.delete(req, res));
 
-export { vehiclesRoutes };
+export { vehiclesRouter };

@@ -24,3 +24,15 @@ export class ConflictError extends AppError {
     super(message, 409);
   }
 }
+
+export class LoginError extends AppError {
+  constructor(message = 'Credenciais inválidas') {
+    super(message, 401);
+  }
+}
+
+export class UnauthorizedError extends AppError {
+  constructor(message = 'Token não fornecido') {
+    super(message, 401);
+  }
+}

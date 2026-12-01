@@ -8,7 +8,7 @@ import {
   ListVehicleService,
   UpdateVehicleService,
 } from '@modules/vehicles/services/index';
-import { paginationQuerySchema } from '@shared/pagination';
+import { paginationQuerySchema } from '@shared/utils/pagination';
 import { Request, Response } from 'express';
 import { z } from 'zod';
 
