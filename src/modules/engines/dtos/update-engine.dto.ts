@@ -1,7 +1,6 @@
 import { z } from 'zod';
 
 export const updateEngineSchema = z.object({
-  id: z.uuid('O ID do motor deve ser um UUID válido'),
   code: z
     .string()
     .min(1, 'O código do motor deve ter pelo menos 1 caractere')
@@ -36,6 +35,7 @@ export const updateEngineSchema = z.object({
     .string()
     .min(1, 'O layout do motor deve ter pelo menos 1 caractere')
     .max(50, 'O layout do motor deve ter no máximo 50 caracteres'),
+  manufacturerId: z.uuid('O ID do fabricante deve ser um UUID válido'),
 });
 
 export type UpdateEngineDTO = z.infer<typeof updateEngineSchema>;

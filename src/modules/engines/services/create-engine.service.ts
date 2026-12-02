@@ -1,5 +1,5 @@
-import type { CreateEngineDTO } from '../dtos/create-engine.dto';
-import type { EnginesRepository } from '../repositories/engines.repository';
+import { CreateEngineDTO } from '@modules/engines/dtos/index';
+import { EnginesRepository } from '@modules/engines/repositories/engines.repository';
 
 export class CreateEngineService {
   constructor(private readonly repository: EnginesRepository) {}

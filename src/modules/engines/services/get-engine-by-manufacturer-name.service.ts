@@ -1,4 +1,4 @@
-import type { EnginesRepository } from '@modules/engines/repositories/engines.repository';
+import { EnginesRepository } from '@modules/engines/repositories/engines.repository';
 import { NotFoundError } from '@shared/errors/AppError';
 
 export class GetEngineByManufacturerNameService {

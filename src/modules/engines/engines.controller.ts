@@ -1,8 +1,4 @@
-import { paginationQuerySchema } from '@shared/utils/pagination';
-import { Request, Response } from 'express';
-import { z } from 'zod';
-
-import { CreateEngineDTO, UpdateEngineDTO } from './dtos/index';
+import { CreateEngineDTO, UpdateEngineDTO } from '@modules/engines/dtos/index';
 import {
   CreateEngineService,
   DeleteEngineService,
@@ -12,7 +8,10 @@ import {
   GetEngineByManufacturerNameService,
   ListEngineService,
   UpdateEngineService,
-} from './services/index';
+} from '@modules/engines/services/index';
+import { paginationQuerySchema } from '@shared/utils/pagination';
+import { Request, Response } from 'express';
+import { z } from 'zod';
 
 const idParamSchema = z.object({
   id: z.uuid().min(1, 'ID é obrigatório'),

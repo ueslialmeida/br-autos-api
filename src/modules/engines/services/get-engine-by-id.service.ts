@@ -1,6 +1,5 @@
+import { EnginesRepository } from '@modules/engines/repositories/engines.repository';
 import { NotFoundError } from '@shared/errors/AppError';
-
-import type { EnginesRepository } from '../repositories/engines.repository';
 
 export class GetEngineByIdService {
   constructor(private readonly repository: EnginesRepository) {}
