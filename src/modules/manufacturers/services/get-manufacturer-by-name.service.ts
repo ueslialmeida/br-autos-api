@@ -1,4 +1,4 @@
-import type { ManufacturersRepository } from '@modules/manufacturers/repositories/manufacturers.repository';
+import { ManufacturersRepository } from '@modules/manufacturers/repositories/manufacturers.repository';
 import { NotFoundError } from '@shared/errors/AppError';
 
 export class GetManufacturerByNameService {

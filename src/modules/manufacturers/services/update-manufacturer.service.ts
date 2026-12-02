@@ -1,7 +1,6 @@
+import { UpdateManufacturerDTO } from '@modules/manufacturers/dtos/index';
+import { ManufacturersRepository } from '@modules/manufacturers/repositories/manufacturers.repository';
 import { NotFoundError } from '@shared/errors/AppError';
-
-import type { UpdateManufacturerDTO } from '../dtos/update-manufacturer.dto';
-import type { ManufacturersRepository } from '../repositories/manufacturers.repository';
 
 export class UpdateManufacturerService {
   constructor(private readonly repository: ManufacturersRepository) {}

@@ -17,7 +17,7 @@ const idParamSchema = z.object({
 });
 
 // Schema completo para validar os query params possíveis na listagem
-const yearQuerySchema = z.coerce.number().int().min(1886).max(2100);
+const yearQuerySchema = z.coerce.number().int().min(1900).max(2100);
 
 const listVehiclesQuerySchema = paginationQuerySchema.extend({
   manufacturingPeriod: z

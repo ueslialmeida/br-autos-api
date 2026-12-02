@@ -45,9 +45,9 @@ describe('UpdateManufacturerService', () => {
 
     repository.findById.mockResolvedValue(null);
 
-    await expect(
-      service.execute('id-inexistente', { id: 'id-inexistente', name: 'Novo Nome' }),
-    ).rejects.toBeInstanceOf(NotFoundError);
+    await expect(service.execute('id-inexistente', { name: 'Novo Nome' })).rejects.toBeInstanceOf(
+      NotFoundError,
+    );
 
     expect(repository.findById).toHaveBeenCalledTimes(1);
     expect(repository.findById).toHaveBeenCalledWith('id-inexistente');

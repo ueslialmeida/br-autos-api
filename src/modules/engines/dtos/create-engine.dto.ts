@@ -35,7 +35,7 @@ export const createEngineSchema = z.object({
     .string()
     .min(1, 'O layout do motor deve ter pelo menos 1 caractere')
     .max(50, 'O layout do motor deve ter no máximo 50 caracteres'),
-  manufacturerId: z.string().uuid('O ID do fabricante deve ser um UUID válido'),
+  manufacturerId: z.uuid('O ID do fabricante deve ser um UUID válido'),
 });
 
 export type CreateEngineDTO = z.infer<typeof createEngineSchema>;

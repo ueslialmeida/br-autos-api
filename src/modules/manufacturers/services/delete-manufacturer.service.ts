@@ -1,6 +1,5 @@
+import { ManufacturersRepository } from '@modules/manufacturers/repositories/manufacturers.repository';
 import { NotFoundError } from '@shared/errors/AppError';
-
-import type { ManufacturersRepository } from '../repositories/manufacturers.repository';
 
 export class DeleteManufacturerService {
   constructor(private readonly repository: ManufacturersRepository) {}

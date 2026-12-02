@@ -1,7 +1,6 @@
+import type { UpdateEngineDTO } from '@modules/engines/dtos/index';
+import type { EnginesRepository } from '@modules/engines/repositories/engines.repository';
 import { NotFoundError } from '@shared/errors/AppError';
-
-import type { UpdateEngineDTO } from '../dtos/update-engine.dto';
-import type { EnginesRepository } from '../repositories/engines.repository';
 
 export class UpdateEngineService {
   constructor(private readonly repository: EnginesRepository) {}

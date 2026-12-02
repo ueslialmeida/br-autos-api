@@ -1,5 +1,5 @@
-import type { CreateVehicleDTO } from '@modules/vehicles/dtos/index';
-import type { VehiclesRepository } from '@modules/vehicles/repositories/vehicles.repository';
+import { CreateVehicleDTO } from '@modules/vehicles/dtos/index';
+import { VehiclesRepository } from '@modules/vehicles/repositories/vehicles.repository';
 
 export class CreateVehicleService {
   constructor(private readonly repository: VehiclesRepository) {}
