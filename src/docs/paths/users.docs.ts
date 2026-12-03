@@ -1,10 +1,6 @@
 import { bearerAuth, registry } from '@docs/registry';
 import { z } from 'zod';
 
-const idParamSchema = z.object({
-  id: z.uuid('ID inválido'),
-});
-
 // Schema espelhado sem z.preprocess para o gerador OpenAPI inferir string/email limpo
 const createUserDocBodySchema = z.object({
   name: z
@@ -24,7 +20,19 @@ const sampleUser = {
   name: 'Carlos Silva',
   email: 'carlos.silva@exemplo.com',
   createdAt: '2026-12-02T20:00:00.000Z',
+  updatedAt: '2026-12-02T20:00:00.000Z',
 };
+
+const sampleUsersList = [
+  sampleUser,
+  {
+    id: '880e8400-e29b-41d4-a716-446655440004',
+    name: 'Ana Souza',
+    email: 'ana.souza@exemplo.com',
+    createdAt: '2026-12-02T20:05:00.000Z',
+    updatedAt: '2026-12-02T20:05:00.000Z',
+  },
+];
 
 // POST /users
 registry.registerPath({
@@ -66,28 +74,25 @@ registry.registerPath({
   },
 });
 
-// GET /users/{id}
+// GET /users
 registry.registerPath({
   method: 'get',
-  path: '/users/{id}',
+  path: '/users',
   tags: ['Users'],
-  summary: 'Busca um usuário pelo ID',
-  request: {
-    params: idParamSchema,
-  },
+  summary: 'Lista todos os usuários',
+  security: [{ [bearerAuth.name]: [] }],
   responses: {
     200: {
-      description: 'Usuário encontrado',
+      description: 'Lista de usuários retornada com sucesso',
       content: {
         'application/json': {
           example: {
             status: 'success',
-            data: sampleUser,
+            data: sampleUsersList,
           },
         },
       },
     },
-    400: { description: 'ID inválido' },
-    404: { description: 'Usuário não encontrado' },
+    401: { description: 'Não autenticado (token JWT ausente ou inválido)' },
   },
 });

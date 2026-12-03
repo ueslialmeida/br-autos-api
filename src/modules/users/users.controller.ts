@@ -1,16 +1,11 @@
 import { CreateUserDTO } from '@modules/users/dtos/index';
-import { CreateUserService, GetUserByIdService } from '@modules/users/services/index';
+import { CreateUserService, ListUserService } from '@modules/users/services/index';
 import { Request, Response } from 'express';
-import { z } from 'zod';
-
-const idParamSchema = z.object({
-  id: z.uuid('ID inválido'),
-});
 
 export class UsersController {
   constructor(
     private readonly createUserService: CreateUserService,
-    private readonly getUserByIdService: GetUserByIdService,
+    private readonly listUserService: ListUserService,
   ) {}
 
   async create(req: Request, res: Response): Promise<void> {
@@ -23,13 +18,11 @@ export class UsersController {
     });
   }
 
-  async getById(req: Request, res: Response): Promise<void> {
-    const { id } = idParamSchema.parse(req.params);
-    const user = await this.getUserByIdService.execute(id);
-
+  async list(_req: Request, res: Response): Promise<void> {
+    const users = await this.listUserService.execute();
     res.status(200).json({
       status: 'success',
-      data: user,
+      data: users,
     });
   }
 }
