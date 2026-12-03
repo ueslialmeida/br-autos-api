@@ -1,14 +1,13 @@
-import { CreateUserService, GetUserByIdService } from '@modules/users/services/index';
-import { ConflictError, NotFoundError } from '@shared/errors/AppError';
+import { CreateUserService, ListUserService } from '@modules/users/services/index';
+import { ConflictError } from '@shared/errors/AppError';
 import { Request, Response } from 'express';
-import { ZodError } from 'zod';
 
 import { UsersController } from './users.controller';
 
 describe('UsersController', () => {
   let usersController: UsersController;
   let createUserServiceMock: jest.Mocked<Pick<CreateUserService, 'execute'>>;
-  let getUserByIdServiceMock: jest.Mocked<Pick<GetUserByIdService, 'execute'>>;
+  let listUserServiceMock: jest.Mocked<Pick<ListUserService, 'execute'>>;
   let resMock: jest.Mocked<Pick<Response, 'status' | 'json'>>;
 
   beforeEach(() => {
@@ -18,7 +17,7 @@ describe('UsersController', () => {
       execute: jest.fn(),
     };
 
-    getUserByIdServiceMock = {
+    listUserServiceMock = {
       execute: jest.fn(),
     };
 
@@ -29,7 +28,7 @@ describe('UsersController', () => {
 
     usersController = new UsersController(
       createUserServiceMock as unknown as CreateUserService,
-      getUserByIdServiceMock as unknown as GetUserByIdService,
+      listUserServiceMock as unknown as ListUserService,
     );
   });
 
@@ -85,53 +84,64 @@ describe('UsersController', () => {
     });
   });
 
-  describe('getById', () => {
-    it('deve buscar usuário por id válido e retornar status 200', async () => {
-      const userId = '550e8400-e29b-41d4-a716-446655440000';
-      const user = {
-        id: userId,
-        name: 'Carlos Silva',
-        email: 'carlos@email.com',
-        createdAt: new Date('2026-11-30T10:00:00.000Z'),
-        updatedAt: new Date('2026-11-30T10:00:00.000Z'),
-      };
+  describe('list', () => {
+    it('deve listar usuários e retornar status 200 com o envelope padrão', async () => {
+      const createdAt = new Date('2026-11-30T10:00:00.000Z');
+      const updatedAt = new Date('2026-11-30T10:00:00.000Z');
 
-      getUserByIdServiceMock.execute.mockResolvedValue(user);
+      const users = [
+        {
+          id: '550e8400-e29b-41d4-a716-446655440001',
+          name: 'Carlos Silva',
+          email: 'carlos@email.com',
+          createdAt,
+          updatedAt,
+        },
+        {
+          id: '550e8400-e29b-41d4-a716-446655440002',
+          name: 'Ana Souza',
+          email: 'ana@email.com',
+          createdAt,
+          updatedAt,
+        },
+      ];
 
-      const req = { params: { id: userId } } as unknown as Request;
+      listUserServiceMock.execute.mockResolvedValue(users);
 
-      await usersController.getById(req, resMock as unknown as Response);
+      const req = {} as Request;
 
-      expect(getUserByIdServiceMock.execute).toHaveBeenCalledWith(userId);
+      await usersController.list(req, resMock as unknown as Response);
+
+      expect(listUserServiceMock.execute).toHaveBeenCalledTimes(1);
       expect(resMock.status).toHaveBeenCalledWith(200);
       expect(resMock.json).toHaveBeenCalledWith({
         status: 'success',
-        data: user,
+        data: users,
       });
     });
 
-    it('deve lançar ZodError quando o id não for um UUID válido', async () => {
-      const req = { params: { id: 'nao-e-um-uuid' } } as unknown as Request;
+    it('deve retornar status 200 com array vazio quando não houver usuários', async () => {
+      listUserServiceMock.execute.mockResolvedValue([]);
 
-      await expect(usersController.getById(req, resMock as unknown as Response)).rejects.toThrow(
-        ZodError,
-      );
+      const req = {} as Request;
 
-      expect(getUserByIdServiceMock.execute).not.toHaveBeenCalled();
-      expect(resMock.status).not.toHaveBeenCalled();
-      expect(resMock.json).not.toHaveBeenCalled();
+      await usersController.list(req, resMock as unknown as Response);
+
+      expect(listUserServiceMock.execute).toHaveBeenCalledTimes(1);
+      expect(resMock.status).toHaveBeenCalledWith(200);
+      expect(resMock.json).toHaveBeenCalledWith({
+        status: 'success',
+        data: [],
+      });
     });
 
-    it('deve propagar NotFoundError quando o usuário não existir', async () => {
-      const userId = '550e8400-e29b-41d4-a716-446655440099';
-      getUserByIdServiceMock.execute.mockRejectedValue(
-        new NotFoundError('Usuário não encontrado.'),
-      );
+    it('deve propagar erro quando o ListUserService lançar exceção', async () => {
+      listUserServiceMock.execute.mockRejectedValue(new Error('Falha ao listar usuários'));
 
-      const req = { params: { id: userId } } as unknown as Request;
+      const req = {} as Request;
 
-      await expect(usersController.getById(req, resMock as unknown as Response)).rejects.toThrow(
-        NotFoundError,
+      await expect(usersController.list(req, resMock as unknown as Response)).rejects.toThrow(
+        'Falha ao listar usuários',
       );
 
       expect(resMock.status).not.toHaveBeenCalled();

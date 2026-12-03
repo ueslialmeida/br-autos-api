@@ -11,12 +11,6 @@ export class UsersRepository {
     return user ?? null;
   }
 
-  async findById(id: string): Promise<User | null> {
-    const [user] = await db.select().from(users).where(eq(users.id, id)).limit(1);
-
-    return user ?? null;
-  }
-
   async create(data: NewUser): Promise<User> {
     const normalizedData: NewUser = {
       ...data,
@@ -26,5 +20,9 @@ export class UsersRepository {
     const [createdUser] = await db.insert(users).values(normalizedData).returning();
 
     return createdUser;
+  }
+
+  async findAll(): Promise<User[]> {
+    return await db.select().from(users);
   }
 }
