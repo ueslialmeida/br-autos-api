@@ -10,7 +10,7 @@
     "type": "git",
     "url": "git+https://github.com/ueslialmeida/br-autos-api.git"
   },
-  "author": "Uesli Almeida & Werner Vasconcelos",
+  "author": "Uesli Almeida",
   "type": "module",
   "main": "index.js",
   "scripts": {
