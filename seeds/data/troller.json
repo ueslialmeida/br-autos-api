@@ -1,0 +1,167 @@
+{
+  "engines": [
+    {
+      "key": "international-3.2-16v-tgv",
+      "manufacturer": "international",
+      "code": "NGD 3.2 TGV 16V Turbo",
+      "displacement": 3.2,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://www.lexicarbrasil.com.br/troller/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/57/models"
+      ],
+      "review": "código, número de válvulas e acionamento do comando não confirmados em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "RF Sport",
+      "generation": 1,
+      "manufacturer": "troller",
+      "engine": "vw-2.0-8v-ap-gasolina",
+      "power": 114,
+      "torque": 17.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Jipe de fibra de vidro com motor VW AP 2.0, produzido em Horizonte (CE).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/troller-rf-sport-20-1998",
+        "https://guiacarros.com.br/ficha-carro/troller-rf-sport-20-2001",
+        "https://www.lexicarbrasil.com.br/troller/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/57/models"
+      ],
+      "review": "anos iniciais deduzidos da FIPE"
+    },
+    {
+      "model": "T4",
+      "generation": 1,
+      "manufacturer": "troller",
+      "engine": "vw-2.0-8v-ap-gasolina",
+      "power": 114,
+      "torque": 17.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "T4 com motor VW AP 2.0, capota de lona ou rígida.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/troller-rf-sport-20-1998",
+        "https://guiacarros.com.br/ficha-carro/troller-rf-sport-20-2001",
+        "https://www.lexicarbrasil.com.br/troller/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/57/models"
+      ],
+      "review": "a Mobiauto traz 112 cv e 17 kgfm"
+    },
+    {
+      "model": "T4",
+      "generation": 1,
+      "manufacturer": "troller",
+      "engine": "mwm-2.8-12v-sprint",
+      "power": 114,
+      "torque": 33.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2005,
+      "description": "T4 2.8 turbodiesel MWM.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/troller-t4-28-turbo-2001",
+        "https://guiacarros.com.br/ficha-carro/troller-t4-28-turbo-2005",
+        "https://www.mobiauto.com.br/catalogo/carros/troller/t4/2000/4x4-2-8-turbo-teto-rigido",
+        "https://www.lexicarbrasil.com.br/troller/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/57/models"
+      ],
+      "review": "o Lexicar cita 132 cv na picape com o mesmo motor"
+    },
+    {
+      "model": "T4",
+      "generation": 1,
+      "manufacturer": "troller",
+      "engine": "international-3.0-16v-ngd",
+      "power": 163,
+      "torque": 38.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2012,
+      "description": "T4 3.0 turbodiesel eletrônico, inclusive Desert Storm.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/troller-t4-30-turbo-2006",
+        "https://guiacarros.com.br/ficha-carro/troller-t4-30-turbo-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/troller/t4/2005/4x4-3-0-teto-lona",
+        "https://www.lexicarbrasil.com.br/troller/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/57/models"
+      ]
+    },
+    {
+      "model": "Pantanal",
+      "generation": 1,
+      "manufacturer": "troller",
+      "engine": "international-3.0-16v-ngd",
+      "power": 163,
+      "torque": 38.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Picape Pantanal de cabine simples; poucas unidades, recolhidas pela Ford em 2008.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/troller-pantanal-30-turbo-2006",
+        "https://www.lexicarbrasil.com.br/troller/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/57/models"
+      ]
+    },
+    {
+      "model": "T4",
+      "generation": 1,
+      "manufacturer": "troller",
+      "engine": "international-3.2-16v-tgv",
+      "power": 165,
+      "torque": 38.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2014,
+      "description": "T4 3.2 turbodiesel.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/troller-t4-32-turbo-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/troller/t4/2013/3-2",
+        "https://www.lexicarbrasil.com.br/troller/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/57/models"
+      ]
+    },
+    {
+      "model": "T4",
+      "generation": 2,
+      "manufacturer": "troller",
+      "engine": "ford-3.2-20v-duratorq",
+      "power": 200,
+      "torque": 47.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Nova geração do T4 com motor Ford 3.2 de cinco cilindros: versões Bold, Trail, TX4 e Connect.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/troller-t4-32-turbo-2016",
+        "https://guiacarros.com.br/ficha-carro/troller-t4-32-turbo-at-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/troller/t4/2015/3-2-xlt-diesel",
+        "https://www.lexicarbrasil.com.br/troller/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/57/models"
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import { CreateEngineDTO, UpdateEngineDTO } from '@modules/engines/dtos/index';
+import { createEngineSchema, updateEngineSchema } from '@modules/engines/dtos/index';
 import {
   CreateEngineService,
   DeleteEngineService,
@@ -35,7 +35,7 @@ const listEnginesQuerySchema = paginationQuerySchema.extend({
   aspiration: z.string().min(1).optional(),
   manufacturerId: z.uuid().optional(),
   manufacturerName: z.string().min(1).optional(),
-  sortBy: z.enum(['code', 'displacement', 'power', 'torque', 'createdAt']).optional(),
+  sortBy: z.enum(['code', 'displacement', 'createdAt']).optional(),
   order: z.enum(['asc', 'desc']).optional(),
 });
 
@@ -52,7 +52,7 @@ export class EnginesController {
   ) {}
 
   async create(req: Request, res: Response): Promise<void> {
-    const data: CreateEngineDTO = req.body;
+    const data = createEngineSchema.parse(req.body);
     const engine = await this.createEngineService.execute(data);
 
     res.status(201).json({
@@ -129,7 +129,7 @@ export class EnginesController {
 
   async update(req: Request, res: Response): Promise<void> {
     const { id } = idParamSchema.parse(req.params);
-    const data: UpdateEngineDTO = req.body;
+    const data = updateEngineSchema.parse(req.body);
     const engine = await this.updateEngineService.execute(id, data);
 
     res.status(200).json({

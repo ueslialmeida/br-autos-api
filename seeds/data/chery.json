@@ -1,0 +1,700 @@
+{
+  "engines": [
+    {
+      "key": "chery-1.0-12v-flex",
+      "manufacturer": "chery",
+      "code": "Acteco 1.0 12V",
+      "displacement": 1,
+      "fuelType": "Flex",
+      "valves": 12,
+      "cylinders": 3,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Acteco"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "chery-1.0-12v-turbo",
+      "manufacturer": "chery",
+      "code": "Acteco 1.0 12V Turbo Flex",
+      "displacement": 1,
+      "fuelType": "Flex",
+      "valves": 12,
+      "cylinders": 3,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Acteco"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "chery-1.1-16v",
+      "manufacturer": "chery",
+      "code": "Acteco 1.1 16V",
+      "displacement": 1.1,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Acteco"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "chery-1.3-16v",
+      "manufacturer": "chery",
+      "code": "Acteco 1.3 16V",
+      "displacement": 1.3,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Acteco"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "chery-1.3-16v-flex",
+      "manufacturer": "chery",
+      "code": "Acteco 1.3 16V Flex",
+      "displacement": 1.3,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Acteco"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "chery-1.5-16v-flex",
+      "manufacturer": "chery",
+      "code": "Acteco 1.5 16V Flex",
+      "displacement": 1.5,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Acteco"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "chery-1.6-16v",
+      "manufacturer": "chery",
+      "code": "Acteco 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Acteco"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "chery-2.0-16v",
+      "manufacturer": "chery",
+      "code": "Acteco 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Acteco"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "chery-1.5-16v-turbo",
+      "manufacturer": "chery",
+      "code": "Acteco 1.5 16V Turbo",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Acteco"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "chery-1.5-16v-turbo-flex",
+      "manufacturer": "chery",
+      "code": "Acteco 1.5 16V Turbo Flex",
+      "displacement": 1.5,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Acteco"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "chery-1.5-16v-turbo-hibrido",
+      "manufacturer": "chery",
+      "code": "Acteco 1.5 16V Turbo Híbrido",
+      "displacement": 1.5,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Acteco"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "chery-1.5-16v-turbo-hibrido-plug-in",
+      "manufacturer": "chery",
+      "code": "Acteco 1.5 16V Turbo Híbrido plug-in",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Acteco"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "chery-1.6-16v-tgdi",
+      "manufacturer": "chery",
+      "code": "Acteco 1.6 16V TGDI",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Acteco"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "QQ",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.1-16v",
+      "power": 68,
+      "torque": 9.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2015,
+      "description": "QQ 1.1 16V, importado da China.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/qq/2011/1-1-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-qq-11-2011",
+        "https://guiacarros.com.br/ficha-carro/chery-qq-11-2014"
+      ]
+    },
+    {
+      "model": "QQ",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.0-12v-flex",
+      "power": 69,
+      "torque": 9.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2020,
+      "description": "QQ 1.0 de três cilindros: ACT, Look e Smile; produzido em Jacareí na fase final.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/qq/2014/1-0-12v-act",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-qq-look-10-2015",
+        "https://guiacarros.com.br/ficha-carro/chery-qq-10-2015"
+      ],
+      "review": "as versões de 2015 aparecem como gasolina"
+    },
+    {
+      "model": "Face",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.3-16v",
+      "power": 84,
+      "torque": 12.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Face 1.3 16V a gasolina.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/face/2010/1-3-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-face-13-2010"
+      ]
+    },
+    {
+      "model": "Face",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.3-16v-flex",
+      "power": 91,
+      "torque": 13.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Face 1.3 16V flex.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/face/2012/1-3-16v-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-face-13-2013",
+        "https://guiacarros.com.br/ficha-carro/chery-face-13-2015"
+      ]
+    },
+    {
+      "model": "S-18",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.3-16v-flex",
+      "power": 91,
+      "torque": 13.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2012,
+      "description": "S-18 1.3 16V flex.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/s-18/2010/1-3-16v-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-s18-13-2012"
+      ]
+    },
+    {
+      "model": "Cielo",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.6-16v",
+      "power": 119,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Cielo hatch 1.6 16V.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/cielo-hatch/2010/1-6-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-cielo-16-2010",
+        "https://guiacarros.com.br/ficha-carro/chery-cielo-sedan-16-2012"
+      ]
+    },
+    {
+      "model": "Cielo",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.6-16v",
+      "power": 119,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Cielo sedã 1.6 16V.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/cielo-sedan/2010/1-6-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-cielo-16-2010",
+        "https://guiacarros.com.br/ficha-carro/chery-cielo-sedan-16-2012"
+      ]
+    },
+    {
+      "model": "Celer",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.5-16v-flex",
+      "power": 108,
+      "torque": 14.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Celer hatch 1.5 flex, produzido em Jacareí a partir de 2015.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/celer/2013/hatch-1-5-16v-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-celer-15-2013",
+        "https://guiacarros.com.br/ficha-carro/chery-celer-sedan-15-2013"
+      ]
+    },
+    {
+      "model": "Celer",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.5-16v-flex",
+      "power": 113,
+      "torque": 15.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Celer sedã 1.5 flex.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/celer/2015/sedan-1-5-16v-act-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-celer-act-15-2015",
+        "https://guiacarros.com.br/ficha-carro/chery-celer-sedan-15-2018"
+      ]
+    },
+    {
+      "model": "Tiggo",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-2.0-16v",
+      "power": 135,
+      "torque": 18.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Tiggo 2.0 16V, manual ou automático.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/tiggo/2009/2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-20-2009",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-20-2012"
+      ]
+    },
+    {
+      "model": "Tiggo",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-2.0-16v",
+      "power": 138,
+      "torque": 18.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Tiggo 2.0 Celebration.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/tiggo/2015/2-0-16v-celebration",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-20-at-2015",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-20-2015"
+      ],
+      "review": "ficha única"
+    },
+    {
+      "model": "Tiggo 2",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.5-16v-flex",
+      "power": 115,
+      "torque": 14.9,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Tiggo 2 Look, ACT, EX e Smile, de Jacareí.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/tiggo-2/2018/tiggo2-1-5-16v-act-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-2-look-15-at-2019",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-2-act-15-at-2022"
+      ]
+    },
+    {
+      "model": "Tiggo 3X",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.0-12v-turbo",
+      "power": 102,
+      "torque": 17.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Tiggo 3X Plus 1.0 turbo.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/tiggo-3x/2021/plus-1-0-turbo-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/245/models",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-3x-pro-10-turbo-2022",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-3x-plus-10-turbo-2023"
+      ]
+    },
+    {
+      "model": "Tiggo 3X",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.0-12v-turbo",
+      "power": 120,
+      "torque": 19.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Tiggo 3X Pro 1.0 turbo.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/tiggo-3x/2021/pro-1-0-turbo-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/245/models"
+      ]
+    },
+    {
+      "model": "Arrizo 5",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.5-16v-turbo-flex",
+      "power": 150,
+      "torque": 19.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Arrizo 5 RX, RT, RTS, RXT e RXS 1.5 turbo.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/arrizo-5/2019/1-5t-rx-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-arrizo-5-rx-15-turbo-2019",
+        "https://guiacarros.com.br/ficha-carro/chery-arrizo-5-rt-15-turbo-2021"
+      ],
+      "review": "algumas fichas trazem 19,8 kgfm"
+    },
+    {
+      "model": "Arrizo 6",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.5-16v-turbo-flex",
+      "power": 150,
+      "torque": 21.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2023,
+      "description": "Arrizo 6 GSX e Pro 1.5 turbo.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/arrizo-6/2020/1-5-gsx-turbo-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/245/models",
+        "https://guiacarros.com.br/ficha-carro/chery-arrizo-6-gsx-15-turbo-2021",
+        "https://guiacarros.com.br/ficha-carro/chery-arrizo-6-pro-15-2023"
+      ]
+    },
+    {
+      "model": "Tiggo 5X",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.5-16v-turbo-flex",
+      "power": 150,
+      "torque": 21.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "description": "Tiggo 5X T, TXS, Pro e Sport 1.5 turbo, de Anápolis.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/tiggo-5x/2019/1-5-t-turbo-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/245/models",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-5x-txs-15-turbo-2019",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-5x-pro-15-2025"
+      ]
+    },
+    {
+      "model": "Tiggo 5X",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.5-16v-turbo-hibrido",
+      "power": 160,
+      "torque": 25.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2023,
+      "description": "Tiggo 5X Pro híbrido leve.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/tiggo-5x/2023/pro-hybrid",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/245/models"
+      ]
+    },
+    {
+      "model": "Tiggo 7",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.5-16v-turbo-flex",
+      "power": 150,
+      "torque": 21.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Tiggo 7 T e TXS 1.5 turbo.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/tiggo-7/2019/1-5-txs-turbo-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-7-txs-15-turbo-2019",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-7-pro-hybrid-15-2023"
+      ]
+    },
+    {
+      "model": "Tiggo 7",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.6-16v-tgdi",
+      "power": 187,
+      "torque": 28,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2021,
+      "description": "Tiggo 7 Pro 1.6 TGDI.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/tiggo-7-pro/2021/1-6-tgdi-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/245/models",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-7-pro-16-turbo-2022",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-7-pro-max-drive-16-2025"
+      ]
+    },
+    {
+      "model": "Tiggo 7",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.5-16v-turbo",
+      "power": 147,
+      "torque": 21.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2024,
+      "description": "Tiggo 7 Sport 1.5 turbo.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/tiggo-7/2024/sport-1-5",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/245/models"
+      ],
+      "review": "uma fonte marca gasolina e a FIPE marca flex"
+    },
+    {
+      "model": "Tiggo 8",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.6-16v-tgdi",
+      "power": 187,
+      "torque": 28,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "description": "Tiggo 8 de sete lugares 1.6 TGDI.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/tiggo-8/2019/txs-1-6-turbo-gdi",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/245/models",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-8-txs-16-turbo-2021",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-8-max-drive-16-2025"
+      ]
+    },
+    {
+      "model": "Tiggo 8",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.5-16v-turbo-hibrido-plug-in",
+      "power": 317,
+      "torque": 56.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2022,
+      "description": "Tiggo 8 Pro híbrido plug-in. Potência e torque combinados.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/tiggo-8-pro/2022/tiggo-8-pro-plug-in-hybrid",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/245/models"
+      ],
+      "review": "torque combinado; o do motor a combustão não foi confirmado"
+    },
+    {
+      "model": "QQ",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.0-12v-flex",
+      "power": 75,
+      "torque": 10.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "QQ 1.0 flex recalibrado.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/161/models",
+        "https://guiacarros.com.br/ficha-carro/chery-qq-act-10-2018",
+        "https://guiacarros.com.br/ficha-carro/chery-qq-act-10-2020"
+      ]
+    },
+    {
+      "model": "Arrizo 6",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.5-16v-turbo-hibrido",
+      "power": 160,
+      "torque": 25.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2025,
+      "description": "Arrizo 6 Pro híbrido leve.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/245/models",
+        "https://guiacarros.com.br/ficha-carro/chery-arrizo-6-pro-max-drive-15-turbo-hib-2025"
+      ],
+      "review": "ficha única"
+    },
+    {
+      "model": "Tiggo 8",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.5-16v-turbo-flex",
+      "power": 147,
+      "torque": 22.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2022,
+      "manufacturingPeriodEnd": 2025,
+      "description": "Tiggo 8 1.5 turbo.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-chery/tiggo-8/2025/pro-hybrid-1-5",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/245/models",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-8-pro-hybrid-15-2022",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-8-pro-hybrid-15-2025"
+      ],
+      "review": "versão pode ser híbrida leve"
+    },
+    {
+      "model": "Tiggo 8",
+      "generation": 1,
+      "manufacturer": "chery",
+      "engine": "chery-1.6-16v-tgdi",
+      "power": 180,
+      "torque": 28,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2027,
+      "description": "Tiggo 8 1.6 TGDI recalibrado.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/245/models",
+        "https://guiacarros.com.br/ficha-carro/chery-tiggo-8-pro-16-tgdi-aut-2027"
+      ],
+      "review": "ficha única"
+    }
+  ]
+}

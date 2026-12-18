@@ -1,0 +1,2414 @@
+{
+  "engines": [
+    {
+      "key": "psa-1.0-8v-tu9",
+      "manufacturer": "peugeot",
+      "code": "TU9 1.0 8V",
+      "displacement": 1,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_TU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/106"
+      ]
+    },
+    {
+      "key": "psa-1.4-8v-tu3",
+      "manufacturer": "peugeot",
+      "code": "TU3 1.4 8V",
+      "displacement": 1.4,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_TU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/206"
+      ]
+    },
+    {
+      "key": "psa-1.4-8v-tu3-flex",
+      "manufacturer": "peugeot",
+      "code": "TU3 1.4 8V Flex",
+      "displacement": 1.4,
+      "fuelType": "Flex",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_TU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/207"
+      ]
+    },
+    {
+      "key": "psa-1.5-8v-flex",
+      "manufacturer": "peugeot",
+      "code": "1.5 8V Flex",
+      "displacement": 1.5,
+      "fuelType": "Flex",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_TU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/208"
+      ],
+      "review": "família do motor e correia não confirmadas em fonte"
+    },
+    {
+      "key": "psa-1.6-8v-tu5",
+      "manufacturer": "peugeot",
+      "code": "TU5 1.6 8V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_TU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/206"
+      ]
+    },
+    {
+      "key": "psa-1.6-16v-tu5",
+      "manufacturer": "peugeot",
+      "code": "TU5 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_TU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/307"
+      ]
+    },
+    {
+      "key": "psa-1.6-16v-tu5-flex",
+      "manufacturer": "peugeot",
+      "code": "TU5 1.6 16V Flex",
+      "displacement": 1.6,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_TU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/206"
+      ]
+    },
+    {
+      "key": "psa-1.6-16v-ec5-flex",
+      "manufacturer": "peugeot",
+      "code": "EC5 1.6 16V Flex",
+      "displacement": 1.6,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_TU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/208"
+      ],
+      "review": "código EC5 não confirmado em fonte"
+    },
+    {
+      "key": "psa-1.6-8v-xu5",
+      "manufacturer": "peugeot",
+      "code": "XU5 1.6 8V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_XU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/405"
+      ],
+      "review": "acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "psa-1.9-8v-xu9",
+      "manufacturer": "peugeot",
+      "code": "XU9 1.9 8V",
+      "displacement": 1.9,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_XU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/205"
+      ],
+      "review": "acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "psa-1.8-8v-xu7",
+      "manufacturer": "peugeot",
+      "code": "XU7 1.8 8V",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_XU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/306"
+      ],
+      "review": "acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "psa-1.8-16v-xu7",
+      "manufacturer": "peugeot",
+      "code": "XU7 1.8 16V",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_XU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/306"
+      ],
+      "review": "acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "psa-2.0-8v-xu10",
+      "manufacturer": "peugeot",
+      "code": "XU10 2.0 8V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_XU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/405"
+      ],
+      "review": "acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "psa-2.0-8v-xu10-turbo",
+      "manufacturer": "peugeot",
+      "code": "XU10 2.0 8V Turbo",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_XU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/806"
+      ],
+      "review": "acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "psa-2.0-16v-xu10",
+      "manufacturer": "peugeot",
+      "code": "XU10 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_XU_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/406"
+      ],
+      "review": "acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "psa-2.0-16v-ew10",
+      "manufacturer": "peugeot",
+      "code": "EW10 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://guiacarros.com.br/catalogo/peugeot/307"],
+      "review": "código EW10 e correia não confirmados em fonte"
+    },
+    {
+      "key": "psa-2.0-16v-ew10-flex",
+      "manufacturer": "peugeot",
+      "code": "EW10 2.0 16V Flex",
+      "displacement": 2,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://guiacarros.com.br/catalogo/peugeot/308"],
+      "review": "código EW10 e correia não confirmados em fonte"
+    },
+    {
+      "key": "psa-1.2-12v-eb2-flex",
+      "manufacturer": "peugeot",
+      "code": "EB2 PureTech 1.2 12V Flex",
+      "displacement": 1.2,
+      "fuelType": "Flex",
+      "valves": 12,
+      "cylinders": 3,
+      "synchronism": "Correia dentada banhada a óleo",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/208",
+        "https://www.lexicarbrasil.com.br/peugeot/"
+      ],
+      "review": "correia banhada a óleo não confirmada em fonte"
+    },
+    {
+      "key": "psa-1.6-16v-thp",
+      "manufacturer": "peugeot",
+      "code": "THP 1.6 16V Turbo",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Prince_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/3008"
+      ]
+    },
+    {
+      "key": "psa-1.6-16v-thp-flex",
+      "manufacturer": "peugeot",
+      "code": "THP 1.6 16V Turbo Flex",
+      "displacement": 1.6,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Prince_engine",
+        "https://guiacarros.com.br/catalogo/peugeot/308"
+      ]
+    },
+    {
+      "key": "psa-2.3-8v-xd-diesel",
+      "manufacturer": "peugeot",
+      "code": "XD 2.3 8V Diesel",
+      "displacement": 2.3,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Engrenagens",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://guiacarros.com.br/catalogo/peugeot/504"],
+      "review": "código do motor e acionamento não confirmados em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "106",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.0-8v-tu9",
+      "power": 50,
+      "torque": 7.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versões Kid, Passion, Selection, Soleil, Quiksilver e XN 1.0, importadas da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/106",
+        "https://guiacarros.com.br/ficha-carro/peugeot-106-xt-10-1994",
+        "https://guiacarros.com.br/ficha-carro/peugeot-106-selection-10-4-portas-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ],
+      "review": "o Guia Carros tem fichas desde 1994, mas sua cronologia só cita a versão XT 1.4 em 1992"
+    },
+    {
+      "model": "205",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.4-8v-tu3",
+      "power": 75,
+      "torque": 11.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Versões XSi e Junior 1.4.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/205",
+        "https://guiacarros.com.br/ficha-carro/peugeot-205-xsi-14-1994",
+        "https://guiacarros.com.br/ficha-carro/peugeot-205-xsi-14-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "205 GTi",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.9-8v-xu9",
+      "power": 130,
+      "torque": 16.8,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1994,
+      "description": "GTi 1.9, importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/205",
+        "https://guiacarros.com.br/ficha-carro/peugeot-205-gti-19-1992",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "206",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-8v-tu5",
+      "power": 90,
+      "torque": 14,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versões Soleil, Passion e Rallye 1.6 8V, importadas da França e da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/206",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-soleil-16-8v-4-portas-1999",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-rallye-16-8v-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "206",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "renault-1.0-16v-d4d",
+      "power": 70,
+      "torque": 9.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Versões Selection, Soleil, Sensation, Quiksilver e Techno 1.0 16V, feitas em Porto Real com motor Renault.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/206",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-soleil-10-16v-2001",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-sensation-10-16v-2006",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "206",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5",
+      "power": 110,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Versões Presence, Feline, Rallye, Passion e Soleil 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/206",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-rallye-16-16v-2001",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-quiksilver-16-16v-2004",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "206",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.4-8v-tu3",
+      "power": 75,
+      "torque": 12.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Versões Presence, Feline e Holiday 1.4 8V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/206",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-feline-14-8v-2004",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-holiday-14-8v-2006",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "206",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.4-8v-tu3-flex",
+      "power": 82,
+      "torque": 12.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Versões Presence, Sensation, Feline e Moonlight 1.4 flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/206",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-sensation-14-8v-2-portas-2006",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-sensation-14-8v-4-portas-2010",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "206",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Versões Presence, Feline, Allure e Rallye 1.6 16V flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/206",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-presence-16-16v-2006",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-allure-16-16v-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "206",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.4-8v-tu3",
+      "power": 75,
+      "torque": 12.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2005,
+      "description": "206 SW Presence 1.4.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/206-sw",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-sw-presence-14-8v-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "206",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.4-8v-tu3-flex",
+      "power": 82,
+      "torque": 12.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2008,
+      "description": "206 SW Presence e Moonlight 1.4 flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/206-sw",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-sw-presence-14-8v-2008",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-sw-moonlight-14-8v-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "206",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5",
+      "power": 110,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2005,
+      "description": "206 SW Presence e Feline 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/206-sw",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-sw-feline-16-16v-2005",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-sw-presence-16-16v-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "206",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2008,
+      "description": "206 SW Presence, Feline e Escapade 1.6 flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/206-sw",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-sw-escapade-16-16v-2007",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-sw-escapade-16-16v-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "206",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5",
+      "power": 110,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2008,
+      "description": "206 CC, com teto retrátil, importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/206-cabriolet",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-cabriolet-16-16v-2001",
+        "https://guiacarros.com.br/ficha-carro/peugeot-206-cabriolet-16-16v-2007",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "207",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.4-8v-tu3-flex",
+      "power": 82,
+      "torque": 12.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Versões XR, XS, Quiksilver, Active, Blue Lion e X-Line 1.4 flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/207",
+        "https://guiacarros.com.br/ficha-carro/peugeot-207-xr-14-8v-2-portas-2009",
+        "https://guiacarros.com.br/ficha-carro/peugeot-207-active-14-8v-2015",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "207",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Versões XR, XS, Quiksilver, Active, Blue Lion e X-Line 1.6 16V flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/207",
+        "https://guiacarros.com.br/ficha-carro/peugeot-207-xs-16-16v-at-2009",
+        "https://guiacarros.com.br/ficha-carro/peugeot-207-xs-16-16v-2013",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "207",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.4-8v-tu3-flex",
+      "power": 82,
+      "torque": 12.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2015,
+      "description": "207 Passion, versões XR, XS, Active e Allure 1.4 flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/207-passion",
+        "https://guiacarros.com.br/ficha-carro/peugeot-207-passion-xr-sport-14-2009",
+        "https://guiacarros.com.br/ficha-carro/peugeot-207-passion-active-14-2015",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "207",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2013,
+      "description": "207 Passion, versões XR, XS, Active e Allure 1.6 16V flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/207-passion",
+        "https://guiacarros.com.br/ficha-carro/peugeot-207-passion-xs-16-at-2009",
+        "https://guiacarros.com.br/ficha-carro/peugeot-207-passion-xs-16-2013",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "207",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.4-8v-tu3-flex",
+      "power": 82,
+      "torque": 12.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2013,
+      "description": "207 SW, versões XR, XS e Escapade 1.4 flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/207-sw",
+        "https://guiacarros.com.br/ficha-carro/peugeot-207-sw-xr-sport-14-8v-2009",
+        "https://guiacarros.com.br/ficha-carro/peugeot-207-sw-xr-14-8v-2013",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "207",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2013,
+      "description": "207 SW, versões XR, XS e Escapade 1.6 16V flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/207-sw",
+        "https://guiacarros.com.br/ficha-carro/peugeot-207-sw-escapade-16-16v-2009",
+        "https://guiacarros.com.br/ficha-carro/peugeot-207-sw-xs-16-16v-at-2013",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "208",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.5-8v-flex",
+      "power": 93,
+      "torque": 14.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Versões Active, Active Pack e Allure 1.5.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/208",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-allure-15-2013",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-active-15-2016",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "208",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 122,
+      "torque": 16.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Versões Griffe, Allure, Active Pack e Sport 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/208",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-griffe-16-at-2013",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-sport-16-2018",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "208",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 118,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Versões Active Pack, Griffe e Business 1.6 16V recalibradas.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/208",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-urbantech-16-at-2018",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-griffe-business-16-at-pcd-2020",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "208",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.2-12v-eb2-flex",
+      "power": 90,
+      "torque": 13,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Versões Active, Active Pack e Allure 1.2 de três cilindros.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/208",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-allure-12-2017",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-active-12-2020",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "208 GT",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-thp-flex",
+      "power": 173,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Versão esportiva GT 1.6 THP com câmbio manual.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/208",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-gt-16-turbo-2016",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-gt-16-turbo-2020",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "208",
+      "generation": 2,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 118,
+      "torque": 15.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Segunda geração, importada da Argentina, com motor 1.6.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/208",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-active-16-at-2021",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-like-16-2022",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "208",
+      "generation": 2,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 120,
+      "torque": 15.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2023,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Versões Active, Allure, Griffe, Style e Roadtrip 1.6.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/208",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-roadtrip-16-at-2023",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-active-16-at-2024",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "208",
+      "generation": 2,
+      "manufacturer": "peugeot",
+      "engine": "fiat-1.0-6v-firefly",
+      "power": 75,
+      "torque": 10.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2022,
+      "description": "Versões Like, Style e Active 1.0, com motor Fiat.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/208",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-style-10-2023",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-style-10-2027",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "208",
+      "generation": 2,
+      "manufacturer": "peugeot",
+      "engine": "fiat-1.0-12v-t200",
+      "power": 130,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2024,
+      "description": "Versões Active, Allure, Style, Griffe e GT 1.0 turbo, incluindo a GT Hybrid (híbrida leve).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/208",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-allure-10-turbo-2024",
+        "https://guiacarros.com.br/ficha-carro/peugeot-208-gt-10-turbo-200-5p-aut-2026",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "306",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-8v-tu5",
+      "power": 90,
+      "torque": 13.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Versão XS 1.6, importada da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/306",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-xs-16-1995",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-xs-16-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "306",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-8v-xu10",
+      "power": 123,
+      "torque": 18.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Versão XSi 2.0.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/306",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-xsi-20-1994",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-xsi-20-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "306",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.8-8v-xu7",
+      "power": 103,
+      "torque": 16,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Versões XN e XR 1.8.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/306",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-xr-18-1996",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-xr-18-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "306",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.8-16v-xu7",
+      "power": 112,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versões Soleil, Passion, Rallye e Selection 1.8 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/306",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-passion-18-16v-1998",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-soleil-18-16v-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "306",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.8-8v-xu7",
+      "power": 103,
+      "torque": 16,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Sedã 1.8, importado da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/306-sedan",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ],
+      "review": "potência de uma única fonte"
+    },
+    {
+      "model": "306",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.8-16v-xu7",
+      "power": 112,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Sedã Soleil, Passion e Selection 1.8 16V, importado da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/306-sedan",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-sedan-passion-18-16v-1998",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-sedan-passion-18-16v-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "306",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.8-16v-xu7",
+      "power": 112,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Perua Break 1.8 16V, importada da Espanha.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/306-break",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-break-passion-18-16v-1999",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-break-soleil-18-16v-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "306",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-8v-xu10",
+      "power": 123,
+      "torque": 17.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Conversível 2.0, importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/306-cabriolet",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-cabriolet-20-1994",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-cabriolet-20-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "306 S16",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 155,
+      "torque": 19.1,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Versão esportiva S16 2.0 16V de três portas.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/306",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-s16-20-1994",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-s16-20-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "306 GTi",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 167,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versão esportiva GTi 2.0 16V, importada da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/306",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-gti-20-16v-1998",
+        "https://guiacarros.com.br/ficha-carro/peugeot-306-gti-20-16v-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ],
+      "review": "o torque aparece como 20 ou 20,1 kgfm"
+    },
+    {
+      "model": "307",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5",
+      "power": 110,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Versões Soleil, Presence, Passion e Rallye 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/307",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-soleil-16-2002",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-presence-16-2004",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "307",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 138,
+      "torque": 19.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Versões Rallye, Passion e Feline 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/307",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-rallye-20-2003",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-rallye-20-at-2006",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "307",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Versões Feline e Griffe 2.0 16V, com comando variável.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/307",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-feline-20-2007",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-griffe-20-at-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "307",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Versões Presence e Millesim 200 1.6 flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/307",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-presence-16-2007",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-presence-16-2012",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "307",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10-flex",
+      "power": 151,
+      "torque": 22,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Versões Presence, Feline e Premium 2.0 flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/307",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-feline-20-2009",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-premium-20-at-2012",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "307",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Sedã Presence 1.6 flex, importado da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/307-sedan",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-sedan-presence-16-2007",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-sedan-presence-16-2012",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "307",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Sedã Feline e Griffe 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/307-sedan",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-sedan-feline-20-at-2007",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-sedan-feline-20-2007",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "307",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10-flex",
+      "power": 151,
+      "torque": 22,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Sedã Presence, Feline e Premium 2.0 flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/307-sedan",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-sedan-presence-20-at-2010",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-sedan-feline-20-at-2011",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "307",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 138,
+      "torque": 19.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Perua 307 SW 2.0 16V, importada da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/307-sw",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-sw-20-2003",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-sw-20-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "307",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Perua 307 SW Allure e Feline 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/307-sw",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-sw-feline-20-at-2007",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-sw-allure-20-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "307",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 138,
+      "torque": 19.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2006,
+      "description": "307 CC 2.0, com teto retrátil.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/307-cabriolet",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-cabriolet-20-2004",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-cabriolet-20-at-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "307",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2008,
+      "description": "307 CC 2.0 16V de 143 cv.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/307-cabriolet",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-cabriolet-20-2007",
+        "https://guiacarros.com.br/ficha-carro/peugeot-307-cabriolet-20-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "308",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 122,
+      "torque": 16.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Versões Active, Allure e Quiksilver 1.6.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/308",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-308-allure-16-2012",
+        "https://guiacarros.com.br/ficha-carro/peugeot-308-allure-16-2016",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "308",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10-flex",
+      "power": 151,
+      "torque": 22,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Versões Allure, Feline e Griffe 2.0 flex, importadas da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/308",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-308-allure-20-2012",
+        "https://guiacarros.com.br/ficha-carro/peugeot-308-allure-20-at-2016",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "308",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Versões THP 1.6 turbo a gasolina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/308",
+        "https://guiacarros.com.br/ficha-carro/peugeot-308-feline-16-turbo-at-2013",
+        "https://guiacarros.com.br/ficha-carro/peugeot-308-roland-garros-16-turbo-at-2014",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "308",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-thp-flex",
+      "power": 173,
+      "torque": 24,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2019,
+      "description": "Versões 1.6 turbo flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/308",
+        "https://guiacarros.com.br/ficha-carro/peugeot-308-griffe-16-turbo-at-2017",
+        "https://guiacarros.com.br/ficha-carro/peugeot-308-business-16-turbo-at-2019",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "408",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10-flex",
+      "power": 151,
+      "torque": 22,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Versões Allure, Feline e Griffe 2.0 flex, importadas da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/408",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-408-allure-20-at-2011",
+        "https://guiacarros.com.br/ficha-carro/peugeot-408-allure-20-at-2016",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "408",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Versões THP 1.6 turbo a gasolina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/408",
+        "https://guiacarros.com.br/ficha-carro/peugeot-408-griffe-16-turbo-at-2012",
+        "https://guiacarros.com.br/ficha-carro/peugeot-408-griffe-16-turbo-at-2015",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "408",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-thp-flex",
+      "power": 173,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2019,
+      "description": "Versões 1.6 turbo flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/408",
+        "https://guiacarros.com.br/ficha-carro/peugeot-408-business-16-turbo-at-2017",
+        "https://guiacarros.com.br/ficha-carro/peugeot-408-business-16-turbo-at-2019",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "308",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "308 CC 1.6 turbo, com teto retrátil.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/308-cabriolet",
+        "https://guiacarros.com.br/ficha-carro/peugeot-308-cabriolet-16-turbo-at-2012",
+        "https://guiacarros.com.br/ficha-carro/peugeot-308-cabriolet-16-turbo-at-2015",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "405",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-8v-xu5",
+      "power": 86,
+      "torque": 13,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Versão GL 1.6 carburada, importada da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/405",
+        "https://guiacarros.com.br/ficha-carro/peugeot-405-gl-16-1993",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "405",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-8v-xu5",
+      "power": 90,
+      "torque": 13,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Versão GL 1.6 com injeção.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/405",
+        "https://guiacarros.com.br/ficha-carro/peugeot-405-gli-16-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "405",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.8-8v-xu7",
+      "power": 103,
+      "torque": 16,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Versões GRi e SRi 1.8, importadas da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/405",
+        "https://guiacarros.com.br/ficha-carro/peugeot-405-sri-18-1995",
+        "https://guiacarros.com.br/ficha-carro/peugeot-405-gri-18-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "405",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-8v-xu10",
+      "power": 120,
+      "torque": 17.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Versões SRi e STi 2.0.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/405",
+        "https://guiacarros.com.br/ficha-carro/peugeot-405-sri-20-1994",
+        "https://guiacarros.com.br/ficha-carro/peugeot-405-sri-20-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "405",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 155,
+      "torque": 18.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Versão Mi 16 2.0 16V, importada da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/405",
+        "https://guiacarros.com.br/ficha-carro/peugeot-405-20-mi-16v-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ],
+      "review": "o Guia Carros data a ficha de 1994; a Mi 16 aparece com 152 cv em sua cronologia"
+    },
+    {
+      "model": "405",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-8v-xu10",
+      "power": 121,
+      "torque": 17.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Perua SRi 2.0.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/405-break",
+        "https://guiacarros.com.br/ficha-carro/peugeot-405-break-sri-20-1993",
+        "https://guiacarros.com.br/ficha-carro/peugeot-405-break-sri-20-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "406",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 135,
+      "torque": 18.7,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versões ST, SV e SVA 2.0 16V, importadas da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/406",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-406-st-20-1997",
+        "https://guiacarros.com.br/ficha-carro/peugeot-406-st-20-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "406",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 126,
+      "torque": 18.7,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2003,
+      "description": "2.0 16V com motor renovado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/406",
+        "https://guiacarros.com.br/ficha-carro/peugeot-406-st-20-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ],
+      "review": "potência reduzida de 135 para 126 cv só no Guia Carros; família do motor deduzida"
+    },
+    {
+      "model": "406",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 135,
+      "torque": 18.7,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versões ST, SV e SVA 2.0 16V, importadas da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/406-break",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-406-break-20-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "406",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 126,
+      "torque": 18.7,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2003,
+      "description": "2.0 16V com motor renovado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/406-break",
+        "https://guiacarros.com.br/ficha-carro/peugeot-406-break-20-2002",
+        "https://guiacarros.com.br/ficha-carro/peugeot-406-break-20-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ],
+      "review": "potência reduzida de 135 para 126 cv só no Guia Carros; família do motor deduzida"
+    },
+    {
+      "model": "406",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "renault-3.0-24v-l7x",
+      "power": 194,
+      "torque": 27.3,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versões SVA e SVE 3.0 V6 24V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/406",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "406",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "renault-3.0-24v-l7x",
+      "power": 194,
+      "torque": 27.3,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Perua Break 3.0 V6 24V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/406-break",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ],
+      "review": "sem ficha da perua V6; números do sedã"
+    },
+    {
+      "model": "406 Coupé",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "renault-3.0-24v-l7x",
+      "power": 194,
+      "torque": 27.3,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Coupé 3.0 V6, desenhado pela Pininfarina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/406-coupe",
+        "https://guiacarros.com.br/ficha-carro/peugeot-406-coupe-30-v6-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "406 Coupé",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "renault-3.0-24v-l7x",
+      "power": 207,
+      "torque": 29,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2004,
+      "description": "Coupé 3.0 V6 de 207 cv.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/406-coupe",
+        "https://guiacarros.com.br/ficha-carro/peugeot-406-coupe-30-v6-2001",
+        "https://guiacarros.com.br/ficha-carro/peugeot-406-coupe-30-v6-2002",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "407",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 138,
+      "torque": 19.1,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Versão 2.0 16V, importada da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/407",
+        "https://guiacarros.com.br/ficha-carro/peugeot-407-20-2005",
+        "https://guiacarros.com.br/ficha-carro/peugeot-407-20-2007",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "407",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Versão Allure 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/407",
+        "https://guiacarros.com.br/ficha-carro/peugeot-407-allure-20-2007",
+        "https://guiacarros.com.br/ficha-carro/peugeot-407-allure-20-2009",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "407",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "renault-3.0-24v-l7x",
+      "power": 211,
+      "torque": 29,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Versões Feline e Griffe 3.0 V6.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/407",
+        "https://guiacarros.com.br/ficha-carro/peugeot-407-30-v6-2005",
+        "https://guiacarros.com.br/ficha-carro/peugeot-407-feline-30-v6-2009",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "407",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 138,
+      "torque": 19.1,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Versão 2.0 16V, importada da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/407-sw",
+        "https://guiacarros.com.br/ficha-carro/peugeot-407-sw-20-2007",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "407",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Versão Allure 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/407-sw",
+        "https://guiacarros.com.br/ficha-carro/peugeot-407-sw-allure-20-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "407",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "renault-3.0-24v-l7x",
+      "power": 211,
+      "torque": 29,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Versões Feline e Griffe 3.0 V6.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/407-sw",
+        "https://guiacarros.com.br/ficha-carro/peugeot-407-sw-30-v6-2005",
+        "https://guiacarros.com.br/ficha-carro/peugeot-407-sw-feline-30-v6-2009",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "508",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2014,
+      "description": "508 1.6 THP automático, importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/508",
+        "https://guiacarros.com.br/ficha-carro/peugeot-508-16-turbo-2012",
+        "https://guiacarros.com.br/ficha-carro/peugeot-508-16-turbo-2014",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "605",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "renault-3.0-12v-z7x",
+      "power": 168,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Versão SV 3.0 V6, importada da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/605",
+        "https://guiacarros.com.br/ficha-carro/peugeot-605-sv-30-v6-1992",
+        "https://guiacarros.com.br/ficha-carro/peugeot-605-sv-30-v6-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "607",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "renault-3.0-24v-l7x",
+      "power": 210,
+      "torque": 28.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2005,
+      "description": "607 3.0 V6 24V, importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/607",
+        "https://guiacarros.com.br/ficha-carro/peugeot-607-30-v6-2001",
+        "https://guiacarros.com.br/ficha-carro/peugeot-607-30-v6-2004",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "806",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-8v-xu10-turbo",
+      "power": 147,
+      "torque": 24,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Minivan 806 ST e SV 2.0 turbo, importada da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/806",
+        "https://guiacarros.com.br/ficha-carro/peugeot-806-sv-20-turbo-1995",
+        "https://guiacarros.com.br/ficha-carro/peugeot-806-st-20-turbo-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "807",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 138,
+      "torque": 19.4,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2004,
+      "description": "807 2.0 16V automática.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/807",
+        "https://guiacarros.com.br/ficha-carro/peugeot-807-20-2004",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "3008",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-thp",
+      "power": 156,
+      "torque": 24,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2012,
+      "description": "3008 Allure e Griffe 1.6 turbo, importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/3008",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-3008-griffe-16-turbo-2011",
+        "https://guiacarros.com.br/ficha-carro/peugeot-3008-allure-16-turbo-2011",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "3008",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2017,
+      "description": "3008 1.6 turbo de 165 cv.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/3008",
+        "https://guiacarros.com.br/ficha-carro/peugeot-3008-griffe-16-turbo-2014",
+        "https://guiacarros.com.br/ficha-carro/peugeot-3008-griffe-16-turbo-2018",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "3008",
+      "generation": 2,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2023,
+      "description": "Segunda geração: Allure, Griffe, Griffe Pack e GT Pack.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/3008",
+        "https://guiacarros.com.br/ficha-carro/peugeot-3008-griffe-16-turbo-2018",
+        "https://guiacarros.com.br/ficha-carro/peugeot-3008-griffe-16-2023",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "5008",
+      "generation": 2,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "5008 de sete lugares, importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/5008",
+        "https://guiacarros.com.br/ficha-carro/peugeot-5008-griffe-pack-16-turbo-2019",
+        "https://guiacarros.com.br/ficha-carro/peugeot-5008-griffe-pack-16-turbo-2020",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "RCZ",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Cupê RCZ 1.6 turbo, importado da Áustria.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/rcz",
+        "https://guiacarros.com.br/ficha-carro/peugeot-rcz-16-turbo-2012",
+        "https://guiacarros.com.br/ficha-carro/peugeot-rcz-16-turbo-2015",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "2008",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 122,
+      "torque": 16.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2019,
+      "description": "Versões Allure, Griffe e Crossway 1.6, feitas em Porto Real.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/2008",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-2008-allure-16-at-2015",
+        "https://guiacarros.com.br/ficha-carro/peugeot-2008-allure-16-2019",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ],
+      "review": "de 2017 a 2019 convive com a calibração de 118 cv"
+    },
+    {
+      "model": "2008",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 118,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Versões Allure, Allure Pack, Style e Business 1.6.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/2008",
+        "https://guiacarros.com.br/ficha-carro/peugeot-2008-allure-business-16-at-pcd-2017",
+        "https://guiacarros.com.br/ficha-carro/peugeot-2008-allure-pack-16-at-2023",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "2008",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 120,
+      "torque": 15.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2023,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Versões Allure, Style e Roadtrip 1.6.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/2008",
+        "https://guiacarros.com.br/ficha-carro/peugeot-2008-roadtrip-16-at-2023",
+        "https://guiacarros.com.br/ficha-carro/peugeot-2008-allure-16-at-2024",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "2008",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-thp-flex",
+      "power": 173,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Versões THP 1.6 turbo flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/2008",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-2008-griffe-16-turbo-2015",
+        "https://guiacarros.com.br/ficha-carro/peugeot-2008-griffe-16-turbo-at-2024",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "2008",
+      "generation": 2,
+      "manufacturer": "peugeot",
+      "engine": "fiat-1.0-12v-t200",
+      "power": 130,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2024,
+      "description": "Segunda geração, feita na Argentina: Active, Allure e GT 1.0 turbo, incluindo a GT Hybrid (híbrida leve).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/2008",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-2008-active-10-turbo-flex-5p-aut-2025",
+        "https://guiacarros.com.br/ficha-carro/peugeot-2008-active-10-turbo-flex-5p-aut-2026",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "504",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-2.3-8v-xd-diesel",
+      "power": 70,
+      "torque": 13.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Picape 504 GD e GRD 2.3 diesel, importada da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/504",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-504-gd-23-diesel-1992",
+        "https://guiacarros.com.br/ficha-carro/peugeot-504-gd-23-diesel-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "Hoggar",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.4-8v-tu3-flex",
+      "power": 82,
+      "torque": 12.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Versões X-Line, XR, Active e Allure 1.4.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/hoggar",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-hoggar-x-line-14-2011",
+        "https://guiacarros.com.br/ficha-carro/peugeot-hoggar-x-line-14-2014",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "Hoggar",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Versão Escapade 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/hoggar",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-hoggar-escapade-16-16v-2010",
+        "https://guiacarros.com.br/ficha-carro/peugeot-hoggar-escapade-16-16v-2012",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "Partner",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.8-8v-xu7",
+      "power": 92,
+      "torque": 15.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Furgão 1.8, importado da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/partner-furgao",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-partner-furgao-18-1999",
+        "https://guiacarros.com.br/ficha-carro/peugeot-partner-furgao-18-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "Partner",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5",
+      "power": 110,
+      "torque": 15.6,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Furgão 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/partner-furgao",
+        "https://guiacarros.com.br/ficha-carro/peugeot-partner-furgao-16-16v-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "Partner",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Furgão 1.6 16V flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/partner-furgao",
+        "https://guiacarros.com.br/ficha-carro/peugeot-partner-furgao-16-16v-2008",
+        "https://guiacarros.com.br/ficha-carro/peugeot-partner-furgao-16-16v-2018",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "Partner",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 122,
+      "torque": 16.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Furgão 1.6 16V de 122 cv.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/partner-furgao",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-partner-furgao-16-16v-2020",
+        "https://guiacarros.com.br/ficha-carro/peugeot-partner-furgao-16-16v-2022",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "Partner",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Versão de passageiros, incluindo a Escapade.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/partner",
+        "https://guiacarros.com.br/ficha-carro/peugeot-partner-escapade-16-16v-2011",
+        "https://guiacarros.com.br/ficha-carro/peugeot-partner-16-16v-2013",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "Partner Rapid",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "fiat-1.4-8v-fire-evo",
+      "power": 86,
+      "torque": 12.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 2022,
+      "manufacturingPeriodEnd": 2025,
+      "description": "Furgão Business 1.4, com motor Fiat.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/partner-rapid",
+        "https://www.lexicarbrasil.com.br/peugeot/",
+        "https://guiacarros.com.br/ficha-carro/peugeot-partner-rapid-business-pack-14-2023",
+        "https://guiacarros.com.br/ficha-carro/peugeot-partner-rapid-business-pack-14-2025",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    },
+    {
+      "model": "Partner Rapid",
+      "generation": 1,
+      "manufacturer": "peugeot",
+      "engine": "fiat-1.3-8v-firefly",
+      "power": 107,
+      "torque": 13.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 2025,
+      "description": "Furgão Business Pack 1.3, com motor Fiat.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/peugeot/partner-rapid",
+        "https://guiacarros.com.br/ficha-carro/peugeot-partner-rapid-busin-pack-13-flex-mec-2025",
+        "https://guiacarros.com.br/ficha-carro/peugeot-partner-rapid-busin-pack-13-flex-mec-2026",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/44/models"
+      ]
+    }
+  ]
+}

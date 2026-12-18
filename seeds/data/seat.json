@@ -1,0 +1,149 @@
+{
+  "engines": [],
+  "vehicles": [
+    {
+      "model": "Ibiza",
+      "generation": 2,
+      "manufacturer": "seat",
+      "engine": "vw-1.8-8v-ea827",
+      "power": 90,
+      "torque": 14.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Ibiza SXE e GLX 1.8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/seat-ibiza-glx-18-1995",
+        "https://guiacarros.com.br/ficha-carro/seat-ibiza-sxe-18-1997",
+        "https://www.mobiauto.com.br/catalogo/carros/seat/ibiza/1997/hatch-sxe-1-8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/52/models"
+      ],
+      "review": "motor Volkswagen atribuído pela cilindrada e potência"
+    },
+    {
+      "model": "Cordoba",
+      "generation": 1,
+      "manufacturer": "seat",
+      "engine": "vw-1.8-8v-ea827",
+      "power": 90,
+      "torque": 14.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Cordoba SXE e GLX 1.8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/seat-cordoba-glx-18-1995",
+        "https://guiacarros.com.br/ficha-carro/seat-cordoba-sxe-18-1999",
+        "https://www.mobiauto.com.br/catalogo/carros/seat/cordoba/1997/sedan-sxe-1-8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/52/models"
+      ],
+      "review": "motor Volkswagen atribuído pela cilindrada e potência"
+    },
+    {
+      "model": "Ibiza",
+      "generation": 2,
+      "manufacturer": "seat",
+      "engine": "vw-1.6-8v-ea113",
+      "power": 101,
+      "torque": 14.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Ibiza 1.6 reestilizado.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/seat-ibiza-16-2000",
+        "https://guiacarros.com.br/ficha-carro/seat-ibiza-16-2002",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/52/models"
+      ],
+      "review": "motor Volkswagen atribuído pela cilindrada e potência"
+    },
+    {
+      "model": "Ibiza",
+      "generation": 2,
+      "manufacturer": "seat",
+      "engine": "vw-1.0-16v-ea111",
+      "power": 71,
+      "torque": 9.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Ibiza 1.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/seat-ibiza-10-16v-2001",
+        "https://guiacarros.com.br/ficha-carro/seat-ibiza-10-16v-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/52/models"
+      ],
+      "review": "motor Volkswagen atribuído pela cilindrada e potência"
+    },
+    {
+      "model": "Cordoba",
+      "generation": 1,
+      "manufacturer": "seat",
+      "engine": "vw-1.6-8v-ea113",
+      "power": 101,
+      "torque": 14.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Cordoba 1.6 reestilizado.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/seat-cordoba-16-2000",
+        "https://guiacarros.com.br/ficha-carro/seat-cordoba-16-2002",
+        "https://www.mobiauto.com.br/catalogo/carros/seat/cordoba/2002/sedan-sxe-1-6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/52/models"
+      ],
+      "review": "motor Volkswagen atribuído pela cilindrada e potência"
+    },
+    {
+      "model": "Cordoba Vario",
+      "generation": 1,
+      "manufacturer": "seat",
+      "engine": "vw-1.6-8v-ea113",
+      "power": 101,
+      "torque": 14.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Cordoba Vario 1.6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/seat-cordoba-16-2000",
+        "https://guiacarros.com.br/ficha-carro/seat-cordoba-16-2002",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/52/models"
+      ],
+      "review": "potência repetida do sedã; a Mobiauto traz 75 cv"
+    },
+    {
+      "model": "Inca",
+      "generation": 1,
+      "manufacturer": "seat",
+      "engine": "vw-1.6-8v-ea113",
+      "power": 90,
+      "torque": 13.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Furgão Inca 1.6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/seat-inca-16-1999",
+        "https://guiacarros.com.br/ficha-carro/seat-inca-16-2002",
+        "https://www.mobiauto.com.br/catalogo/carros/seat/inca/1999/1-6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/52/models"
+      ],
+      "review": "motor Volkswagen atribuído pela cilindrada e potência"
+    }
+  ]
+}

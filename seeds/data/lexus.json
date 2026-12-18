@@ -1,0 +1,633 @@
+{
+  "engines": [
+    {
+      "key": "toyota-3.3-24v-v6-3mz",
+      "manufacturer": "toyota",
+      "code": "3MZ-FE V6 3.3 24V",
+      "displacement": 3.3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Toyota_MZ_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "toyota-3.0-24v-2jz",
+      "manufacturer": "toyota",
+      "code": "2JZ-GE 3.0 24V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Toyota_JZ_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "toyota-2.5-24v-v6-4gr",
+      "manufacturer": "toyota",
+      "code": "4GR-FSE V6 2.5 24V",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Toyota_GR_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "toyota-3.0-24v-v6-3gr",
+      "manufacturer": "toyota",
+      "code": "3GR-FSE V6 3.0 24V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Toyota_GR_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "toyota-3.5-24v-v6-hibrido",
+      "manufacturer": "toyota",
+      "code": "8GR-FXS V6 3.5 24V Híbrido",
+      "displacement": 3.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Toyota_GR_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "toyota-4.0-32v-v8-1uz",
+      "manufacturer": "toyota",
+      "code": "1UZ-FE V8 4.0 32V",
+      "displacement": 4,
+      "fuelType": "Gasolina",
+      "valves": 32,
+      "cylinders": 8,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Toyota_UZ_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "toyota-4.3-32v-v8-3uz",
+      "manufacturer": "toyota",
+      "code": "3UZ-FE V8 4.3 32V",
+      "displacement": 4.3,
+      "fuelType": "Gasolina",
+      "valves": 32,
+      "cylinders": 8,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Toyota_UZ_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "toyota-4.6-32v-v8-1ur",
+      "manufacturer": "toyota",
+      "code": "1UR-FSE V8 4.6 32V",
+      "displacement": 4.6,
+      "fuelType": "Gasolina",
+      "valves": 32,
+      "cylinders": 8,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Toyota_UR_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "toyota-2.0-16v-8ar-turbo",
+      "manufacturer": "toyota",
+      "code": "8AR-FTS 2.0 16V Turbo",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Toyota_AR_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "toyota-2.5-16v-a25a-hibrido",
+      "manufacturer": "toyota",
+      "code": "A25A-FXS 2.5 16V Híbrido",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Toyota_Dynamic_Force_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "toyota-2.0-16v-m20a-hibrido",
+      "manufacturer": "toyota",
+      "code": "M20A-FXS 2.0 16V Híbrido",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Toyota_Dynamic_Force_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "toyota-2.4-16v-t24a-hibrido",
+      "manufacturer": "toyota",
+      "code": "T24A-FTS 2.4 16V Turbo Híbrido",
+      "displacement": 2.4,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Toyota_Dynamic_Force_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "LS",
+      "generation": 1,
+      "manufacturer": "lexus",
+      "engine": "toyota-4.0-32v-v8-1uz",
+      "power": 245,
+      "torque": 35.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1994,
+      "description": "LS 400 V8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-ls400-40-v8-1993",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ],
+      "review": "importação anterior a 2012 pode não ser oficial; confirmar"
+    },
+    {
+      "model": "LS",
+      "generation": 2,
+      "manufacturer": "lexus",
+      "engine": "toyota-4.0-32v-v8-1uz",
+      "power": 284,
+      "torque": 40.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 2000,
+      "description": "LS 400 de segunda geração.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-ls400-40-v8-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ],
+      "review": "importação anterior a 2012 pode não ser oficial; confirmar"
+    },
+    {
+      "model": "LS",
+      "generation": 3,
+      "manufacturer": "lexus",
+      "engine": "toyota-4.3-32v-v8-3uz",
+      "power": 281,
+      "torque": 42.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2006,
+      "description": "LS 430.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-ls430-43-v8-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ],
+      "review": "ficha única"
+    },
+    {
+      "model": "LS",
+      "generation": 4,
+      "manufacturer": "lexus",
+      "engine": "toyota-4.6-32v-v8-1ur",
+      "power": 347,
+      "torque": 46.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2017,
+      "description": "LS 460 L.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-ls460-l-46-v8-2010",
+        "https://guiacarros.com.br/ficha-carro/lexus-ls460-l-46-v8-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/ls-460/2008/l",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ]
+    },
+    {
+      "model": "LS",
+      "generation": 5,
+      "manufacturer": "lexus",
+      "engine": "toyota-3.5-24v-v6-hibrido",
+      "power": 299,
+      "torque": 37.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "LS 500h híbrido.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-ls500h-35-v6-2018",
+        "https://guiacarros.com.br/ficha-carro/lexus-ls500h-35-v6-2020",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ],
+      "review": "potência só do motor a combustão; a combinada não foi confirmada"
+    },
+    {
+      "model": "GS",
+      "generation": 1,
+      "manufacturer": "lexus",
+      "engine": "toyota-3.0-24v-2jz",
+      "power": 208,
+      "torque": 28,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1995,
+      "description": "GS 300 3.0 de seis cilindros em linha.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-gs300-30-1993",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ],
+      "review": "importação anterior a 2012 pode não ser oficial; confirmar"
+    },
+    {
+      "model": "ES",
+      "generation": 3,
+      "manufacturer": "lexus",
+      "engine": "toyota-3.0-24v-v6-1mz",
+      "power": 191,
+      "torque": 28.1,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "ES 300 3.0 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-es300-30-v6-1998",
+        "https://guiacarros.com.br/ficha-carro/lexus-es300-30-v6-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": 4,
+      "manufacturer": "lexus",
+      "engine": "toyota-3.3-24v-v6-3mz",
+      "power": 225,
+      "torque": 33.1,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2006,
+      "description": "ES 330.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-es330-33-v6-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ],
+      "review": "ficha única"
+    },
+    {
+      "model": "ES",
+      "generation": 6,
+      "manufacturer": "lexus",
+      "engine": "toyota-3.5-24v-v6-2gr",
+      "power": 277,
+      "torque": 35.3,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2018,
+      "description": "ES 350 3.5 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-es350-35-v6-2013",
+        "https://guiacarros.com.br/ficha-carro/lexus-es350-35-v6-2018",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ]
+    },
+    {
+      "model": "ES",
+      "generation": 7,
+      "manufacturer": "lexus",
+      "engine": "toyota-2.5-16v-a25a-hibrido",
+      "power": 211,
+      "torque": 22.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2025,
+      "description": "ES 300h. Híbrido. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/es-300h/2022/300h-2-5-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ],
+      "review": "algumas fichas trazem 218 cv"
+    },
+    {
+      "model": "IS",
+      "generation": 3,
+      "manufacturer": "lexus",
+      "engine": "toyota-2.5-24v-v6-4gr",
+      "power": 208,
+      "torque": 25.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2016,
+      "description": "IS 250 2.5 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-is250-25-v6-2014",
+        "https://guiacarros.com.br/ficha-carro/lexus-is250-25-v6-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/is-250/2014/2-5-v6-f-sport",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ]
+    },
+    {
+      "model": "IS",
+      "generation": 3,
+      "manufacturer": "lexus",
+      "engine": "toyota-3.0-24v-v6-3gr",
+      "power": 231,
+      "torque": 30.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2014,
+      "description": "IS 300 3.0 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-is300-30-v6-2012",
+        "https://guiacarros.com.br/ficha-carro/lexus-is300-30-v6-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/is-300/2012/3-0-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ]
+    },
+    {
+      "model": "CT",
+      "generation": 1,
+      "manufacturer": "lexus",
+      "engine": "toyota-1.8-16v-2zr-hibrido",
+      "power": 136,
+      "torque": 14.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2020,
+      "description": "CT 200h. Híbrido. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/ct-200h/2013/1-8-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ],
+      "review": "as fichas do Guia Carros trazem só os 99 cv do motor a combustão"
+    },
+    {
+      "model": "NX",
+      "generation": 1,
+      "manufacturer": "lexus",
+      "engine": "toyota-2.0-16v-8ar-turbo",
+      "power": 238,
+      "torque": 35.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2018,
+      "description": "NX 200t e NX 300 2.0 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-nx200t-luxury-20-turbo-2015",
+        "https://guiacarros.com.br/ficha-carro/lexus-nx200t-f-sport-20-turbo-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/nx-200t/2015/f-sport-2-0-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": 1,
+      "manufacturer": "lexus",
+      "engine": "toyota-2.5-16v-hibrido",
+      "power": 197,
+      "torque": 21.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2021,
+      "description": "NX 300h. Híbrido. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/nx-300/2019/2-5-300h-luxury-auto-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ]
+    },
+    {
+      "model": "NX",
+      "generation": 2,
+      "manufacturer": "lexus",
+      "engine": "toyota-2.5-16v-a25a-hibrido",
+      "power": 246,
+      "torque": 22.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2022,
+      "description": "NX 350h. Híbrido. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-nx350h-f-sport-25-2022",
+        "https://guiacarros.com.br/ficha-carro/lexus-nx350h-luxury-25-2022",
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/nx-350h/2022/f-sport-2-5-16v-aut-hibrido",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ],
+      "review": "fichas recentes trazem 192 cv"
+    },
+    {
+      "model": "NX",
+      "generation": 2,
+      "manufacturer": "lexus",
+      "engine": "toyota-2.5-16v-a25a-hibrido",
+      "power": 308,
+      "torque": 23.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "NX 450h+ híbrido plug-in. Híbrido. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/nx-450h/2025/2-5-phev-awd-cvt",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": 1,
+      "manufacturer": "lexus",
+      "engine": "toyota-3.0-24v-v6-1mz",
+      "power": 201,
+      "torque": 28.9,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2003,
+      "description": "RX 300 3.0 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-rx300-30-v6-2002",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ],
+      "review": "ficha única"
+    },
+    {
+      "model": "RX",
+      "generation": 3,
+      "manufacturer": "lexus",
+      "engine": "toyota-3.5-24v-v6-2gr",
+      "power": 277,
+      "torque": 35.3,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "RX 350 3.5 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-rx350-35-v6-2013",
+        "https://guiacarros.com.br/ficha-carro/lexus-rx350-f-sport-35-v6-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/rx-350/2012/3-5-v6-4wd-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": 4,
+      "manufacturer": "lexus",
+      "engine": "toyota-3.5-24v-v6-2gr",
+      "power": 305,
+      "torque": 38,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2020,
+      "description": "RX 350 de quarta geração.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lexus-rx350-35-v6-2016",
+        "https://guiacarros.com.br/ficha-carro/lexus-rx350-f-sport-35-v6-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/rx-350/2016/3-5-v6-luxury-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": 4,
+      "manufacturer": "lexus",
+      "engine": "toyota-3.5-24v-v6-hibrido",
+      "power": 308,
+      "torque": 34.2,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2022,
+      "description": "RX 450h. Híbrido. Potência combinada; torque do motor a combustão.",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"],
+      "review": "potência combinada de conhecimento geral; a ficha traz os 262 cv do motor a combustão"
+    },
+    {
+      "model": "RX",
+      "generation": 5,
+      "manufacturer": "lexus",
+      "engine": "toyota-2.4-16v-t24a-hibrido",
+      "power": 371,
+      "torque": 46,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2023,
+      "description": "RX 500h F Sport. Híbrido. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/rx-500h/2023/f-sport-2-4-16v-aut-hibrido",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ]
+    },
+    {
+      "model": "RX",
+      "generation": 5,
+      "manufacturer": "lexus",
+      "engine": "toyota-2.5-16v-a25a-hibrido",
+      "power": 308,
+      "torque": 23.6,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "RX 450h+ híbrido plug-in. Híbrido. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/rx-450h/2025/2-5-phev-awd-cvt",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ]
+    },
+    {
+      "model": "UX",
+      "generation": 1,
+      "manufacturer": "lexus",
+      "engine": "toyota-2.0-16v-m20a-hibrido",
+      "power": 181,
+      "torque": 18.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2024,
+      "description": "UX 250h. Híbrido. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/ux-250h/2024/dynamic-2-0-16v-aut-hibrido",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ],
+      "review": "as fichas trazem também 145 cv do motor a combustão"
+    },
+    {
+      "model": "UX",
+      "generation": 1,
+      "manufacturer": "lexus",
+      "engine": "toyota-2.0-16v-m20a-hibrido",
+      "power": 198,
+      "torque": 18.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "UX 300h. Híbrido. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/lexus/ux-300h/2025/2-0-vvt-i-hybrid-at",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/34/models"
+      ]
+    }
+  ]
+}

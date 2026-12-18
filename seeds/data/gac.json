@@ -1,0 +1,69 @@
+{
+  "engines": [
+    {
+      "key": "gac-1.5-16v-turbo",
+      "manufacturer": "gac",
+      "code": "GAC 1.5 16V Turbo",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/254/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "gac-2.0-16v-hibrido",
+      "manufacturer": "gac",
+      "code": "GAC 2.0 16V Híbrido",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/254/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "GS3",
+      "generation": 1,
+      "manufacturer": "gac",
+      "engine": "gac-1.5-16v-turbo",
+      "power": 170,
+      "torque": 25.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2026,
+      "description": "SUV GS3 1.5 turbo, versões Premium e Elite.",
+      "sources": [
+        "https://www.webmotors.com.br/gac/gs3/2027",
+        "https://mecanicaonline.com.br/2026/03/gac-lanca-gs3-primeiro-suv-a-combustao-da-marca-no-brasil/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/254/models"
+      ],
+      "review": "números vêm de resultado de busca; a Mobiauto publica os dados do GS4 para o GS3"
+    },
+    {
+      "model": "GS4",
+      "generation": 1,
+      "manufacturer": "gac",
+      "engine": "gac-2.0-16v-hibrido",
+      "power": 182,
+      "torque": 18.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "SUV GS4 híbrido, versões Premium e Elite. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/gac/gs4-hybrid/2025/premium",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/254/models"
+      ],
+      "review": "cilindrada de 2,0 litros não confirmada; torque combinado de 30,6 kgfm"
+    }
+  ]
+}

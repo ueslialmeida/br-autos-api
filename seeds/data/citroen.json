@@ -1,0 +1,1912 @@
+{
+  "engines": [
+    {
+      "key": "psa-1.9-16v-xu9",
+      "manufacturer": "peugeot",
+      "code": "XU9 1.9 16V",
+      "displacement": 1.9,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/PSA_XU_engine",
+        "https://guiacarros.com.br/catalogo/citroen/bx"
+      ],
+      "review": "acionamento por correia não confirmado na fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "AX GTi",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.4-8v-tu3",
+      "power": 100,
+      "torque": 12.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1995,
+      "description": "AX GTi 1.4. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/ax",
+        "https://guiacarros.com.br/ficha-carro/citroen-ax-gti-14-1992",
+        "https://guiacarros.com.br/ficha-carro/citroen-ax-gti-14-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "BX GTi",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.9-16v-xu9",
+      "power": 160,
+      "torque": 18.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1993,
+      "description": "BX GTi 1.9 16V, com suspensão hidropneumática. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/bx",
+        "https://guiacarros.com.br/ficha-carro/citroen-bx-gti-19-16v-1992",
+        "https://guiacarros.com.br/ficha-carro/citroen-bx-gti-19-16v-1993",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "ZX",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.9-8v-xu9",
+      "power": 130,
+      "torque": 16.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1993,
+      "description": "ZX Volcane 1.9. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/zx",
+        "https://guiacarros.com.br/ficha-carro/citroen-zx-volcane-19-1993",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "ZX",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.8-8v-xu7",
+      "power": 103,
+      "torque": 16,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1998,
+      "description": "ZX Furio e Paris 1.8 8V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/zx",
+        "https://guiacarros.com.br/ficha-carro/citroen-zx-furio-18-1995",
+        "https://guiacarros.com.br/ficha-carro/citroen-zx-paris-18-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "ZX 16V",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 155,
+      "torque": 19,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1996,
+      "description": "ZX Coupé 16V e Volcane 2.0 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/zx",
+        "https://guiacarros.com.br/ficha-carro/citroen-zx-coupe-20-16v-1994",
+        "https://guiacarros.com.br/ficha-carro/citroen-zx-coupe-20-16v-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "ZX 16V",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 167,
+      "torque": 20.1,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1997,
+      "description": "ZX Dakar 2.0 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/zx",
+        "https://guiacarros.com.br/ficha-carro/citroen-zx-dakar-20-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xantia",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-8v-xu10",
+      "power": 123,
+      "torque": 17.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Xantia SX e VSX 2.0 8V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xantia",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-vsx-20-1994",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-sx-20-1995",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/xantia/1997/sx-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xantia",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 157,
+      "torque": 19,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Xantia VSX e Activa 2.0 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xantia",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-activa-20-1995",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-sx-20-16v-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xantia",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-8v-xu10-turbo",
+      "power": 147,
+      "torque": 24,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Xantia Activa 2.0 turbo. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xantia",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-activa-20-turbo-1996",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-activa-20-turbo-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xantia",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.8-16v-xu7",
+      "power": 112,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Xantia SX 1.8 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xantia",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-sx-18-1996",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-sx-18-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xantia",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 132,
+      "torque": 18.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Xantia GLX e Exclusive 2.0 16V; algumas fichas trazem 135 cv. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xantia",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-glx-20-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "as fichas divergem entre 132 e 135 cv"
+    },
+    {
+      "model": "Xantia",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 126,
+      "torque": 18.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Xantia GLX 2.0 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xantia",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-glx-20-2001",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/xantia/2001/glx-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xantia",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "renault-3.0-24v-l7x",
+      "power": 194,
+      "torque": 27.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Xantia Exclusive e Activa V6 3.0 24V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xantia",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-activa-30-v6-1997",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-exclusive-30-v6-at-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xantia",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 132,
+      "torque": 18.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Xantia Break GLX 2.0 16V; algumas fichas trazem 135 cv. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xantia-break",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-break-glx-20-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "as fichas divergem entre 132 e 135 cv"
+    },
+    {
+      "model": "Xantia",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 126,
+      "torque": 18.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Xantia Break GLX 2.0 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xantia-break",
+        "https://guiacarros.com.br/ficha-carro/citroen-xantia-break-glx-20-2001",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/xantia-break/2001/glx-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "XM",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "renault-3.0-12v-z7x",
+      "power": 167,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1997,
+      "description": "XM Exclusive V6 3.0 12V, com suspensão hidropneumática. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xm",
+        "https://pt.wikipedia.org/wiki/Citro%C3%ABn_XM",
+        "https://guiacarros.com.br/ficha-carro/citroen-xm-exclusive-30-v6-1992",
+        "https://guiacarros.com.br/ficha-carro/citroen-xm-exclusive-30-v6-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "a Wikipédia cita 174 cv para o mesmo motor"
+    },
+    {
+      "model": "XM",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-8v-xu10-turbo",
+      "power": 150,
+      "torque": 23.9,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1995,
+      "description": "XM Sensation 2.0 turbo. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xm",
+        "https://pt.wikipedia.org/wiki/Citro%C3%ABn_XM",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "potência e torque da Wikipédia; o Guia Carros cita 23 kgfm"
+    },
+    {
+      "model": "XM",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "renault-3.0-24v-l7x",
+      "power": 194,
+      "torque": 27,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2000,
+      "description": "XM Exclusive V6 3.0 24V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xm",
+        "https://pt.wikipedia.org/wiki/Citro%C3%ABn_XM",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "potência e torque só da Wikipédia"
+    },
+    {
+      "model": "XM",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "renault-3.0-12v-z7x",
+      "power": 167,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1995,
+      "description": "XM Break Exclusive V6 3.0. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xm-break",
+        "https://guiacarros.com.br/ficha-carro/citroen-xm-break-exclusive-30-v6-1992",
+        "https://guiacarros.com.br/ficha-carro/citroen-xm-break-exclusive-30-v6-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Evasion",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 132,
+      "torque": 18.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Evasion GLX 2.0 16V, minivan de até oito lugares. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/evasion",
+        "https://guiacarros.com.br/ficha-carro/citroen-evasion-glx-20-16v-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xsara",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.8-8v-xu7",
+      "power": 103,
+      "torque": 16,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Xsara GLX 1.8 8V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-glx-18-8v-at-4-portas-1998",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-glx-18-8v-at-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "uma ficha de 1998 traz 101 cv"
+    },
+    {
+      "model": "Xsara",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.8-16v-xu7",
+      "power": 112,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Xsara GLX e Exclusive 1.8 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-glx-18-16v-1998",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-exclusive-18-16v-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xsara",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 132,
+      "torque": 18.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Xsara GLX e Exclusive 2.0 16V; algumas fichas trazem 126 ou 135 cv.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-glx-20-16v-at-2000",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-glx-20-16v-at-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "as fichas divergem entre 126, 132 e 135 cv"
+    },
+    {
+      "model": "Xsara",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 138,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Xsara Exclusive e Paris 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-paris-20-16v-2001",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-exclusive-20-16v-at-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xsara",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-tu5",
+      "power": 110,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2004,
+      "description": "Xsara GLX e Exclusive 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-glx-16-16v-2001",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-glx-16-16v-2003",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/xsara/2001/exclusive-1-6-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xsara",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.8-8v-xu7",
+      "power": 103,
+      "torque": 16,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Xsara Coupé GLX 1.8 8V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "potência repetida da versão de cinco portas"
+    },
+    {
+      "model": "Xsara",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.8-16v-xu7",
+      "power": 112,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Xsara Coupé GLX 1.8 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-glx-18-16v-2-portas-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xsara",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-tu5",
+      "power": 110,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Xsara Coupé GLX 1.6 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/xsara-coupe/2001/glx-1-6-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xsara VTS",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 167,
+      "torque": 20.1,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Xsara VTS 2.0 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-vts-20-16v-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xsara VTS",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.8-16v-xu7",
+      "power": 112,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Xsara VTS 1.8 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-vts-18-16v-1999",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-vts-18-16v-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xsara VTS",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-tu5",
+      "power": 110,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Xsara VTS 1.6 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "potência repetida da versão GLX 1.6"
+    },
+    {
+      "model": "Xsara VTS",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 138,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Xsara VTS 2.0 16V recalibrado. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-vts-20-16v-2002",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xsara",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.8-16v-xu7",
+      "power": 112,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Xsara Break GLX e Exclusive 1.8 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara-break",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-break-exclusive-18-16v-1998",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-break-exclusive-18-16v-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xsara",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-xu10",
+      "power": 126,
+      "torque": 18.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Xsara Break Exclusive 2.0 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara-break",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-break-exclusive-20-16v-at-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "a Mobiauto traz 135 cv"
+    },
+    {
+      "model": "Xsara",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 138,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Xsara Break Exclusive e Paris 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara-break",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-break-glx-20-16v-2001",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-break-exclusive-20-16v-at-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xsara",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-tu5",
+      "power": 110,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Xsara Break GLX e Exclusive 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara-break",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-break-glx-16-16v-at-2001",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-break-glx-16-16v-2003",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/xsara-break/2001/glx-1-6-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Berlingo",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.8-8v-xu7",
+      "power": 92,
+      "torque": 15.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Berlingo Multispace GLX 1.8.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/berlingo",
+        "https://guiacarros.com.br/ficha-carro/citroen-berlingo-glx-18-1998",
+        "https://guiacarros.com.br/ficha-carro/citroen-berlingo-glx-18-2002",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "parte das fichas traz 90 cv"
+    },
+    {
+      "model": "Berlingo",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-tu5",
+      "power": 110,
+      "torque": 15.6,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Berlingo Multispace GLX 1.6 16V. Importado da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/berlingo",
+        "https://guiacarros.com.br/ficha-carro/citroen-berlingo-glx-16-16v-2005",
+        "https://guiacarros.com.br/ficha-carro/citroen-berlingo-glx-16-16v-2007",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Berlingo",
+      "generation": 2,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 122,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2019,
+      "description": "Berlingo furgão 1.6 16V flex. Importado da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/berlingo",
+        "https://guiacarros.com.br/ficha-carro/citroen-berlingo-furgao-16-16v-2018",
+        "https://guiacarros.com.br/ficha-carro/citroen-berlingo-furgao-16-16v-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/berlingo/2018/furgao-1-6-16v-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xsara Picasso",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 118,
+      "torque": 19.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Versões GLS, GLX, Brasil e Etoile 2.0 16V, fabricadas em Porto Real.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara-picasso",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-picasso-glx-20-2001",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-picasso-glx-20-2004",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "o torque varia entre 19,4 e 20 kgfm nas fichas"
+    },
+    {
+      "model": "Xsara Picasso",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 138,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Versões GLX e Exclusive 2.0 16V, principalmente com câmbio automático.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara-picasso",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-picasso-exclusive-20-at-2004",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-picasso-exclusive-20-at-2011",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/xsara-picasso/2004/gx-2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Xsara Picasso",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-tu5",
+      "power": 110,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Xsara Picasso GLX 1.6 16V a gasolina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara-picasso",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-picasso-glx-16-2005",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-picasso-exclusive-16-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "a Mobiauto traz 15,6 kgfm"
+    },
+    {
+      "model": "Xsara Picasso",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Xsara Picasso GLX e Exclusive 1.6 16V flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/xsara-picasso",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-picasso-glx-16-2008",
+        "https://guiacarros.com.br/ficha-carro/citroen-xsara-picasso-exclusive-16-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/xsara-picasso/2007/glx-1-6-16v-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-tu5",
+      "power": 110,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Versões GLX, Exclusive e Ocimar Versolato 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-exclusive-16-2003",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-glx-16-2003",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3/2005/exclusive-1-6-16v-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.4-8v-tu3",
+      "power": 75,
+      "torque": 12.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2005,
+      "description": "C3 GLX 1.4 8V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-glx-14-2003",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3/2003/glx-1-4-8v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.4-8v-tu3-flex",
+      "power": 82,
+      "torque": 12.6,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Versões GLX, Exclusive e XTR 1.4 8V flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-glx-14-2006",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-exclusive-14-2012",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Versões GLX, Exclusive, Solaris e XTR 1.6 16V flex.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-exclusive-16-2006",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-solaris-16-at-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3/2009/exclusive-1-6-16v-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3",
+      "generation": 2,
+      "manufacturer": "citroen",
+      "engine": "psa-1.5-8v-flex",
+      "power": 93,
+      "torque": 14.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2017,
+      "description": "Segunda geração. Versões Origine, Tendance, Attraction e Exclusive 1.5.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-picasso-gl-15-2012",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-attraction-15-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3/2013/origine-1-5-8v-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3",
+      "generation": 2,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 122,
+      "torque": 16.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Versões Exclusive, Tendance, Style e Xbox One 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-exclusive-16-2013",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-style-16-at-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3/2014/xbox-one-edition-1-6-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3",
+      "generation": 2,
+      "manufacturer": "citroen",
+      "engine": "psa-1.2-12v-eb2-flex",
+      "power": 90,
+      "torque": 13,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Versões Start, Origine, Attraction, Tendance, Style e Urban Trail 1.2 de três cilindros.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-attraction-12-2017",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-attraction-12-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3/2016/tendance-puretech-1-2-12v-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3",
+      "generation": 2,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 118,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões Attraction, Exclusive, Urban Trail e 100 Anos 1.6 recalibradas.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-attraction-16-at-2018",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-attraction-16-at-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3/2018/attraction-1-6-vti-120-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3",
+      "generation": 3,
+      "manufacturer": "citroen",
+      "engine": "fiat-1.0-6v-firefly",
+      "power": 75,
+      "torque": 10.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2022,
+      "description": "Terceira geração, feita em Porto Real, com motor 1.0 Fiat: Live, Live Pack, Feel, First Edition e XTR.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-feel-10-2023",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-live-go-10-6v-5p-mec-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3/2022/live-pack-1-0-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3",
+      "generation": 3,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 120,
+      "torque": 15.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2022,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Versões Feel, Feel Pack, Live Pack e First Edition 1.6.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-feel-pack-16-at-2023",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-feel-16-2024",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3/2023/first-edition-1-6-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3",
+      "generation": 3,
+      "manufacturer": "citroen",
+      "engine": "fiat-1.0-12v-t200",
+      "power": 130,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2024,
+      "description": "C3 YOU! 1.0 turbo com câmbio CVT.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-you-10-flex-turbo-200-aut-2025",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-you-10-flex-turbo-200-aut-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3/2025/you-1-0-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Aircross",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Versões GL, GLX e Exclusive 1.6 16V, derivadas do C3 Picasso.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/aircross",
+        "https://guiacarros.com.br/ficha-carro/citroen-aircross-exclusive-16-at-2011",
+        "https://guiacarros.com.br/ficha-carro/citroen-aircross-gl-16-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/aircross/2011/exclusive-1-6-16v-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Aircross",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 122,
+      "torque": 16.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Versões Tendance, Exclusive, Atacama, Salomon, Live, Feel e Shine 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/aircross",
+        "https://guiacarros.com.br/ficha-carro/citroen-aircross-glx-atacama-16-at-2013",
+        "https://guiacarros.com.br/ficha-carro/citroen-aircross-live-16-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/aircross/2013/glx-atacama-1-6-16v-bva-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Aircross",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.5-8v-flex",
+      "power": 93,
+      "torque": 14.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2017,
+      "description": "Versões Start, Live e Salomon 1.5.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/aircross",
+        "https://guiacarros.com.br/ficha-carro/citroen-aircross-start-15-2016",
+        "https://guiacarros.com.br/ficha-carro/citroen-aircross-salomon-15-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/aircross/2016/live-1-5-8v-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Aircross",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 118,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Versões Live, Feel, Shine, Business e 100 Anos 1.6 recalibradas.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/aircross",
+        "https://guiacarros.com.br/ficha-carro/citroen-aircross-feel-16-at-2018",
+        "https://guiacarros.com.br/ficha-carro/citroen-aircross-100-anos-16-at-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/aircross/2018/1-6-16v-shine-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Aircross",
+      "generation": 2,
+      "manufacturer": "citroen",
+      "engine": "fiat-1.0-12v-t200",
+      "power": 130,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2023,
+      "description": "Segunda geração (C3 Aircross), de cinco ou sete lugares, 1.0 turbo com CVT: Feel, Feel Pack, Shine e XTR.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/aircross",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3-aircross/2024/feel-1-0-turbo-200-at",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3 Picasso",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Versões GL, GLX e Exclusive 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3-picasso",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-picasso-glx-16-at-2011",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-picasso-gl-16-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3-picasso/2011/gl-1-6-flex-16v-5p-mec",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3 Picasso",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 122,
+      "torque": 16.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Versões GLX, Tendance e Exclusive 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3-picasso",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-picasso-tendance-16-at-2013",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-picasso-exclusive-16-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3-picasso/2014/exclusive-1-6-vti-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C3 Picasso",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.5-8v-flex",
+      "power": 93,
+      "torque": 14.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Versões GL, GLX e Origine 1.5.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c3-picasso",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-picasso-gl-15-2012",
+        "https://guiacarros.com.br/ficha-carro/citroen-c3-picasso-origine-15-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c3-picasso/2013/glx-1-5-8v-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-tu5-flex",
+      "power": 113,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2014,
+      "description": "C4 GLX, Competition e Rock You 1.6 16V flex. Importado da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-glx-16-2009",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-competition-16-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c4/2013/glx-rock-you-1-6-16v-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10-flex",
+      "power": 151,
+      "torque": 21.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2014,
+      "description": "C4 GLX, Exclusive, Solaris, Tendance e Competition 2.0 16V flex. Importado da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-glx-20-at-2009",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-competition-20-at-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c4/2011/exclusive-sport-2-0-aut-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4 VTR",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2009,
+      "description": "C4 VTR 2.0 16V de três portas. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-vtr-20-2007",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-vtr-20-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c4-vtr/2006/2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4 Pallas",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2009,
+      "description": "C4 Pallas GLX e Exclusive 2.0 a gasolina. Importado da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4-pallas",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-pallas-exclusive-20-at-2008",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-pallas-exclusive-20-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c4-pallas/2008/exclusive-2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4 Pallas",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10-flex",
+      "power": 151,
+      "torque": 21.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2013,
+      "description": "C4 Pallas GLX e Exclusive 2.0 flex. Importado da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4-pallas",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-pallas-exclusive-20-2009",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-pallas-glx-20-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c4-pallas/2009/exclusive-2-0-16v-bva-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4 Lounge",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10-flex",
+      "power": 151,
+      "torque": 21.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2016,
+      "description": "C4 Lounge Origine, Tendance e Exclusive 2.0 flex. Importado da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4-lounge",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-lounge-tendance-20-at-2014",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-lounge-origine-20-at-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c4-lounge/2014/origine-2-0i",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4 Lounge",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2015,
+      "description": "C4 Lounge THP 1.6 turbo a gasolina. Importado da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4-lounge",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-lounge-exclusive-16-turbo-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c4-lounge/2014/exclusive-1-6-thp-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4 Lounge",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-thp-flex",
+      "power": 173,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2020,
+      "description": "C4 Lounge 1.6 turbo flex: Origine, Tendance, Exclusive, S, Live, Feel e Shine. Importado da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4-lounge",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-lounge-tendance-16-turbo-2016",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-lounge-100-anos-16-turbo-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c4-lounge/2015/exclusive-1-6-thp-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4 Cactus",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 122,
+      "torque": 16.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "C4 Cactus Live e Feel 1.6 com câmbio manual.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4-cactus",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-cactus-live-16-2019",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-cactus-feel-16-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c4-cactus/2019/1-6-live-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4 Cactus",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 118,
+      "torque": 16.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2022,
+      "description": "C4 Cactus Live, Feel e Shine 1.6 automático.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4-cactus",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-cactus-feel-16-at-2019",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-cactus-feel-business-16-pcd-2023",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c4-cactus/2019/1-6-feel-business-aut-flex-pcd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4 Cactus",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-ec5-flex",
+      "power": 120,
+      "torque": 15.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2022,
+      "manufacturingPeriodEnd": 2024,
+      "description": "C4 Cactus 1.6 recalibrado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4-cactus",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-cactus-feel-pack-16-2023",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-cactus-feel-16-at-2024",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4 Cactus",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-thp-flex",
+      "power": 173,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2024,
+      "description": "C4 Cactus Shine, Shine Pack e Noir 1.6 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4-cactus",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-cactus-shine-pack-16-turbo-2019",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-cactus-noir-16-turbo-2024",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c4-cactus/2019/1-6-thp-shine-pack-aut-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4 Picasso",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2014,
+      "description": "C4 Picasso 2.0 16V de cinco lugares. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4-picasso",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-picasso-20-2009",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-picasso-20-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c4-picasso/2009/2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C4 Picasso",
+      "generation": 2,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2019,
+      "description": "Segunda geração, Seduction e Intensive 1.6 THP. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c4-picasso",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-picasso-intensive-16-turbo-2016",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-picasso-intensive-16-turbo-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c4-picasso/2016/1-6-16v-thp-intensive-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Grand C4 Picasso",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Versão de sete lugares, 2.0 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/grand-c4-picasso",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-picasso-grand-20-2008",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-picasso-grand-20-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/grand-c4-picasso/2008/exclusive",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Grand C4 Picasso",
+      "generation": 2,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2019,
+      "description": "Segunda geração, sete lugares, 1.6 THP. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/grand-c4-picasso",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-picasso-grand-intensive-16-turbo-2016",
+        "https://guiacarros.com.br/ficha-carro/citroen-c4-picasso-grand-intensive-16-turbo-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/grand-c4-picasso/2016/seduction-1-6-16v-thp-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C5",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 138,
+      "torque": 19.4,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2005,
+      "description": "C5 Exclusive 2.0 16V, com suspensão hidroativa. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c5",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c5/2001/exclusive-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C5",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2008,
+      "description": "C5 Exclusive 2.0 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c5",
+        "https://guiacarros.com.br/ficha-carro/citroen-c5-exclusive-20-at-2005",
+        "https://guiacarros.com.br/ficha-carro/citroen-c5-exclusive-20-at-2009",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C5",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "renault-3.0-24v-l7x",
+      "power": 210,
+      "torque": 30,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2008,
+      "description": "C5 V6 3.0 24V automático. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c5",
+        "https://guiacarros.com.br/ficha-carro/citroen-c5-30-v6-at-2002",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ],
+      "review": "parte das fichas traz 29,1 kgfm"
+    },
+    {
+      "model": "C5",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 138,
+      "torque": 19.4,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2005,
+      "description": "C5 Break Exclusive 2.0 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c5-break",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c5-break/2001/exclusive-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C5",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2008,
+      "description": "C5 Break Exclusive 2.0 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c5-break",
+        "https://guiacarros.com.br/ficha-carro/citroen-c5-break-exclusive-20-at-2005",
+        "https://guiacarros.com.br/ficha-carro/citroen-c5-break-exclusive-20-at-2007",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C5",
+      "generation": 2,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Segunda geração, 2.0 16V automático. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c5",
+        "https://guiacarros.com.br/ficha-carro/citroen-c5-exclusive-20-at-2009",
+        "https://guiacarros.com.br/ficha-carro/citroen-c5-exclusive-20-at-2012",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C5",
+      "generation": 2,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2012,
+      "description": "C5 1.6 THP. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c5",
+        "https://guiacarros.com.br/ficha-carro/citroen-c5-16-turbo-2012",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C5",
+      "generation": 2,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 143,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2012,
+      "description": "C5 Tourer Exclusive 2.0 16V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c5-tourer",
+        "https://guiacarros.com.br/ficha-carro/citroen-c5-tourer-exclusive-20-at-2009",
+        "https://guiacarros.com.br/ficha-carro/citroen-c5-tourer-exclusive-20-at-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c5-tourer/2009/exclusive-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C6",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "renault-3.0-24v-l7x",
+      "power": 210,
+      "torque": 29.6,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2008,
+      "description": "C6 Exclusive V6 3.0 24V. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c6",
+        "https://guiacarros.com.br/ficha-carro/citroen-c6-exclusive-30-v6-2006",
+        "https://guiacarros.com.br/ficha-carro/citroen-c6-exclusive-30-v6-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c6/2007/3-0-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "C8",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-2.0-16v-ew10",
+      "power": 138,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2005,
+      "description": "C8 Exclusive 2.0 16V, minivan com portas corrediças. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/c8",
+        "https://guiacarros.com.br/ficha-carro/citroen-c8-exclusive-20-16v-2004",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/c8/2003/exclusive-2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "DS3",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2017,
+      "description": "DS3 1.6 THP de três portas. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/ds3",
+        "https://guiacarros.com.br/ficha-carro/citroen-ds3-16-turbo-2012",
+        "https://guiacarros.com.br/ficha-carro/citroen-ds3-sport-chic-16-turbo-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/ds-3/2012/1-6-16v-thp",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "DS4",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2016,
+      "description": "DS4 1.6 THP. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/ds4",
+        "https://guiacarros.com.br/ficha-carro/citroen-ds4-16-turbo-2012",
+        "https://guiacarros.com.br/ficha-carro/citroen-ds4-chic-16-turbo-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/ds-4/2012/1-6-turbo-16v-5p-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "DS5",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "psa-1.6-16v-thp",
+      "power": 165,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2018,
+      "description": "DS5 1.6 THP. Importado da França.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/ds5",
+        "https://guiacarros.com.br/ficha-carro/citroen-ds5-16-turbo-2013",
+        "https://guiacarros.com.br/ficha-carro/citroen-ds5-so-chic-16-turbo-2018",
+        "https://www.mobiauto.com.br/catalogo/carros/citroen/ds-5/2013/1-6-16v-thp-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Basalt",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "fiat-1.0-12v-t200",
+      "power": 130,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2024,
+      "description": "SUV cupê de Porto Real, 1.0 turbo com CVT: Feel, Shine, First Edition e Dark Edition.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/basalt",
+        "https://guiacarros.com.br/ficha-carro/citroen-basalt-shine-10-flex-tb-200-5p-aut-2025",
+        "https://guiacarros.com.br/ficha-carro/citroen-basalt-feel-10-flex-tb-200-5p-aut-2027",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    },
+    {
+      "model": "Basalt",
+      "generation": 1,
+      "manufacturer": "citroen",
+      "engine": "fiat-1.0-6v-firefly",
+      "power": 75,
+      "torque": 10.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Basalt 1.0 aspirado com câmbio manual: Feel e Dark Edition.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/citroen/basalt",
+        "https://guiacarros.com.br/ficha-carro/citroen-basalt-feel-10-flex-6v-5p-mec-2025",
+        "https://guiacarros.com.br/ficha-carro/citroen-basalt-dark-edition-10-5p-mec-2027",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/13/models"
+      ]
+    }
+  ]
+}

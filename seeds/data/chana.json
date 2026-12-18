@@ -1,0 +1,62 @@
+{
+  "engines": [],
+  "vehicles": [
+    {
+      "model": "Cargo",
+      "generation": 1,
+      "manufacturer": "chana",
+      "engine": "changan-1.0-8v-jl465",
+      "power": 53,
+      "torque": 7.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Picape Chana Cargo, cabine simples, estendida ou dupla.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-changan/cargo/2006/1-0-8v-cd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/136/models"
+      ],
+      "review": "motor sob os bancos dianteiros; layout aproximado"
+    },
+    {
+      "model": "Family",
+      "generation": 1,
+      "manufacturer": "chana",
+      "engine": "changan-1.0-8v-jl465",
+      "power": 53,
+      "torque": 7.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Chana Family, para passageiros.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-changan/family/2007/1-0-8v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/136/models"
+      ],
+      "review": "motor sob os bancos dianteiros; layout aproximado"
+    },
+    {
+      "model": "Utility",
+      "generation": 1,
+      "manufacturer": "chana",
+      "engine": "changan-1.0-8v-jl465",
+      "power": 53,
+      "torque": 7.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Chana Utility, furgão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-changan/utility/2007/1-0-8v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/136/models"
+      ],
+      "review": "motor sob os bancos dianteiros; layout aproximado"
+    }
+  ]
+}

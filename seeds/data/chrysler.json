@@ -1,0 +1,582 @@
+{
+  "engines": [
+    {
+      "key": "chrysler-1.8-16v-neon",
+      "manufacturer": "chrysler",
+      "code": "1.8 16V Neon",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Chrysler_1.8,_2.0_&_2.4_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "chrysler-2.4-16v-edz",
+      "manufacturer": "chrysler",
+      "code": "EDZ 2.4 16V",
+      "displacement": 2.4,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Chrysler_1.8,_2.0_&_2.4_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "mitsubishi-2.5-24v-6g73",
+      "manufacturer": "mitsubishi",
+      "code": "6G73 V6 2.5 24V",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Mitsubishi_6G7_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "chrysler-3.3-12v-v6",
+      "manufacturer": "chrysler",
+      "code": "EGA V6 3.3 12V",
+      "displacement": 3.3,
+      "fuelType": "Gasolina",
+      "valves": 12,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Chrysler_3.3_&_3.8_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "chrysler-3.5-24v-v6",
+      "manufacturer": "chrysler",
+      "code": "EGE/EGG V6 3.5 24V",
+      "displacement": 3.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Chrysler_SOHC_V6_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Neon",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-1.8-16v-neon",
+      "power": 115,
+      "torque": 15.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Neon LE e Sport 1.8 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-neon-le-18-1997",
+        "https://guiacarros.com.br/ficha-carro/chrysler-neon-le-18-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "Neon",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-2.0-16v-420a",
+      "power": 133,
+      "torque": 17.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Neon LE, Highline e Sport 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-neon-le-20-1996",
+        "https://guiacarros.com.br/ficha-carro/chrysler-neon-le-20-2001",
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/neon/1997/le-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "Stratus",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-2.0-16v-420a",
+      "power": 133,
+      "torque": 17.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Stratus LE e LX 2.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-stratus-le-20-1996",
+        "https://guiacarros.com.br/ficha-carro/chrysler-stratus-le-20-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "Stratus",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "mitsubishi-2.5-24v-6g73",
+      "power": 163,
+      "torque": 22.2,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Stratus LX 2.5 V6 automático.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-stratus-lx-25-v6-1996",
+        "https://guiacarros.com.br/ficha-carro/chrysler-stratus-lx-25-v6-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ],
+      "review": "a Mobiauto traz 161 cv"
+    },
+    {
+      "model": "Stratus",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "mitsubishi-2.5-24v-6g73",
+      "power": 163,
+      "torque": 22.2,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Stratus LX Conversível 2.5 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-stratus-cabriolet-lx-25-v6-1997",
+        "https://guiacarros.com.br/ficha-carro/chrysler-stratus-cabriolet-lx-25-v6-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "PT Cruiser",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-2.0-16v-420a",
+      "power": 141,
+      "torque": 19.2,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2004,
+      "description": "PT Cruiser Limited 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-pt-cruiser-limited-20-2003",
+        "https://guiacarros.com.br/ficha-carro/chrysler-pt-cruiser-limited-20-2004",
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/pt-cruiser/2000/limited-2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "PT Cruiser",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-2.4-16v-edz",
+      "power": 143,
+      "torque": 22.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2010,
+      "description": "PT Cruiser Limited, Classic e Touring 2.4 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-pt-cruiser-limited-24-2005",
+        "https://guiacarros.com.br/ficha-carro/chrysler-pt-cruiser-classic-24-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/pt-cruiser/2005/limited-2-4-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ],
+      "review": "a Mobiauto traz 21 a 21,8 kgfm"
+    },
+    {
+      "model": "PT Cruiser",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-2.4-16v-edz",
+      "power": 143,
+      "torque": 22.4,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2008,
+      "description": "PT Cruiser Cabrio 2.4 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-pt-cruiser-limited-24-2005",
+        "https://guiacarros.com.br/ficha-carro/chrysler-pt-cruiser-classic-24-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/pt-cruiser-cabriolet/2006/2-4-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ],
+      "review": "torque da ficha do hatch"
+    },
+    {
+      "model": "Caravan",
+      "generation": 3,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-2.4-16v-edz",
+      "power": 149,
+      "torque": 23,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Caravan SE 2.4 de sete lugares.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-caravan-se-24-1998",
+        "https://guiacarros.com.br/ficha-carro/chrysler-caravan-se-24-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ],
+      "review": "a Mobiauto traz 147 cv"
+    },
+    {
+      "model": "Caravan",
+      "generation": 2,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-3.3-12v-v6",
+      "power": 164,
+      "torque": 26.8,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Caravan 3.3 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-caravan-se-33-v6-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ],
+      "review": "ficha única de 1994"
+    },
+    {
+      "model": "Caravan",
+      "generation": 3,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-3.3-12v-v6",
+      "power": 160,
+      "torque": 28,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Caravan LE 3.3 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-caravan-le-33-v6-1997",
+        "https://guiacarros.com.br/ficha-carro/chrysler-caravan-le-33-v6-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "Caravan",
+      "generation": 4,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-3.3-12v-v6",
+      "power": 182,
+      "torque": 28.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Caravan LX 3.3 V6.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/caravan/2004/lx-3-3-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ],
+      "review": "potência e torque da Mobiauto"
+    },
+    {
+      "model": "Grand Caravan",
+      "generation": 3,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-3.3-12v-v6",
+      "power": 160,
+      "torque": 28,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Grand Caravan SE e LE 3.3 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-grand-caravan-le-33-v6-1997",
+        "https://guiacarros.com.br/ficha-carro/chrysler-grand-caravan-le-33-v6-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ],
+      "review": "a Mobiauto traz 182 cv para os mesmos anos"
+    },
+    {
+      "model": "Grand Caravan",
+      "generation": 4,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-3.3-12v-v6",
+      "power": 182,
+      "torque": 29,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Grand Caravan SE, LE, Sport e Limited 3.3 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-grand-caravan-limited-33-v6-2002",
+        "https://guiacarros.com.br/ficha-carro/chrysler-grand-caravan-limited-33-v6-2007",
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/grand-caravan/1993/le-4x2-3-3-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "Grand Caravan",
+      "generation": 3,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-3.8-12v-v6",
+      "power": 180,
+      "torque": 33.1,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Grand Caravan LX 3.8 V6 com tração integral.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/grand-caravan/1998/lx-4x4-3-8-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "Town & Country",
+      "generation": 5,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-3.8-12v-v6",
+      "power": 193,
+      "torque": 31.1,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Town & Country Limited 3.8 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-town-country-limited-38-v6-2008",
+        "https://guiacarros.com.br/ficha-carro/chrysler-town-country-limited-38-v6-2010",
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/town-country/2008/3-8-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "Town & Country",
+      "generation": 5,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-3.6-24v-v6",
+      "power": 283,
+      "torque": 36,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Town & Country Touring e Limited 3.6 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-town-country-limited-36-v6-2011",
+        "https://guiacarros.com.br/ficha-carro/chrysler-town-country-limited-36-v6-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/town-country/2012/touring-3-6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "Vision",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-3.5-24v-v6",
+      "power": 211,
+      "torque": 30.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Vision 3.5 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-vision-35-v6-1994",
+        "https://guiacarros.com.br/ficha-carro/chrysler-vision-35-v6-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "300M",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-3.5-24v-v6",
+      "power": 254,
+      "torque": 34.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "300M 3.5 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-300m-35-v6-1999",
+        "https://guiacarros.com.br/ficha-carro/chrysler-300m-35-v6-2001",
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/300m/1998/3-5-v6-24v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "Sebring",
+      "generation": 2,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-2.7-24v-v6",
+      "power": 203,
+      "torque": 26.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Sebring LX 2.7 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-sebring-lx-27-v6-2001",
+        "https://guiacarros.com.br/ficha-carro/chrysler-sebring-lx-27-v6-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "300C",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-3.5-24v-v6",
+      "power": 249,
+      "torque": 34.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2009,
+      "description": "300C 3.5 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-300c-35-v6-2007",
+        "https://guiacarros.com.br/ficha-carro/chrysler-300c-35-v6-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/300c/2008/3-5-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "300C",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-5.7-16v-v8",
+      "power": 340,
+      "torque": 53.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2009,
+      "description": "300C 5.7 V8 HEMI.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-300c-57-v8-2005",
+        "https://guiacarros.com.br/ficha-carro/chrysler-300c-touring-57-v8-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/300c/2005/5-7-v8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "300C",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-5.7-16v-v8",
+      "power": 340,
+      "torque": 53.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2009,
+      "description": "300C Touring 5.7 V8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-300c-57-v8-2005",
+        "https://guiacarros.com.br/ficha-carro/chrysler-300c-touring-57-v8-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/300c-touring/2006/5-7-v8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "300C",
+      "generation": 1,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-6.1-16v-v8",
+      "power": 431,
+      "torque": 58.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2010,
+      "description": "300C SRT8 6.1 V8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-300c-srt8-61-v8-2006",
+        "https://guiacarros.com.br/ficha-carro/chrysler-300c-srt8-61-v8-2010",
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/300c/2006/srt8-6-1-v8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ],
+      "review": "a Mobiauto traz 58 kgfm"
+    },
+    {
+      "model": "300C",
+      "generation": 2,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-3.6-24v-v6",
+      "power": 286,
+      "torque": 34.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Segunda geração, 3.6 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-300c-36-v6-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/chrysler/300c/2011/3-6-v6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    },
+    {
+      "model": "300C",
+      "generation": 2,
+      "manufacturer": "chrysler",
+      "engine": "chrysler-3.6-24v-v6",
+      "power": 296,
+      "torque": 36,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2016,
+      "description": "300C 3.6 V6 reestilizado.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/chrysler-300c-36-v6-2015",
+        "https://guiacarros.com.br/ficha-carro/chrysler-300c-36-v6-2016",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/12/models"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "engines": [
+    {
+      "key": "daihatsu-0.8-6v-ed",
+      "manufacturer": "daihatsu",
+      "code": "ED 0.8 6V",
+      "displacement": 0.8,
+      "fuelType": "Gasolina",
+      "valves": 6,
+      "cylinders": 3,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Daihatsu_H-series_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "daihatsu-1.3-16v-hc",
+      "manufacturer": "daihatsu",
+      "code": "HC-E 1.3 16V",
+      "displacement": 1.3,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Daihatsu_H-series_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "daihatsu-1.5-16v-he",
+      "manufacturer": "daihatsu",
+      "code": "HE-E 1.5 16V",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Daihatsu_H-series_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "daihatsu-1.6-16v-hd",
+      "manufacturer": "daihatsu",
+      "code": "HD-E 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Daihatsu_H-series_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Cuore",
+      "generation": 1,
+      "manufacturer": "daihatsu",
+      "engine": "daihatsu-0.8-6v-ed",
+      "power": 44,
+      "torque": 6.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Cuore 0.8 de três cilindros.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daihatsu-cuore-csl-085-1995",
+        "https://guiacarros.com.br/ficha-carro/daihatsu-cuore-csl-085-1997",
+        "https://www.mobiauto.com.br/catalogo/carros/daihatsu/cuore/1995/cs-0-85-i",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/16/models"
+      ]
+    },
+    {
+      "model": "Charade",
+      "generation": 1,
+      "manufacturer": "daihatsu",
+      "engine": "daihatsu-1.3-16v-hc",
+      "power": 84,
+      "torque": 10.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Charade 1.3 16V hatch.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daihatsu-charade-tx-13-1995",
+        "https://www.mobiauto.com.br/catalogo/carros/daihatsu/charade/1995/hatch-tsi-1-3-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/16/models"
+      ]
+    },
+    {
+      "model": "Charade",
+      "generation": 1,
+      "manufacturer": "daihatsu",
+      "engine": "daihatsu-1.3-16v-hc",
+      "power": 84,
+      "torque": 10.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Charade Sedan 1.3 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daihatsu-charade-tx-13-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/16/models"
+      ],
+      "review": "potência repetida do hatch"
+    },
+    {
+      "model": "Charade",
+      "generation": 1,
+      "manufacturer": "daihatsu",
+      "engine": "daihatsu-1.5-16v-he",
+      "power": 95,
+      "torque": 12.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Charade Sedan 1.5.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daihatsu-charade-sedan-15-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/16/models"
+      ]
+    },
+    {
+      "model": "Applause",
+      "generation": 1,
+      "manufacturer": "daihatsu",
+      "engine": "daihatsu-1.6-16v-hd",
+      "power": 105,
+      "torque": 13.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Applause 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daihatsu-applause-16-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/16/models"
+      ]
+    },
+    {
+      "model": "Gran Move",
+      "generation": 1,
+      "manufacturer": "daihatsu",
+      "engine": "daihatsu-1.5-16v-he",
+      "power": 90,
+      "torque": 12.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Gran Move 1.5 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daihatsu-gran-move-cx-15-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/16/models"
+      ]
+    },
+    {
+      "model": "Gran Move",
+      "generation": 1,
+      "manufacturer": "daihatsu",
+      "engine": "daihatsu-1.6-16v-hd",
+      "power": 91,
+      "torque": 12.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Gran Move 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daihatsu-gran-move-cx-16-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/16/models"
+      ],
+      "review": "ficha única"
+    },
+    {
+      "model": "Feroza",
+      "generation": 1,
+      "manufacturer": "daihatsu",
+      "engine": "daihatsu-1.6-16v-hd",
+      "power": 95,
+      "torque": 13.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Jipe Feroza DX e SX 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daihatsu-feroza-sx-16-1995",
+        "https://guiacarros.com.br/ficha-carro/daihatsu-feroza-sx-16-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/16/models"
+      ]
+    },
+    {
+      "model": "Terios",
+      "generation": 1,
+      "manufacturer": "daihatsu",
+      "engine": "daihatsu-1.3-16v-hc",
+      "power": 82,
+      "torque": 10.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Terios 1.3 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daihatsu-terios-sx-13-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/16/models"
+      ]
+    }
+  ]
+}

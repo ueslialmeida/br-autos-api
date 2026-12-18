@@ -1,0 +1,1154 @@
+{
+  "engines": [
+    {
+      "key": "jaguar-4.0-24v-aj16",
+      "manufacturer": "jaguar",
+      "code": "AJ16 4.0 24V",
+      "displacement": 4,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Jaguar_AJ6_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "jaguar-6.0-24v-v12",
+      "manufacturer": "jaguar",
+      "code": "V12 6.0 24V",
+      "displacement": 6,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 12,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Jaguar_V12_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "jaguar-4.0-32v-ajv8",
+      "manufacturer": "jaguar",
+      "code": "AJ26 V8 4.0 32V",
+      "displacement": 4,
+      "fuelType": "Gasolina",
+      "valves": 32,
+      "cylinders": 8,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Jaguar_AJ-V8_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "jaguar-4.2-32v-ajv8",
+      "manufacturer": "jaguar",
+      "code": "AJ34 V8 4.2 32V",
+      "displacement": 4.2,
+      "fuelType": "Gasolina",
+      "valves": 32,
+      "cylinders": 8,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Jaguar_AJ-V8_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "XJ",
+      "generation": 3,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.0-24v-aj16",
+      "power": 241,
+      "torque": 38.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1997,
+      "description": "XJ-6 4.0 de seis cilindros em linha.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xj6-40-1995",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xj6-40-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XJ",
+      "generation": 3,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-6.0-24v-v12",
+      "power": 320,
+      "torque": 48.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1997,
+      "description": "XJ-12 6.0 V12.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xj12-60-v12-1995",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xj12-60-v12-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XJS",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-6.0-24v-v12",
+      "power": 320,
+      "torque": 48.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1995,
+      "description": "XJS 6.0 V12.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xj12-60-v12-1995",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xj12-60-v12-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ],
+      "review": "potência e torque repetidos do XJ-12"
+    },
+    {
+      "model": "XJ",
+      "generation": 4,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.0-32v-ajv8",
+      "power": 284,
+      "torque": 38.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2002,
+      "description": "XJ-8 4.0 V8: Executive, Sovereign, Centenary e Daimler.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xj8-executive-40-v8-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ],
+      "review": "a Mobiauto traz 290 cv"
+    },
+    {
+      "model": "XJ",
+      "generation": 5,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.2-32v-ajv8",
+      "power": 300,
+      "torque": 41.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2009,
+      "description": "XJ-8 4.2 V8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-s-type-42-v8-2005",
+        "https://guiacarros.com.br/ficha-carro/jaguar-s-type-42-v8-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xj-8/2007/supercharger-4-2-v8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ],
+      "review": "torque repetido do S-Type 4.2"
+    },
+    {
+      "model": "XJR",
+      "generation": 5,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.2-32v-ajv8-sc",
+      "power": 400,
+      "torque": 54.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2009,
+      "description": "XJR e XJ Super 4.2 V8 com compressor.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xj-8/2007/supercharger-super-4-2-v8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XJ",
+      "generation": 6,
+      "manufacturer": "jaguar",
+      "engine": "ford-2.0-16v-ecoboost",
+      "power": 240,
+      "torque": 34.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2014,
+      "description": "XJ 2.0 turbo.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xj/2014/2-0-gtdi-premium-luxury",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ],
+      "review": "a Mobiauto marca diesel"
+    },
+    {
+      "model": "XJ",
+      "generation": 6,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-3.0-24v-aj126",
+      "power": 340,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2019,
+      "description": "XJ 3.0 V6 com compressor: Portfolio e R-Sport.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xj-30-v6-2015",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xj-r-sport-30-v6-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xj/2014/3-0-v6-s-c-portfolio",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XJ",
+      "generation": 6,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-5.0-32v-ajv8-sc",
+      "power": 510,
+      "torque": 63.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2015,
+      "description": "XJ Supersport 5.0 V8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xj-supersport-50-v8-2010",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xj-supersport-50-v8-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xj/2012/5-0-v8-supercharged-supersport",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XK",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.0-32v-ajv8",
+      "power": 284,
+      "torque": 38.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 2002,
+      "description": "XK8 Coupé 4.0.",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"],
+      "review": "potência repetida do XJ-8"
+    },
+    {
+      "model": "XK",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.0-32v-ajv8",
+      "power": 284,
+      "torque": 38.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 2002,
+      "description": "XK8 Conversível 4.0.",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"],
+      "review": "potência repetida do XJ-8"
+    },
+    {
+      "model": "XK",
+      "generation": 2,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.2-32v-ajv8",
+      "power": 298,
+      "torque": 41.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2010,
+      "description": "XK8 Coupé 4.2.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xk-42-v8-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XK",
+      "generation": 2,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.2-32v-ajv8",
+      "power": 298,
+      "torque": 41.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2010,
+      "description": "XK8 Conversível 4.2.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xk-42-v8-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XKR",
+      "generation": 2,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.2-32v-ajv8-sc",
+      "power": 420,
+      "torque": 57.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2009,
+      "description": "XKR Coupé 4.2.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xk-r-42-v8-supercharged-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XKR",
+      "generation": 2,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.2-32v-ajv8-sc",
+      "power": 420,
+      "torque": 57.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2009,
+      "description": "XKR Conversível 4.2.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xk-r-42-v8-supercharged-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XKR",
+      "generation": 2,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-5.0-32v-ajv8-sc",
+      "power": 510,
+      "torque": 63.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2014,
+      "description": "XKR Coupé 5.0.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xk/2010/r-8-5-0-v8-conversivel",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XKR",
+      "generation": 2,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-5.0-32v-ajv8-sc",
+      "power": 510,
+      "torque": 63.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2012,
+      "description": "XKR Conversível 5.0.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xk/2010/r-8-5-0-v8-conversivel",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XKR",
+      "generation": 2,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-5.0-32v-ajv8-sc",
+      "power": 550,
+      "torque": 69.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2015,
+      "description": "XKR-S Coupé.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xk-r-s-50-v8-supercharged-2014",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xk-r-s-50-v8-supercharged-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xk/2013/5-0-v8-supercharged-r-s",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "S-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "ford-3.0-24v-v6-duratec",
+      "power": 240,
+      "torque": 29.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2008,
+      "description": "S-Type 3.0 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-s-type-30-v6-1999",
+        "https://guiacarros.com.br/ficha-carro/jaguar-s-type-30-v6-2004",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/s-type/1999/3-0-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ],
+      "review": "o torque varia de 29,9 a 30,6 kgfm"
+    },
+    {
+      "model": "S-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.2-32v-ajv8",
+      "power": 300,
+      "torque": 41.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2008,
+      "description": "S-Type 4.2 V8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-s-type-42-v8-2005",
+        "https://guiacarros.com.br/ficha-carro/jaguar-s-type-42-v8-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/s-type/2002/r-4-2-v8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "S-Type R",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.2-32v-ajv8-sc",
+      "power": 400,
+      "torque": 56.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2008,
+      "description": "S-Type R 4.2 V8 com compressor.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/s-type/2007/supercharged-r-4-2-v8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "X-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "ford-2.5-24v-v6-duratec",
+      "power": 196,
+      "torque": 24.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2009,
+      "description": "X-Type 2.5 V6 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-x-type-se-25-v6-2002",
+        "https://guiacarros.com.br/ficha-carro/jaguar-x-type-estate-25-v6-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ],
+      "review": "algumas fichas trazem 194 cv"
+    },
+    {
+      "model": "X-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "ford-3.0-24v-v6-duratec",
+      "power": 231,
+      "torque": 29,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2009,
+      "description": "X-Type 3.0 V6 4x4.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/x-type/2001/x-type-3-0-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "X-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "ford-3.0-24v-v6-duratec",
+      "power": 231,
+      "torque": 28.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2009,
+      "description": "X-Type Estate 3.0 V6.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/x-type-estate/2005/3-0-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XF",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "ford-3.0-24v-v6-duratec",
+      "power": 238,
+      "torque": 29.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2012,
+      "description": "XF 3.0 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-30-v6-2009",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-30-v6-2011",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xf/2008/3-0-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XF",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.2-32v-ajv8",
+      "power": 298,
+      "torque": 41.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2010,
+      "description": "XF 4.2 V8.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xf/2008/4-2-v8-premium-luxury",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XF",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-4.2-32v-ajv8-sc",
+      "power": 416,
+      "torque": 57.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2009,
+      "description": "XF SV8 4.2 com compressor.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xf/2008/4-2-v8-supercharged",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XF",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-5.0-32v-ajv8",
+      "power": 385,
+      "torque": 52.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2012,
+      "description": "XF 5.0 V8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-50-v8-2010",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-50-v8-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xf/2010/5-0-v8-premium-luxury",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XFR",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-5.0-32v-ajv8-sc",
+      "power": 510,
+      "torque": 63.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2015,
+      "description": "XFR 5.0 V8 com compressor.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-r-50-v8-supercharged-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xf/2009/r-5-0-v8-supercharged",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XFR",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-5.0-32v-ajv8-sc",
+      "power": 550,
+      "torque": 69.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2015,
+      "description": "XFR-S.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xf/2014/r-s-5-0-v8-s-c",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XF",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "ford-2.0-16v-ecoboost",
+      "power": 240,
+      "torque": 34.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2015,
+      "description": "XF 2.0 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-20-turbo-2013",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-r-sport-20-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xf/2010/xf-4-2-v8-32v-300cv-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XF",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-3.0-24v-aj126",
+      "power": 340,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2015,
+      "description": "XF 3.0 V6 com compressor.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-portfolio-30-v6-supercharged-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xf/2013/3-0-portfolio",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XF",
+      "generation": 2,
+      "manufacturer": "jaguar",
+      "engine": "ford-2.0-16v-ecoboost",
+      "power": 240,
+      "torque": 34.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2017,
+      "description": "XF 2.0 GTDi de nova geração.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-20-turbo-2013",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-r-sport-20-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xf/2010/xf-4-2-v8-32v-300cv-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XF",
+      "generation": 2,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-3.0-24v-aj126",
+      "power": 380,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2018,
+      "description": "XF S 3.0 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-s-30-v6-supercharged-2016",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-s-30-v6-supercharged-2018",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xf/2016/3-0-v6-s-c-s",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XF",
+      "generation": 2,
+      "manufacturer": "jaguar",
+      "engine": "land-rover-2.0-16v-ingenium",
+      "power": 250,
+      "torque": 37.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "XF 2.0 Ingenium.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-r-sport-p250-20-2018",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xf-r-sport-p250-20-2020",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XE",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "ford-2.0-16v-ecoboost",
+      "power": 240,
+      "torque": 34.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2017,
+      "description": "XE Pure e R-Sport 2.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xe-r-sport-20-turbo-2016",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xe-pure-20-turbo-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xe/2016/2-0-gtdi-r-sport",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XE",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-3.0-24v-aj126",
+      "power": 340,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2017,
+      "description": "XE S 3.0 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xe-s-30-v6-supercharged-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xe/2016/3-0-v6-s-c-s",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XE",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-3.0-24v-aj126",
+      "power": 380,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2019,
+      "description": "XE S de 380 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xe-s-30-v6-supercharged-2018",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xe/2019/3-0-s-c-s",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "XE",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "land-rover-2.0-16v-ingenium",
+      "power": 250,
+      "torque": 37.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2021,
+      "description": "XE 2.0 Ingenium.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-xe-r-sport-p250-20-turbo-2018",
+        "https://guiacarros.com.br/ficha-carro/jaguar-xe-r-dynamic-s-20-turbo-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/xe/2018/2-0-r-sport-250",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-3.0-24v-aj126",
+      "power": 340,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2018,
+      "description": "F-Type Conversível 3.0 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-roadster-30-v6-2014",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-pace-r-dynamic-se-30-2023",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-type/2014/3-0-v6-s-c",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-3.0-24v-aj126",
+      "power": 380,
+      "torque": 46.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2021,
+      "description": "F-Type S e R-Dynamic Conversível.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-roadster-s-30-v6-2014",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-roadster-r-dynamic-30-v6-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-type/2014/3-0-v6-s-s-c",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-3.0-24v-aj126",
+      "power": 340,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2018,
+      "description": "F-Type Coupé 3.0 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-roadster-30-v6-2014",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-pace-r-dynamic-se-30-2023",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-type/2014/3-0-v6-s-c",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-3.0-24v-aj126",
+      "power": 380,
+      "torque": 46.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2021,
+      "description": "F-Type S e R-Dynamic Coupé.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-roadster-s-30-v6-2014",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-roadster-r-dynamic-30-v6-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-type/2014/3-0-v6-s-s-c",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-5.0-32v-ajv8-sc",
+      "power": 495,
+      "torque": 63.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2015,
+      "description": "F-Type V8 S Conversível.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-roadster-s-50-v8-2014",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-roadster-s-50-v8-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-type/2014/5-0-v8-s-s-c",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-5.0-32v-ajv8-sc",
+      "power": 550,
+      "torque": 69.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2017,
+      "description": "F-Type R Coupé 5.0 V8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-coupe-r-50-v8-2015",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-pace-svr-50-v8-2024",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-type/2015/5-0-v8-r-coupe",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-5.0-32v-ajv8-sc",
+      "power": 575,
+      "torque": 71.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2020,
+      "description": "F-Type SVR.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-coupe-svr-50-v8-awd-2017",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-coupe-svr-50-v8-awd-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-type/2017/5-0-v8-s-c-svr-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "land-rover-2.0-16v-ingenium",
+      "power": 300,
+      "torque": 40.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2024,
+      "description": "F-Type 2.0 R-Dynamic Coupé.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-coupe-r-dynamic-20-2019",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-pace-r-dynamic-se-20-phev-2025",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-type/2017/f-type-s-supercharged-conversivel-3-0-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Type",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "land-rover-2.0-16v-ingenium",
+      "power": 300,
+      "torque": 40.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2024,
+      "description": "F-Type 2.0 R-Dynamic e 75 Conversível.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-coupe-r-dynamic-20-2019",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-pace-r-dynamic-se-20-phev-2025",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-type/2017/f-type-s-supercharged-conversivel-3-0-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Pace",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "land-rover-2.0-16v-ingenium-diesel",
+      "power": 180,
+      "torque": 43.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2020,
+      "description": "F-Pace 2.0 turbodiesel.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-pace-prestige-20-turbodiesel-2017",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-pace-prestige-20-turbodiesel-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-pace/2017/2-0d-prestige-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Pace",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "land-rover-2.0-16v-ingenium",
+      "power": 250,
+      "torque": 37.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "F-Pace 2.0 Ingenium.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-pace-r-sport-20-2018",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-pace-prestige-20-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-pace/2018/2-0-turbo-prestige-awd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Pace",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-3.0-24v-aj126",
+      "power": 340,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2020,
+      "description": "F-Pace 3.0 R-Sport.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-roadster-30-v6-2014",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-pace-r-dynamic-se-30-2023",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-pace/2017/3-0-s-c-s-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Pace",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-3.0-24v-aj126",
+      "power": 380,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2020,
+      "description": "F-Pace S e First Edition.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-roadster-s-30-v6-2014",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-roadster-r-dynamic-30-v6-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-pace/2021/s-3-0-4wd-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "F-Pace",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "land-rover-3.0-24v-ingenium-hibrido",
+      "power": 340,
+      "torque": 48.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2023,
+      "description": "F-Pace 3.0 híbrido leve.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-type-roadster-30-v6-2014",
+        "https://guiacarros.com.br/ficha-carro/jaguar-f-pace-r-dynamic-se-30-2023",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ],
+      "review": "torque da ficha do Velar com o mesmo motor"
+    },
+    {
+      "model": "F-Pace",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "land-rover-2.0-16v-ingenium",
+      "power": 404,
+      "torque": 65.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2025,
+      "description": "F-Pace híbrido plug-in. Potência e torque combinados.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-pace/2022/r-dynamic-phev",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ],
+      "review": "torque combinado"
+    },
+    {
+      "model": "F-Pace",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "jaguar-5.0-32v-ajv8-sc",
+      "power": 525,
+      "torque": 68,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2024,
+      "description": "F-Pace SVR 5.0 V8.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/f-pace/2020/svr-supercharged-5-0",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "E-Pace",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "land-rover-2.0-16v-ingenium-flex",
+      "power": 249,
+      "torque": 37.2,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2024,
+      "description": "E-Pace 2.0 AWD, gasolina e flex.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-e-pace-r-dynamic-s-20-2018",
+        "https://guiacarros.com.br/ficha-carro/jaguar-e-pace-r-dynamic-hse-20-2024",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/e-pace/2018/2-0-p250-first-edition-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    },
+    {
+      "model": "E-Pace",
+      "generation": 1,
+      "manufacturer": "jaguar",
+      "engine": "land-rover-2.0-16v-ingenium",
+      "power": 300,
+      "torque": 40.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2022,
+      "description": "E-Pace R-Dynamic 2.0 de 300 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jaguar-e-pace-r-dynamic-se-20-2018",
+        "https://guiacarros.com.br/ficha-carro/jaguar-e-pace-r-dynamic-se-20-2022",
+        "https://www.mobiauto.com.br/catalogo/carros/jaguar/e-pace/2018/2-0-awd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/28/models"
+      ]
+    }
+  ]
+}

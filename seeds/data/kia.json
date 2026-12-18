@@ -1,0 +1,1639 @@
+{
+  "engines": [
+    {
+      "key": "kia-1.5-16v",
+      "manufacturer": "kia",
+      "code": "1.5 16V DOHC",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mazda_B_engine",
+        "https://guiacarros.com.br/catalogo/kia/sephia"
+      ],
+      "review": "família do motor deduzida (base Mazda série B); acionamento por correia não confirmado em fonte"
+    },
+    {
+      "key": "kia-1.6-8v",
+      "manufacturer": "kia",
+      "code": "B6 1.6 8V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mazda_B_engine",
+        "https://guiacarros.com.br/catalogo/kia/sephia"
+      ],
+      "review": "código deduzido; acionamento por correia não confirmado em fonte"
+    },
+    {
+      "key": "kia-1.8-16v",
+      "manufacturer": "kia",
+      "code": "1.8 16V DOHC",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mazda_B_engine",
+        "https://guiacarros.com.br/catalogo/kia/carens"
+      ],
+      "review": "família do motor não confirmada em fonte; acionamento por correia não confirmado em fonte"
+    },
+    {
+      "key": "kia-2.0-16v-fe",
+      "manufacturer": "kia",
+      "code": "FE 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mazda_F_engine",
+        "https://guiacarros.com.br/catalogo/kia/sportage"
+      ],
+      "review": "código deduzido; acionamento por correia não confirmado em fonte"
+    },
+    {
+      "key": "kia-2.0-8v-rf-turbo",
+      "manufacturer": "kia",
+      "code": "RF 2.0 8V Turbodiesel",
+      "displacement": 2,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mazda_diesel_engines",
+        "https://guiacarros.com.br/catalogo/kia/sportage"
+      ],
+      "review": "código deduzido; acionamento por correia não confirmado em fonte"
+    },
+    {
+      "key": "kia-2.2-8v-r2",
+      "manufacturer": "kia",
+      "code": "R2 2.2 8V Diesel",
+      "displacement": 2.2,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mazda_diesel_engines",
+        "https://guiacarros.com.br/catalogo/kia/sportage"
+      ],
+      "review": "código deduzido; acionamento por correia não confirmado em fonte"
+    },
+    {
+      "key": "kia-2.5-24v-kv6",
+      "manufacturer": "kia",
+      "code": "KV6 V6 2.5 24V",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rover_KV6_engine",
+        "https://guiacarros.com.br/catalogo/kia/carnival"
+      ],
+      "review": "código deduzido; acionamento por correia não confirmado em fonte"
+    },
+    {
+      "key": "hyundai-1.1-12v-epsilon",
+      "manufacturer": "hyundai",
+      "code": "Epsilon 1.1 12V",
+      "displacement": 1.1,
+      "fuelType": "Gasolina",
+      "valves": 12,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hyundai_Epsilon_engine",
+        "https://guiacarros.com.br/catalogo/kia/picanto"
+      ],
+      "review": "acionamento por correia não confirmado em fonte"
+    },
+    {
+      "key": "hyundai-1.6-16v-alpha",
+      "manufacturer": "hyundai",
+      "code": "Alpha 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hyundai_Alpha_engine",
+        "https://guiacarros.com.br/catalogo/kia/cerato"
+      ],
+      "review": "família do motor deduzida pela cilindrada de 1.599 cm³; acionamento por correia não confirmado em fonte"
+    },
+    {
+      "key": "hyundai-3.5-24v-sigma",
+      "manufacturer": "hyundai",
+      "code": "Sigma V6 3.5 24V",
+      "displacement": 3.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hyundai_Sigma_engine",
+        "https://guiacarros.com.br/catalogo/kia/sorento"
+      ],
+      "review": "acionamento por correia não confirmado em fonte"
+    },
+    {
+      "key": "hyundai-1.6-16v-tgdi-hibrido",
+      "manufacturer": "hyundai",
+      "code": "Gamma 1.6 16V T-GDI Híbrido",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hyundai_Gamma_engine",
+        "https://guiacarros.com.br/catalogo/kia/sportage"
+      ],
+      "review": "família Gamma/Smartstream não confirmada em fonte"
+    },
+    {
+      "key": "hyundai-1.0-12v-kappa-tgdi-hibrido",
+      "manufacturer": "hyundai",
+      "code": "Kappa 1.0 12V T-GDI Híbrido",
+      "displacement": 1,
+      "fuelType": "Gasolina",
+      "valves": 12,
+      "cylinders": 3,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hyundai_Kappa_engine",
+        "https://guiacarros.com.br/catalogo/kia/stonic"
+      ]
+    },
+    {
+      "key": "hyundai-3.3-24v-lambda-turbo",
+      "manufacturer": "hyundai",
+      "code": "Lambda V6 3.3 24V Biturbo",
+      "displacement": 3.3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hyundai_Lambda_engine",
+        "https://guiacarros.com.br/catalogo/kia/stinger"
+      ]
+    },
+    {
+      "key": "hyundai-2.5-16v-crdi",
+      "manufacturer": "hyundai",
+      "code": "D4CB 2.5 16V CRDi Turbodiesel",
+      "displacement": 2.5,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hyundai_A_engine",
+        "https://guiacarros.com.br/catalogo/kia/sorento"
+      ],
+      "review": "código deduzido pela cilindrada"
+    },
+    {
+      "key": "hyundai-2.2-16v-crdi",
+      "manufacturer": "hyundai",
+      "code": "2.2 16V CRDi Turbodiesel",
+      "displacement": 2.2,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hyundai_R_engine",
+        "https://guiacarros.com.br/catalogo/kia/tasman"
+      ],
+      "review": "acionamento não confirmado em fonte"
+    },
+    {
+      "key": "hyundai-3.0-24v-crdi-s",
+      "manufacturer": "hyundai",
+      "code": "S V6 3.0 24V CRDi Turbodiesel",
+      "displacement": 3,
+      "fuelType": "Diesel",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hyundai_S_engine",
+        "https://guiacarros.com.br/catalogo/kia/mohave"
+      ]
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Sephia",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "kia-1.5-16v",
+      "power": 92,
+      "torque": 13.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Sephia GTX e SLX 1.5 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sephia",
+        "https://guiacarros.com.br/ficha-carro/kia-sephia-gtx-15-1994",
+        "https://guiacarros.com.br/ficha-carro/kia-sephia-gtx-15-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sephia",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "kia-1.6-8v",
+      "power": 80,
+      "torque": 12.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Sephia GTX 1.6 8V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sephia",
+        "https://guiacarros.com.br/ficha-carro/kia-sephia-gtx-16-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sephia",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "kia-1.5-16v",
+      "power": 105,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Sephia LS 1.5 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sephia",
+        "https://guiacarros.com.br/ficha-carro/kia-sephia-ls-15-1999",
+        "https://guiacarros.com.br/ficha-carro/kia-sephia-ls-15-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "a Mobiauto traz 13,7 kgfm"
+    },
+    {
+      "model": "Shuma",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "kia-1.5-16v",
+      "power": 88,
+      "torque": 13.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Shuma LS 1.5 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/shuma",
+        "https://guiacarros.com.br/ficha-carro/kia-shuma-15-1998",
+        "https://guiacarros.com.br/ficha-carro/kia-shuma-15-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "o Guia Carros traz 88 cv e a Mobiauto 105 cv"
+    },
+    {
+      "model": "Clarus",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "kia-2.0-16v-fe",
+      "power": 133,
+      "torque": 17.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Clarus GLX 2.0 16V, o primeiro automóvel da Kia vendido no país. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/clarus",
+        "https://www.lexicarbrasil.com.br/kia/",
+        "https://guiacarros.com.br/ficha-carro/kia-clarus-glx-20-1997",
+        "https://guiacarros.com.br/ficha-carro/kia-clarus-glx-20-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Clarus",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "kia-2.0-16v-fe",
+      "power": 133,
+      "torque": 17.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Clarus Wagon GLX 2.0 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/clarus",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "potência repetida do sedã"
+    },
+    {
+      "model": "Sportage",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "kia-2.2-8v-r2",
+      "power": 65,
+      "torque": 13.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Sportage 2.2 diesel, incluindo DLX e GTE. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sportage",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-dlx-22-1995",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-dlx-22-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "kia-2.0-16v-fe",
+      "power": 128,
+      "torque": 17.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Sportage DLX, Grand e Targa 2.0 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sportage",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-grand-20-at-1999",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-grand-20-2001",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sportage/1999/grand-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "kia-2.0-8v-rf-turbo",
+      "power": 87,
+      "torque": 20.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Sportage e Sportage Grand 2.0 turbodiesel. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sportage",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-grand-20-turbo-2000",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-20-turbo-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.0-16v-beta",
+      "power": 142,
+      "torque": 18.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Sportage LX e EX 2.0 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sportage",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-lx-20-at-2006",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-ex-20-2010",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sportage/2005/grand-2-0-16v-4x2",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.0-16v-beta-flex",
+      "power": 142,
+      "torque": 18.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Sportage 2.0 16V flex. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sportage",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-lx-20-2009",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-ex-20-2010",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sportage/2009/lx-2-0-16v-4x2",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "início do flex deduzido das fichas"
+    },
+    {
+      "model": "Sportage",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.7-24v-delta",
+      "power": 175,
+      "torque": 24.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Sportage EX V6 2.7 4x4 automático. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sportage",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-ex-27-v6-4x4-at-2006",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-ex-27-v6-4x4-at-2010",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sportage/2005/ex-2-7-v6-4x4-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": 3,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.0-16v-theta",
+      "power": 166,
+      "torque": 20.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Terceira geração, LX e EX 2.0 a gasolina. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sportage",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-ex-20-at-2011",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-ex-20-4x4-at-2011",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sportage/2011/ex2-2-0-4x2-autp-396",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": 3,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.0-16v-theta-flex",
+      "power": 178,
+      "torque": 21.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Sportage LX e EX 2.0 flex. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sportage",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-lx-20-2012",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-lx-20-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sportage/2012/ex-2-0-4x2-flex-p586",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sportage",
+      "generation": 4,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.0-16v-nu-flex",
+      "power": 167,
+      "torque": 20.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Quarta geração, LX e EX 2.0 flex. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sportage",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-ex-20-at-2020",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-ex-20-at-2022",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sportage/2018/ex-2-0-flex-aut-p254",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "fichas de 2017 e 2018 trazem 20,2 kgfm"
+    },
+    {
+      "model": "Sportage",
+      "generation": 5,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.6-16v-tgdi-hibrido",
+      "power": 180,
+      "torque": 27,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2023,
+      "description": "Quinta geração, híbrido leve 1.6 turbo: EX e EX Prestige. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sportage",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-ex-prestige-16-2023",
+        "https://guiacarros.com.br/ficha-carro/kia-sportage-ex-prestige-16-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sportage/2023/ex-prestige-1-6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.5-24v-sigma",
+      "power": 197,
+      "torque": 30.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Sorento EX 3.5 V6 4x4. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sorento",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-35-v6-4x4-at-2004",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sorento/2003/ex-3-5-v6-4x4-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.5-16v-crdi",
+      "power": 140,
+      "torque": 32,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Sorento LX e EX 2.5 turbodiesel. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sorento",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-ex-25-diesel-4x4-at-2004",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-ex-25-diesel-4x4-at-2007",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sorento/2004/2-5-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "as fichas trazem 32 a 34,9 kgfm"
+    },
+    {
+      "model": "Sorento",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.5-16v-crdi",
+      "power": 170,
+      "torque": 40,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Sorento EX 2.5 turbodiesel de 170 cv. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sorento",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-ex-25-diesel-4x4-at-2009",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-ex-25-diesel-4x4-2009",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.8-24v-lambda",
+      "power": 267,
+      "torque": 36,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Sorento EX 3.8 V6 4x4. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sorento",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-ex-38-v6-4x4-at-2006",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-ex-38-v6-4x4-at-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sorento/2007/ex-3-8-v6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.4-16v-theta",
+      "power": 174,
+      "torque": 23,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Segunda geração, 2.4 16V de cinco ou sete lugares. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sorento",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-24-4x4-at-2011",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-24-4x2-at-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sorento/2010/ex-2-4-16v-aut-s-253",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.5-24v-lambda",
+      "power": 278,
+      "torque": 34.2,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Sorento 3.5 V6. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sorento",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-35-v6-4x4-at-2010",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-35-v6-4x4-at-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sorento/2010/ex-3-5-v6-24v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": 3,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.4-16v-theta",
+      "power": 172,
+      "torque": 22.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Terceira geração, 2.4 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sorento",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-24-4x4-at-2018",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-24-4x2-at-2020",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "algumas fichas mantêm 174 cv"
+    },
+    {
+      "model": "Sorento",
+      "generation": 3,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.3-24v-lambda",
+      "power": 270,
+      "torque": 32.4,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Sorento 3.3 V6 de sete lugares. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sorento",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-33-v6-4x2-at-2016",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-33-v6-4x2-at-2018",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sorento/2016/3-3-v6-ex-aut-s555",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": 3,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.5-24v-lambda",
+      "power": 280,
+      "torque": 33.6,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Sorento 3.5 V6 de sete lugares. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sorento",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-35-v6-4x4-at-2018",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-35-v6-4x4-at-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/sorento/2018/3-5-v6-ex-aut-s254",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Sorento",
+      "generation": 4,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.2-16v-crdi",
+      "power": 194,
+      "torque": 45,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2026,
+      "description": "Sorento EX 2.2 turbodiesel 4x4. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/sorento",
+        "https://guiacarros.com.br/ficha-carro/kia-sorento-ex-22-16v-4x4-aut-diesel-2026",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Carnival",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "kia-2.5-24v-kv6",
+      "power": 165,
+      "torque": 22.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Carnival 2.5 V6. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/carnival",
+        "https://guiacarros.com.br/ficha-carro/kia-carnival-gs-25-v6-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Carnival",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "kia-2.5-24v-kv6",
+      "power": 175,
+      "torque": 22.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Carnival GS 2.5 V6. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/carnival",
+        "https://guiacarros.com.br/ficha-carro/kia-carnival-gs-25-v6-2001",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/carnival/2001/gs-2-5-24v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Carnival",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.9-16v-j3",
+      "power": 125,
+      "torque": 34.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Carnival GS 2.9 turbodiesel. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/carnival",
+        "https://guiacarros.com.br/ficha-carro/kia-carnival-gs-29-turbo-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "a Mobiauto traz 32,1 kgfm"
+    },
+    {
+      "model": "Carnival",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.8-24v-lambda",
+      "power": 242,
+      "torque": 35,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Carnival EX 3.8 V6. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/carnival",
+        "https://guiacarros.com.br/ficha-carro/kia-carnival-ex-38-v6-2006",
+        "https://guiacarros.com.br/ficha-carro/kia-carnival-ex-38-v6-2011",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/carnival/2007/ex-3-8-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Carnival",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.5-24v-lambda",
+      "power": 276,
+      "torque": 34.2,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Carnival EX 3.5 V6. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/carnival",
+        "https://guiacarros.com.br/ficha-carro/kia-carnival-ex-35-v6-2012",
+        "https://guiacarros.com.br/ficha-carro/kia-carnival-ex-35-v6-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/carnival/2011/carnival-ex-3-5-v6-24v-276cv-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Carnival",
+      "generation": 3,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.3-24v-lambda",
+      "power": 270,
+      "torque": 32.4,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Grand Carnival EX 3.3 V6. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/carnival",
+        "https://guiacarros.com.br/ficha-carro/kia-carnival-33-v6-2016",
+        "https://guiacarros.com.br/ficha-carro/kia-carnival-33-v6-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/grand-carnival/2016/ex-3-3-v6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Carnival",
+      "generation": 4,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.5-24v-lambda",
+      "power": 272,
+      "torque": 34.4,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2022,
+      "manufacturingPeriodEnd": 2025,
+      "description": "Carnival EX 3.5 V6. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/carnival",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/grand-carnival/2022/ex-3-5-v6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "as fichas trazem 272 a 276 cv e 33,8 a 34,4 kgfm"
+    },
+    {
+      "model": "Carnival",
+      "generation": 4,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.6-16v-tgdi-hibrido",
+      "power": 245,
+      "torque": 37.4,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2026,
+      "description": "Carnival EX 1.6 turbo híbrido, com potência e torque combinados. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/carnival",
+        "https://guiacarros.com.br/ficha-carro/kia-carnival-ex-16-tgdi-16v-aut-2026",
+        "https://guiacarros.com.br/ficha-carro/kia-carnival-ex-16-tgdi-16v-aut-2027",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "torque combinado; o do motor a combustão não foi confirmado"
+    },
+    {
+      "model": "Carens",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "kia-1.8-16v",
+      "power": 130,
+      "torque": 17.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Carens LS 1.8 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/carens",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/carens/2001/ls-1-8-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "torque só da Mobiauto"
+    },
+    {
+      "model": "Carens",
+      "generation": 3,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.0-16v-theta",
+      "power": 149,
+      "torque": 19.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Carens EX 2.0 16V de cinco ou sete lugares. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/carens",
+        "https://guiacarros.com.br/ficha-carro/kia-carens-ex-20-2009",
+        "https://guiacarros.com.br/ficha-carro/kia-carens-ex-20-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/carens/2008/ex-2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Picanto",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.1-12v-epsilon",
+      "power": 64,
+      "torque": 9.9,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Picanto EX 1.1, manual ou automático. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/picanto",
+        "https://guiacarros.com.br/ficha-carro/kia-picanto-ex-11-at-2006",
+        "https://guiacarros.com.br/ficha-carro/kia-picanto-ex-11-at-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/picanto/2006/ex-1-1-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "as fichas divergem entre gasolina e flex"
+    },
+    {
+      "model": "Picanto",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.0-12v-epsilon",
+      "power": 64,
+      "torque": 8.9,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Picanto EX 1.0 de quatro cilindros. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/picanto",
+        "https://guiacarros.com.br/ficha-carro/kia-picanto-ex-10-2008",
+        "https://guiacarros.com.br/ficha-carro/kia-picanto-ex-10-2011",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/picanto/2008/ex-1-0",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "as fichas divergem entre gasolina e flex"
+    },
+    {
+      "model": "Picanto",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.0-12v-kappa-flex",
+      "power": 80,
+      "torque": 10,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2017,
+      "description": "Picanto EX 1.0 flex de três cilindros. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/picanto",
+        "https://guiacarros.com.br/ficha-carro/kia-picanto-ex-10-at-2012",
+        "https://guiacarros.com.br/ficha-carro/kia-picanto-ex-10-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/picanto/2011/ex-1-0-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "algumas fichas trazem 10,2 kgfm"
+    },
+    {
+      "model": "Picanto",
+      "generation": 3,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.0-12v-kappa-flex",
+      "power": 80,
+      "torque": 10.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Picanto GT Line 1.0 flex automático. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/picanto",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/picanto/2018/1-0-gt-aut-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "uma ficha traz 9,8 kgfm"
+    },
+    {
+      "model": "Cerato",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.6-16v-alpha",
+      "power": 104,
+      "torque": 14.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Cerato 1.6 16V manual. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/cerato",
+        "https://guiacarros.com.br/ficha-carro/kia-cerato-16-2006",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/cerato/2006/1-6-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Cerato",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.0-16v-beta",
+      "power": 141,
+      "torque": 18.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Cerato 2.0 16V automático. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/cerato",
+        "https://guiacarros.com.br/ficha-carro/kia-cerato-20-at-2006",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/cerato/2006/2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "uma ficha marca flex"
+    },
+    {
+      "model": "Cerato",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.6-16v-alpha",
+      "power": 121,
+      "torque": 15.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Cerato 1.6 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/cerato",
+        "https://guiacarros.com.br/ficha-carro/kia-cerato-16-at-2008",
+        "https://guiacarros.com.br/ficha-carro/kia-cerato-16-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/cerato/2008/1-6-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "família do motor de 121 cv deduzida"
+    },
+    {
+      "model": "Cerato",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.6-16v-gamma",
+      "power": 126,
+      "torque": 15.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Segunda geração, 1.6 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/cerato",
+        "https://guiacarros.com.br/ficha-carro/kia-cerato-16-at-2011",
+        "https://guiacarros.com.br/ficha-carro/kia-cerato-16-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/cerato/2010/ex-1-6-16v-abs",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Cerato Koup",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.0-16v-theta",
+      "power": 156,
+      "torque": 19.8,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Cerato Koup 2.0 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/koup",
+        "https://guiacarros.com.br/ficha-carro/kia-koup-20-2011",
+        "https://guiacarros.com.br/ficha-carro/kia-koup-20-2013",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Cerato",
+      "generation": 3,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.6-16v-gamma-flex",
+      "power": 128,
+      "torque": 16.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2019,
+      "description": "Terceira geração, 1.6 flex, manual ou automático.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/cerato",
+        "https://guiacarros.com.br/ficha-carro/kia-cerato-16-at-2014",
+        "https://guiacarros.com.br/ficha-carro/kia-cerato-16-at-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/cerato/2014/sx-1-6-aut-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Cerato",
+      "generation": 4,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.0-16v-nu-flex",
+      "power": 167,
+      "torque": 20.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2023,
+      "description": "Quarta geração, EX e SX 2.0 flex, feita no México.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/cerato",
+        "https://guiacarros.com.br/ficha-carro/kia-cerato-sx-20-2020",
+        "https://guiacarros.com.br/ficha-carro/kia-cerato-ex-20-2022",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/cerato/2020/2-0-16v-sx-aut-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "a Mobiauto traz 19,9 kgfm na versão EX"
+    },
+    {
+      "model": "Soul",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.6-16v-gamma",
+      "power": 124,
+      "torque": 15.9,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Soul 1.6 16V a gasolina. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/soul",
+        "https://guiacarros.com.br/ficha-carro/kia-soul-16-at-2010",
+        "https://guiacarros.com.br/ficha-carro/kia-soul-16-2010",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/soul/2010/ex-1-6-16v-u-102",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Soul",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.6-16v-gamma-flex",
+      "power": 130,
+      "torque": 15.9,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Soul 1.6 flex. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/soul",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/soul/2011/1-6-16v-u-113",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Soul",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.6-16v-gamma-flex",
+      "power": 128,
+      "torque": 16.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Soul 1.6 flex recalibrado. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/soul",
+        "https://guiacarros.com.br/ficha-carro/kia-soul-16-at-2013",
+        "https://guiacarros.com.br/ficha-carro/kia-soul-16-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/soul/2012/1-6-16v-u126",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Soul",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.6-16v-gamma-flex",
+      "power": 128,
+      "torque": 16.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Segunda geração, 1.6 flex. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/soul",
+        "https://guiacarros.com.br/ficha-carro/kia-soul-16-2014",
+        "https://guiacarros.com.br/ficha-carro/kia-soul-16-at-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/soul/2014/ex-1-6-flex-aut-u173",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Rio",
+      "generation": 4,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.6-16v-gamma-flex",
+      "power": 130,
+      "torque": 16.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Rio LX e EX 1.6 flex automático, feito no México.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/rio",
+        "https://guiacarros.com.br/ficha-carro/kia-rio-ex-16-at-2020",
+        "https://guiacarros.com.br/ficha-carro/kia-rio-ex-16-at-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/rio/2021/ex-1-6-aut-flex-r255",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Magentis",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.0-16v-theta",
+      "power": 145,
+      "torque": 19.3,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Magentis EX e LX 2.0 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/magentis",
+        "https://guiacarros.com.br/ficha-carro/kia-magentis-ex-20-2006",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/magentis/2006/ex-2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Magentis",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.0-16v-theta",
+      "power": 164,
+      "torque": 20.1,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Magentis 2.0 16V recalibrado. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/magentis",
+        "https://guiacarros.com.br/ficha-carro/kia-magentis-ex-20-2009",
+        "https://guiacarros.com.br/ficha-carro/kia-magentis-ex-20-2011",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": 3,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.4-16v-theta",
+      "power": 180,
+      "torque": 23.6,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Optima EX 2.4 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/optima",
+        "https://guiacarros.com.br/ficha-carro/kia-optima-24-2013",
+        "https://guiacarros.com.br/ficha-carro/kia-optima-24-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/optima/2013/2-4-ex-y555",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Optima",
+      "generation": 3,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.0-16v-theta",
+      "power": 165,
+      "torque": 20.2,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Optima EX 2.0 16V. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/optima",
+        "https://guiacarros.com.br/ficha-carro/kia-optima-20-2014",
+        "https://guiacarros.com.br/ficha-carro/kia-optima-20-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/optima/2015/2-0-ex-aut-y254",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Opirus",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.5-24v-sigma",
+      "power": 203,
+      "torque": 30.4,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Opirus GL 3.5 V6. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/opirus",
+        "https://guiacarros.com.br/ficha-carro/kia-opirus-gl-35-v6-2005",
+        "https://guiacarros.com.br/ficha-carro/kia-opirus-gl-35-v6-2007",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Opirus",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.8-24v-lambda",
+      "power": 267,
+      "torque": 36,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Opirus GL 3.8 V6. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/opirus",
+        "https://guiacarros.com.br/ficha-carro/kia-opirus-gl-38-v6-2008",
+        "https://guiacarros.com.br/ficha-carro/kia-opirus-gl-38-v6-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/opirus/2008/gl-3-8-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Cadenza",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.5-24v-lambda",
+      "power": 290,
+      "torque": 34.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2017,
+      "description": "Cadenza EX 3.5 V6. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/cadenza",
+        "https://guiacarros.com.br/ficha-carro/kia-cadenza-35-v6-2011",
+        "https://guiacarros.com.br/ficha-carro/kia-cadenza-35-v6-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/cadenza/2011/ex-3-5-v6-z-556-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Quoris",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.8-24v-lambda",
+      "power": 294,
+      "torque": 36.5,
+      "layout": "Longitudinal traseiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2017,
+      "description": "Quoris EX 3.8 V6 de tração traseira. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/quoris",
+        "https://guiacarros.com.br/ficha-carro/kia-quoris-38-v6-2015",
+        "https://guiacarros.com.br/ficha-carro/kia-quoris-38-v6-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/quoris/2014/ex-3-8-v6-x554",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Stinger",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.3-24v-lambda-turbo",
+      "power": 370,
+      "torque": 52,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2023,
+      "description": "Stinger GT 3.3 V6 biturbo de tração integral. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/stinger",
+        "https://guiacarros.com.br/ficha-carro/kia-stinger-gt-33-v6-2019",
+        "https://guiacarros.com.br/ficha-carro/kia-stinger-gt-33-v6-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/stinger/2019/3-3-t-gdi-auto-4wd-gt",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Mohave",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.8-24v-lambda",
+      "power": 275,
+      "torque": 36.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Mohave EX 3.8 V6 4x4. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/mohave",
+        "https://guiacarros.com.br/ficha-carro/kia-mohave-38-v6-2009",
+        "https://guiacarros.com.br/ficha-carro/kia-mohave-38-v6-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/mohave/2009/3-8-v6-24v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Mohave",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-4.6-32v-tau",
+      "power": 340,
+      "torque": 44.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Mohave EX 4.6 V8 4x4. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/mohave",
+        "https://guiacarros.com.br/ficha-carro/kia-mohave-46-v8-2009",
+        "https://guiacarros.com.br/ficha-carro/kia-mohave-46-v8-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/mohave/2009/4-6-v8-32v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    },
+    {
+      "model": "Mohave",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-3.0-24v-crdi-s",
+      "power": 256,
+      "torque": 56,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Mohave EX 3.0 V6 turbodiesel 4x4. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/mohave",
+        "https://guiacarros.com.br/ficha-carro/kia-mohave-30-v6-turbodiesel-2010",
+        "https://guiacarros.com.br/ficha-carro/kia-mohave-30-v6-turbodiesel-2017",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "fichas anteriores trazem 250 cv e 49,9 a 50 kgfm"
+    },
+    {
+      "model": "Stonic",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.0-12v-kappa-tgdi-hibrido",
+      "power": 120,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2022,
+      "manufacturingPeriodEnd": 2025,
+      "description": "Stonic SX 1.0 turbo híbrido leve. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/stonic",
+        "https://www.mobiauto.com.br/catalogo/carros/kia/stonic/2022/sx-1-0",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "o Guia Carros traz 118 cv e 17,1 kgfm nas fichas mais novas"
+    },
+    {
+      "model": "Niro",
+      "generation": 2,
+      "manufacturer": "kia",
+      "engine": "hyundai-1.6-16v-kappa-hybrid",
+      "power": 141,
+      "torque": 14.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2023,
+      "description": "Niro EX e SX Prestige, híbrido. Potência combinada; torque do motor a combustão (combinado de 27 kgfm). Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/niro",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ],
+      "review": "fichas recentes divergem na potência"
+    },
+    {
+      "model": "Tasman",
+      "generation": 1,
+      "manufacturer": "kia",
+      "engine": "hyundai-2.2-16v-crdi",
+      "power": 210,
+      "torque": 45,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2027,
+      "description": "Picape cabine dupla 2.2 turbodiesel 4x4. Importado da Coreia do Sul.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/kia/tasman",
+        "https://guiacarros.com.br/ficha-carro/kia-tasman-cd-gl-22-tb-16v-4x4-aut-2027",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/31/models"
+      ]
+    }
+  ]
+}

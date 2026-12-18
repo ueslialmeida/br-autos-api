@@ -1,0 +1,188 @@
+{
+  "engines": [
+    {
+      "key": "lada-1.3-8v",
+      "manufacturer": "lada",
+      "code": "VAZ 1.3 8V",
+      "displacement": 1.3,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/VAZ_classic"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "lada-1.5-8v",
+      "manufacturer": "lada",
+      "code": "VAZ 1.5 8V",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/VAZ_classic"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "lada-1.6-8v",
+      "manufacturer": "lada",
+      "code": "VAZ 2106 1.6 8V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/VAZ_classic"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "lada-1.7-8v",
+      "manufacturer": "lada",
+      "code": "VAZ 1.7i 8V",
+      "displacement": 1.7,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/VAZ_classic"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Laika",
+      "generation": 1,
+      "manufacturer": "lada",
+      "engine": "lada-1.5-8v",
+      "power": 72,
+      "torque": 10.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1992,
+      "description": "Laika 1.5 sedã de tração traseira.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lada-laika-15-1991",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/32/models"
+      ]
+    },
+    {
+      "model": "Laika",
+      "generation": 1,
+      "manufacturer": "lada",
+      "engine": "lada-1.6-8v",
+      "power": 73,
+      "torque": 12,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Laika 1.6 sedã.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lada-laika-16-1991",
+        "https://guiacarros.com.br/ficha-carro/lada-laika-16-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/32/models"
+      ]
+    },
+    {
+      "model": "Laika",
+      "generation": 1,
+      "manufacturer": "lada",
+      "engine": "lada-1.6-8v",
+      "power": 73,
+      "torque": 12,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Laika SW 1.6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lada-laika-16-1991",
+        "https://guiacarros.com.br/ficha-carro/lada-laika-16-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/32/models"
+      ],
+      "review": "potência repetida do sedã"
+    },
+    {
+      "model": "Niva",
+      "generation": 1,
+      "manufacturer": "lada",
+      "engine": "lada-1.6-8v",
+      "power": 73,
+      "torque": 12,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Jipe Niva 1.6 4x4, também nas versões CD, RC e Pantanal.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lada-niva-16-1991",
+        "https://guiacarros.com.br/ficha-carro/lada-niva-16-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/32/models"
+      ]
+    },
+    {
+      "model": "Niva",
+      "generation": 1,
+      "manufacturer": "lada",
+      "engine": "lada-1.7-8v",
+      "power": 80,
+      "torque": 13.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Niva 1.7i com injeção eletrônica.",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/32/models"],
+      "review": "potência e torque da ficha do modelo atual na Mobiauto; confirmar"
+    },
+    {
+      "model": "Samara",
+      "generation": 1,
+      "manufacturer": "lada",
+      "engine": "lada-1.3-8v",
+      "power": 65,
+      "torque": 10.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1992,
+      "description": "Samara 1.3.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lada-samara-13-1991",
+        "https://guiacarros.com.br/ficha-carro/lada-samara-13-1992",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/32/models"
+      ]
+    },
+    {
+      "model": "Samara",
+      "generation": 1,
+      "manufacturer": "lada",
+      "engine": "lada-1.5-8v",
+      "power": 72,
+      "torque": 12,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Samara 1.5 de três ou cinco portas.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/lada-samara-15-1991",
+        "https://guiacarros.com.br/ficha-carro/lada-samara-15-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/32/models"
+      ]
+    }
+  ]
+}

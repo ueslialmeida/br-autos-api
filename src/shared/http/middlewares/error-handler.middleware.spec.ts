@@ -94,6 +94,20 @@ describe('errorHandler', () => {
     expect(logger.error).not.toHaveBeenCalled();
   });
 
+  it.each([
+    ['DELETE', 409],
+    ['POST', 400],
+    ['PATCH', 400],
+  ])('deve responder a violação de chave estrangeira em %s com status %i', (method, status) => {
+    const res = makeResponseMock();
+    const error = Object.assign(new Error('Failed query'), { cause: { code: '23503' } });
+
+    errorHandler(error, { method } as Request, res, next);
+
+    expect(res.status).toHaveBeenCalledWith(status);
+    expect(logger.error).not.toHaveBeenCalled();
+  });
+
   it('deve responder com status 500 genérico para erro inesperado', () => {
     const res = makeResponseMock();
     const error = new Error('Falha inesperada de conexão');

@@ -1,0 +1,169 @@
+{
+  "engines": [
+    {
+      "key": "gwm-1.5-16v-turbo-hibrido",
+      "manufacturer": "gwm",
+      "code": "GW4B15 1.5 16V Turbo Híbrido",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/240/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "gwm-2.0-16v-turbo-hibrido",
+      "manufacturer": "gwm",
+      "code": "E20 2.0 16V Turbo Híbrido",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/240/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "gwm-2.4-16v-diesel",
+      "manufacturer": "gwm",
+      "code": "GW4D24 2.4 16V Turbodiesel",
+      "displacement": 2.4,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/240/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Haval H6",
+      "generation": 1,
+      "manufacturer": "gwm",
+      "engine": "gwm-1.5-16v-turbo-hibrido",
+      "power": 243,
+      "torque": 54,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2023,
+      "description": "Potência e torque combinados. Haval H6 híbrido sem recarga externa (HEV).",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/gwm/haval-h6/2025/one",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/240/models"
+      ],
+      "review": "torque combinado; o do motor a combustão não foi confirmado"
+    },
+    {
+      "model": "Haval H6",
+      "generation": 1,
+      "manufacturer": "gwm",
+      "engine": "gwm-1.5-16v-turbo-hibrido",
+      "power": 326,
+      "torque": 54,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Potência e torque combinados. Haval H6 híbrido plug-in de 326 cv.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/gwm/haval-h6/2025/phev19",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/240/models"
+      ],
+      "review": "torque combinado; o do motor a combustão não foi confirmado"
+    },
+    {
+      "model": "Haval H6",
+      "generation": 1,
+      "manufacturer": "gwm",
+      "engine": "gwm-1.5-16v-turbo-hibrido",
+      "power": 393,
+      "torque": 77.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2023,
+      "description": "Potência e torque combinados. Haval H6 híbrido plug-in com tração integral (Premium e PHEV34).",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/gwm/haval-h6/2023/phev",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/240/models"
+      ],
+      "review": "torque combinado; o do motor a combustão não foi confirmado"
+    },
+    {
+      "model": "Haval H6 GT",
+      "generation": 1,
+      "manufacturer": "gwm",
+      "engine": "gwm-1.5-16v-turbo-hibrido",
+      "power": 393,
+      "torque": 77.7,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2023,
+      "description": "Potência e torque combinados. Haval H6 GT, carroceria cupê, híbrido plug-in AWD.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/gwm/haval-h6-gt/2023/phev-awd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/240/models"
+      ],
+      "review": "torque combinado; o do motor a combustão não foi confirmado"
+    },
+    {
+      "model": "Haval H9",
+      "generation": 1,
+      "manufacturer": "gwm",
+      "engine": "gwm-2.4-16v-diesel",
+      "power": 184,
+      "torque": 48,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Haval H9 turbodiesel de sete lugares.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/gwm/haval-h9/2025/exclusive",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/240/models"
+      ]
+    },
+    {
+      "model": "Poer P30",
+      "generation": 1,
+      "manufacturer": "gwm",
+      "engine": "gwm-2.4-16v-diesel",
+      "power": 184,
+      "torque": 48.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2025,
+      "description": "Picape Poer P30 2.4 turbodiesel 4x4.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/gwm/poer/2025/p30-exclusive-2-4-tdi",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/240/models"
+      ]
+    },
+    {
+      "model": "Tank 300",
+      "generation": 1,
+      "manufacturer": "gwm",
+      "engine": "gwm-2.0-16v-turbo-hibrido",
+      "power": 394,
+      "torque": 76.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Potência e torque combinados. Jipe Tank 300 Hi4-T híbrido plug-in.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/gwm/tank-300/2025/hi4-t",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/240/models"
+      ],
+      "review": "torque combinado; o do motor a combustão não foi confirmado"
+    }
+  ]
+}

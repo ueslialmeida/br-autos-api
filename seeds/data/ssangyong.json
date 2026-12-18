@@ -1,0 +1,471 @@
+{
+  "engines": [
+    {
+      "key": "ssangyong-2.9-10v-om662",
+      "manufacturer": "ssangyong",
+      "code": "OM662 2.9 10V Turbodiesel",
+      "displacement": 2.9,
+      "fuelType": "Diesel",
+      "valves": 10,
+      "cylinders": 5,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/SsangYong_Motor"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "ssangyong-3.2-24v-m162",
+      "manufacturer": "ssangyong",
+      "code": "M162 3.2 24V",
+      "displacement": 3.2,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/SsangYong_Motor"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "ssangyong-2.3-16v-m161",
+      "manufacturer": "ssangyong",
+      "code": "M161 2.3 16V",
+      "displacement": 2.3,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/SsangYong_Motor"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "ssangyong-2.7-20v-d27dt",
+      "manufacturer": "ssangyong",
+      "code": "D27DT 2.7 20V Turbodiesel",
+      "displacement": 2.7,
+      "fuelType": "Diesel",
+      "valves": 20,
+      "cylinders": 5,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/SsangYong_Motor"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "ssangyong-2.0-16v-d20dt",
+      "manufacturer": "ssangyong",
+      "code": "D20DT 2.0 16V Turbodiesel",
+      "displacement": 2,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/SsangYong_Motor"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "ssangyong-2.2-16v-d22dt",
+      "manufacturer": "ssangyong",
+      "code": "D22DT 2.2 16V Turbodiesel",
+      "displacement": 2.2,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/SsangYong_Motor"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "ssangyong-1.6-16v-g16",
+      "manufacturer": "ssangyong",
+      "code": "e-XGi 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/SsangYong_Motor"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Musso",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.9-10v-om662",
+      "power": 120,
+      "torque": 24.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Musso GL, GLS e GLX 2.9 turbodiesel.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-musso-gl-29-turbodiesel-4x4-2001",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-musso-sports-lx-29-turbo-4x4-cd-2005",
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/musso/2001/glx-2-9",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "Musso",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-3.2-24v-m162",
+      "power": 220,
+      "torque": 31.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Musso GLS 3.2 V6 4x4 (motor de seis cilindros em linha).",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/musso/2001/gls-3-2-v6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ],
+      "review": "a Mobiauto traz 30,1 kgfm; a tabela chama o motor de V6"
+    },
+    {
+      "model": "Musso",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.9-10v-om662",
+      "power": 120,
+      "torque": 24.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Musso Pick-Up cabine dupla 2.9 turbodiesel 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-musso-gl-29-turbodiesel-4x4-2001",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-musso-sports-lx-29-turbo-4x4-cd-2005",
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/musso-pick-up/2006/lx-2-9",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "Korando",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.9-10v-om662",
+      "power": 120,
+      "torque": 24.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Korando 2.9 turbodiesel de três portas, capota rígida ou de lona.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/korando/2001/glx-2-9-hard-top",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "Rexton",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.9-10v-om662",
+      "power": 120,
+      "torque": 26.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Rexton RX 290 2.9 turbodiesel.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-rexton-rx-290-29-turbo-2005",
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/rexton/2002/rx-290-2-9-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "Rexton",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-3.2-24v-m162",
+      "power": 220,
+      "torque": 31.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Rexton RX 320 e Rexton II 3.2.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-rexton-rx-320-32-2008",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-rexton-rx-320-32-2010",
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/rexton/2005/rx-320-3-2-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ],
+      "review": "algumas fichas trazem 217 a 235 cv"
+    },
+    {
+      "model": "Rexton",
+      "generation": 2,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.7-20v-d27dt",
+      "power": 165,
+      "torque": 34.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Rexton RX 270 e Rexton II 2.7 turbodiesel.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-rexton-rx-270-27-turbo-2005",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-rexton-rx-270-27-turbo-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/rexton/2005/rx-270-2-7",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "Rexton",
+      "generation": 3,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.7-20v-d27dt",
+      "power": 165,
+      "torque": 34.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Rexton W 2.7 XDi.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-rexton-rx-270-27-turbo-2005",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-rexton-rx-270-27-turbo-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/rexton/2005/rx-270-2-7",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ],
+      "review": "uma ficha traz 161 cv"
+    },
+    {
+      "model": "Kyron",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.7-20v-d27dt",
+      "power": 165,
+      "torque": 34.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Kyron 2.7 turbodiesel.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-kyron-27-turbo-2007",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-kyron-27-turbo-2011",
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/kyron/2007/2-7-4x4-executivo-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ],
+      "review": "a Mobiauto traz 41 kgfm"
+    },
+    {
+      "model": "Kyron",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.0-16v-d20dt",
+      "power": 141,
+      "torque": 31.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Kyron 2.0 turbodiesel.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-kyron-20-turbo-2009",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-kyron-20-turbo-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/kyron/2007/2-0-4x4-executivo-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "Actyon",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.0-16v-d20dt",
+      "power": 141,
+      "torque": 31.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Actyon 2.0 turbodiesel.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-actyon-sports-20-turbo-cd-2008",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-actyon-20-turbo-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/actyon/2008/2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "Actyon",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.3-16v-m161",
+      "power": 150,
+      "torque": 21.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Actyon 2.3 a gasolina.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-actyon-23-2008",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-actyon-23-2011",
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/actyon/2009/a230-2-3-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "Actyon Sports",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.0-16v-d20dt",
+      "power": 141,
+      "torque": 31.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Picape Actyon Sports 2.0 turbodiesel.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-actyon-sports-20-turbo-cd-2008",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-actyon-sports-20-turbo-cd-2011",
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/actyon-sports/2008/2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "Actyon Sports",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.0-16v-d20dt",
+      "power": 155,
+      "torque": 36.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Actyon Sports 2.0 de 155 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-actyon-sports-20-turbo-cd-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/actyon-sports/2012/2-0-glx-4wd-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "Actyon Sports",
+      "generation": 2,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.2-16v-d22dt",
+      "power": 178,
+      "torque": 41,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Actyon Sports 2.2 turbodiesel 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-actyon-sports-dlx-22-turbo-cd-2018",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-actyon-sports-22-turbo-cd-2018",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "Korando",
+      "generation": 3,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.0-16v-d20dt",
+      "power": 175,
+      "torque": 36.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Novo Korando 2.0 turbodiesel AWD.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-korando-20-turbo-at-2011",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-korando-20-turbo-at-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/ssangyong/korando/2011/2-0-gls-executivo-awd-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "Korando",
+      "generation": 3,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-2.2-16v-d22dt",
+      "power": 178,
+      "torque": 41,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Korando 2.2 turbodiesel AWD.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-korando-dlx-22-turbo-2018",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-korando-22-turbo-2018",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "Tivoli",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-1.6-16v-g16",
+      "power": 128,
+      "torque": 16.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Tivoli 1.6 automático.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-tivoli-dlx-16-2018",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-tivoli-16-2018",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    },
+    {
+      "model": "XLV",
+      "generation": 1,
+      "manufacturer": "ssangyong",
+      "engine": "ssangyong-1.6-16v-g16",
+      "power": 128,
+      "torque": 16.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2018,
+      "description": "XLV, versão alongada do Tivoli.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ssangyong-xlv-dlx-16-2018",
+        "https://guiacarros.com.br/ficha-carro/ssangyong-xlv-16-2018",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/125/models"
+      ]
+    }
+  ]
+}

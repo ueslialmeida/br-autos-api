@@ -4,7 +4,8 @@ import { manufacturers } from '@modules/manufacturers/manufacturers.schema';
 import { NewVehicle, Vehicle, vehicles } from '@modules/vehicles/vehicles.schema';
 import { and, asc, countDistinct, desc, eq, gte, ilike, isNull, lte, or, SQL } from 'drizzle-orm';
 
-export type VehicleSortField = 'model' | 'generation' | 'manufacturingPeriodStart' | 'createdAt';
+export type VehicleSortField =
+  'model' | 'generation' | 'power' | 'torque' | 'manufacturingPeriodStart' | 'createdAt';
 export type SortOrder = 'asc' | 'desc';
 
 export interface VehiclePaginationOptions {
@@ -24,6 +25,8 @@ export interface PaginatedVehiclesRepositoryResult {
 const sortColumnMap = {
   model: vehicles.model,
   generation: vehicles.generation,
+  power: vehicles.power,
+  torque: vehicles.torque,
   manufacturingPeriodStart: vehicles.manufacturingPeriodStart,
   createdAt: vehicles.createdAt,
 } as const;

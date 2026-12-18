@@ -5,8 +5,9 @@ export class DeleteVehicleService {
   constructor(private readonly repository: VehiclesRepository) {}
 
   async execute(id: string) {
-    const vehicle = await this.repository.findById(id);
-    if (!vehicle) {
+    const deleted = await this.repository.delete(id);
+
+    if (!deleted) {
       throw new NotFoundError('Veículo não encontrado.');
     }
   }

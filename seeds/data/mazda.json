@@ -1,0 +1,411 @@
+{
+  "engines": [
+    {
+      "key": "mazda-1.6-16v-b6",
+      "manufacturer": "mazda",
+      "code": "B6 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Mazda_B_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "mazda-1.8-16v-bp",
+      "manufacturer": "mazda",
+      "code": "BP 1.8 16V",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Mazda_B_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "mazda-2.0-16v-fs",
+      "manufacturer": "mazda",
+      "code": "FS 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Mazda_F_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "mazda-1.8-24v-k8",
+      "manufacturer": "mazda",
+      "code": "K8 V6 1.8 24V",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Mazda_K_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "mazda-2.5-24v-kl",
+      "manufacturer": "mazda",
+      "code": "KL V6 2.5 24V",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Mazda_K_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "mazda-3.0-18v-je",
+      "manufacturer": "mazda",
+      "code": "JE V6 3.0 18V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 18,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Mazda_J_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "mazda-3.0-24v-je",
+      "manufacturer": "mazda",
+      "code": "JE V6 3.0 24V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Mazda_J_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "mazda-2.5-12v-wl",
+      "manufacturer": "mazda",
+      "code": "WL 2.5 12V Diesel",
+      "displacement": 2.5,
+      "fuelType": "Diesel",
+      "valves": 12,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Mazda_diesel_engines"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "MX-3",
+      "generation": 1,
+      "manufacturer": "mazda",
+      "engine": "mazda-1.6-16v-b6",
+      "power": 88,
+      "torque": 13.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1993,
+      "description": "MX-3 GS 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-mx-3-gs-16-1992",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ],
+      "review": "ficha única de 1992"
+    },
+    {
+      "model": "MX-3",
+      "generation": 1,
+      "manufacturer": "mazda",
+      "engine": "mazda-1.6-16v-b6",
+      "power": 106,
+      "torque": 14,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1998,
+      "description": "MX-3 GS 1.6 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-mx-3-gs-16-1995",
+        "https://guiacarros.com.br/ficha-carro/mazda-mx-3-gs-16-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    },
+    {
+      "model": "MX-3",
+      "generation": 1,
+      "manufacturer": "mazda",
+      "engine": "mazda-1.8-24v-k8",
+      "power": 130,
+      "torque": 15.9,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1995,
+      "description": "MX-3 GS 1.8 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-mx-3-gs-18-v6-1994",
+        "https://guiacarros.com.br/ficha-carro/mazda-mx-3-gs-18-v6-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    },
+    {
+      "model": "626",
+      "generation": 4,
+      "manufacturer": "mazda",
+      "engine": "mazda-2.0-16v-fs",
+      "power": 115,
+      "torque": 17.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1997,
+      "description": "626 GLX 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-626-glx-20-1993",
+        "https://guiacarros.com.br/ficha-carro/mazda-626-glx-20-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    },
+    {
+      "model": "626",
+      "generation": 5,
+      "manufacturer": "mazda",
+      "engine": "mazda-2.0-16v-fs",
+      "power": 115,
+      "torque": 17.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2000,
+      "description": "626 GLX 2.0 16V de nova geração.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-626-glx-20-1993",
+        "https://guiacarros.com.br/ficha-carro/mazda-626-glx-20-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    },
+    {
+      "model": "626",
+      "generation": 4,
+      "manufacturer": "mazda",
+      "engine": "mazda-2.5-24v-kl",
+      "power": 165,
+      "torque": 22.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1995,
+      "description": "626 GT e ES 2.5 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-626-gt-25-v6-1993",
+        "https://guiacarros.com.br/ficha-carro/mazda-626-gt-25-v6-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    },
+    {
+      "model": "626",
+      "generation": 5,
+      "manufacturer": "mazda",
+      "engine": "mazda-2.0-16v-fs",
+      "power": 115,
+      "torque": 17.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2000,
+      "description": "626 SW 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-626-glx-20-1993",
+        "https://guiacarros.com.br/ficha-carro/mazda-626-glx-20-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ],
+      "review": "potência repetida do sedã"
+    },
+    {
+      "model": "Protegé",
+      "generation": 1,
+      "manufacturer": "mazda",
+      "engine": "mazda-1.8-16v-bp",
+      "power": 103,
+      "torque": 15.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Protegé LX 1.8 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-protege-lx-18-1992",
+        "https://guiacarros.com.br/ficha-carro/mazda-protege-lx-18-at-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    },
+    {
+      "model": "Protegé",
+      "generation": 2,
+      "manufacturer": "mazda",
+      "engine": "mazda-1.8-16v-bp",
+      "power": 125,
+      "torque": 16.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Protegé LX 1.8 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-protege-lx-18-1995",
+        "https://guiacarros.com.br/ficha-carro/mazda-protege-lx-18-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    },
+    {
+      "model": "Protegé",
+      "generation": 3,
+      "manufacturer": "mazda",
+      "engine": "mazda-1.8-16v-bp",
+      "power": 122,
+      "torque": 16,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Protegé 1.8 16V, incluindo a versão High.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-protege-lx-18-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    },
+    {
+      "model": "MPV",
+      "generation": 1,
+      "manufacturer": "mazda",
+      "engine": "mazda-3.0-18v-je",
+      "power": 155,
+      "torque": 23.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 2000,
+      "description": "MPV 3.0 V6 automática.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-mpv-30-v6-1995",
+        "https://guiacarros.com.br/ficha-carro/mazda-mpv-30-v6-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    },
+    {
+      "model": "929",
+      "generation": 2,
+      "manufacturer": "mazda",
+      "engine": "mazda-3.0-24v-je",
+      "power": 195,
+      "torque": 27.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1995,
+      "description": "929 3.0 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-929-30-v6-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    },
+    {
+      "model": "MX-5",
+      "generation": 1,
+      "manufacturer": "mazda",
+      "engine": "mazda-1.6-16v-b6",
+      "power": 116,
+      "torque": 13.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1994,
+      "description": "MX-5 Miata 1.6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-mx-5-miata-16-1992",
+        "https://guiacarros.com.br/ficha-carro/mazda-mx-5-miata-16-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    },
+    {
+      "model": "MX-5",
+      "generation": 1,
+      "manufacturer": "mazda",
+      "engine": "mazda-1.8-16v-bp",
+      "power": 130,
+      "torque": 15.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1998,
+      "description": "MX-5 Miata 1.8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-mx-5-miata-18-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    },
+    {
+      "model": "MX-5",
+      "generation": 2,
+      "manufacturer": "mazda",
+      "engine": "mazda-1.8-16v-bp",
+      "power": 140,
+      "torque": 16.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2000,
+      "description": "MX-5 Miata 1.8 de segunda geração.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-mx-5-miata-18-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    },
+    {
+      "model": "B-2500",
+      "generation": 5,
+      "manufacturer": "mazda",
+      "engine": "mazda-2.5-12v-wl",
+      "power": 87,
+      "torque": 17.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Picape B-2500 diesel, cabine simples ou dupla, 4x2 ou 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mazda-b-2500-25-4x4-cd-1998",
+        "https://guiacarros.com.br/ficha-carro/mazda-b-2500-25-4x4-cd-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/38/models"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "engines": [
+    {
+      "key": "byd-1.5-16v-hibrido",
+      "manufacturer": "byd",
+      "code": "BYD472QA 1.5 16V Híbrido",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/238/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "byd-1.5-16v-turbo-hibrido",
+      "manufacturer": "byd",
+      "code": "BYD476ZQA 1.5 16V Turbo Híbrido",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/238/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Song Plus",
+      "generation": 1,
+      "manufacturer": "byd",
+      "engine": "byd-1.5-16v-hibrido",
+      "power": 235,
+      "torque": 13.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2023,
+      "description": "Híbrido plug-in. Song Plus DM-i. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/byd/song-plus/2023/hibrido",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/238/models"
+      ],
+      "review": "uma fonte traz 179 cv para o motor elétrico; 235 cv combinados vêm de busca"
+    },
+    {
+      "model": "Song Plus",
+      "generation": 1,
+      "manufacturer": "byd",
+      "engine": "byd-1.5-16v-turbo-hibrido",
+      "power": 324,
+      "torque": 13.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Híbrido plug-in. Song Plus Premium com tração integral. Potência combinada.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/byd/song-plus/2025/premium-hib",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/238/models"
+      ],
+      "review": "torque e tipo do motor a combustão não confirmados"
+    },
+    {
+      "model": "King",
+      "generation": 1,
+      "manufacturer": "byd",
+      "engine": "byd-1.5-16v-hibrido",
+      "power": 209,
+      "torque": 13.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2024,
+      "description": "Híbrido plug-in. King GL DM-i. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/byd/king/2024/dm-i-gl",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/238/models"
+      ],
+      "review": "torque repetido do Song Plus"
+    },
+    {
+      "model": "King",
+      "generation": 1,
+      "manufacturer": "byd",
+      "engine": "byd-1.5-16v-hibrido",
+      "power": 235,
+      "torque": 13.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2024,
+      "description": "Híbrido plug-in. King GS DM-i. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/byd/king/2024/dm-i-gs",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/238/models"
+      ],
+      "review": "torque repetido do Song Plus"
+    },
+    {
+      "model": "Song Pro",
+      "generation": 1,
+      "manufacturer": "byd",
+      "engine": "byd-1.5-16v-hibrido",
+      "power": 235,
+      "torque": 13.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Híbrido plug-in. Song Pro GL e GS DM-i. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/byd/song-pro/2025/dm-i-gs-hib",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/238/models"
+      ],
+      "review": "torque repetido do Song Plus; a versão flex não foi confirmada"
+    },
+    {
+      "model": "Shark",
+      "generation": 1,
+      "manufacturer": "byd",
+      "engine": "byd-1.5-16v-turbo-hibrido",
+      "power": 437,
+      "torque": 65,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2024,
+      "description": "Híbrido plug-in. Picape Shark GS 4x4. Potência e torque combinados.",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/238/models"],
+      "review": "potência e torque vêm só de resultado de busca; são combinados"
+    },
+    {
+      "model": "Atto 8",
+      "generation": 1,
+      "manufacturer": "byd",
+      "engine": "byd-1.5-16v-turbo-hibrido",
+      "power": 488,
+      "torque": 56.1,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2026,
+      "description": "Híbrido plug-in. Atto 8 de sete lugares. Potência e torque combinados.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/byd/atto-8/2026/dm-p",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/238/models"
+      ],
+      "review": "torque combinado"
+    }
+  ]
+}

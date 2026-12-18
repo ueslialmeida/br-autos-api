@@ -188,5 +188,6 @@ registry.registerPath({
     400: { description: 'ID inválido' },
     401: { description: 'Não autenticado (token JWT ausente ou inválido)' },
     404: { description: 'Fabricante não encontrado' },
+    409: { description: 'Fabricante em uso por motores ou veículos' },
   },
 });

@@ -1,0 +1,1189 @@
+{
+  "engines": [
+    {
+      "key": "subaru-0.7-8v-en07",
+      "manufacturer": "subaru",
+      "code": "EN07 0.7 8V",
+      "displacement": 0.7,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_EN_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "subaru-1.5-16v-el15",
+      "manufacturer": "subaru",
+      "code": "EL15 1.5 16V",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_EL_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "subaru-1.8-16v-ej18",
+      "manufacturer": "subaru",
+      "code": "EJ18 1.8 16V",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_EJ_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "subaru-2.0-16v-ej20",
+      "manufacturer": "subaru",
+      "code": "EJ20 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_EJ_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "subaru-2.0-16v-ej20-turbo",
+      "manufacturer": "subaru",
+      "code": "EJ20 2.0 16V Turbo",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_EJ_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "subaru-2.2-16v-ej22",
+      "manufacturer": "subaru",
+      "code": "EJ22 2.2 16V",
+      "displacement": 2.2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_EJ_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "subaru-2.5-16v-ej25",
+      "manufacturer": "subaru",
+      "code": "EJ25 2.5 16V",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_EJ_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "subaru-2.5-16v-ej25-turbo",
+      "manufacturer": "subaru",
+      "code": "EJ25 2.5 16V Turbo",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_EJ_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "subaru-3.3-24v-eg33",
+      "manufacturer": "subaru",
+      "code": "EG33 H6 3.3 24V",
+      "displacement": 3.3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_EG_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "subaru-3.0-24v-ez30",
+      "manufacturer": "subaru",
+      "code": "EZ30 H6 3.0 24V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_EZ_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "subaru-3.6-24v-ez36",
+      "manufacturer": "subaru",
+      "code": "EZ36 H6 3.6 24V",
+      "displacement": 3.6,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_EZ_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "subaru-2.0-16v-fb20",
+      "manufacturer": "subaru",
+      "code": "FB20 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_FB_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "subaru-2.0-16v-fb20-hibrido",
+      "manufacturer": "subaru",
+      "code": "FB20 2.0 16V Híbrido",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_FB_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "subaru-2.0-16v-fa20-turbo",
+      "manufacturer": "subaru",
+      "code": "FA20 2.0 16V Turbo",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Subaru_FA_engine"],
+      "review": "código do motor atribuído pela cilindrada e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Vivio",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-0.7-8v-en07",
+      "power": 44,
+      "torque": 5.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Vivio SD GLi de três portas.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-vivio-gli-066-1995",
+        "https://guiacarros.com.br/ficha-carro/subaru-vivio-gli-066-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "SVX",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-3.3-24v-eg33",
+      "power": 230,
+      "torque": 31.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1998,
+      "description": "SVX 3.3 de seis cilindros opostos e tração integral.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-svx-33-1992",
+        "https://guiacarros.com.br/ficha-carro/subaru-svx-33-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-1.8-16v-ej18",
+      "power": 103,
+      "torque": 15,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Impreza GL 1.8.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sedan/1996/gl-1-8-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20",
+      "power": 115,
+      "torque": 17.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Impreza GL 2.0, 4x2 ou 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-gl-20-1997",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-hatch-15-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sedan/1997/full-gl-4x4-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": 2,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20",
+      "power": 125,
+      "torque": 18.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Impreza GX 2.0 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-rx-20-2000",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-sw-gx-20-2002",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sedan/2000/gx-4x4-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-1.8-16v-ej18",
+      "power": 103,
+      "torque": 15,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Impreza SW GL 1.8.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sw/1996/gl-4x4-1-8-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20",
+      "power": 115,
+      "torque": 17.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Impreza SW GL 2.0, 4x2 ou 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-gl-20-1997",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-hatch-15-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sw/1997/gl-4x4-2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": 2,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20",
+      "power": 125,
+      "torque": 18.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Impreza SW GX 2.0 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-rx-20-2000",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-sw-gx-20-2002",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sw/2000/gx-4x4-2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-1.5-16v-el15",
+      "power": 115,
+      "torque": 14.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Impreza hatch 1.5.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-gl-20-1997",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-hatch-15-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-hatch/2008/impreza-1-5-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20",
+      "power": 160,
+      "torque": 19.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Impreza hatch 2.0 de 160 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-hatch-20-at-2008",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-hatch-20-2011",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-hatch/2008/impreza-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20",
+      "power": 160,
+      "torque": 19.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Impreza sedã 2.0 de 160 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-hatch-20-at-2008",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-hatch-20-2011",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sedan/2011/2-0-awd-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza",
+      "generation": 4,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-fb20",
+      "power": 155,
+      "torque": 20,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Impreza 2.0i-S AWD.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-20-2012",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-20-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sedan/2015/2-0i-s-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza WRX",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20-turbo",
+      "power": 218,
+      "torque": 29.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2004,
+      "description": "Impreza WRX 2.0 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-gt-20-turbo-1999",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-wrx-20-turbo-2003",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sw/2001/gt-4x4-2-0-turbo-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ],
+      "review": "dados da versão perua"
+    },
+    {
+      "model": "Impreza WRX",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20-turbo",
+      "power": 218,
+      "torque": 29.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2004,
+      "description": "Impreza WRX SW 2.0 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-gt-20-turbo-1999",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-wrx-20-turbo-2003",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sw/2001/gt-4x4-2-0-turbo-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza WRX",
+      "generation": 2,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25-turbo",
+      "power": 230,
+      "torque": 32.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2008,
+      "description": "WRX 2.5 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-wrx-25-turbo-2006",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-hatch-wrx-25-turbo-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sedan/2005/wrx-2-5-turbo-awd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza WRX",
+      "generation": 2,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25-turbo",
+      "power": 230,
+      "torque": 32.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2007,
+      "description": "WRX SW 2.5 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-wrx-25-turbo-2006",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-hatch-wrx-25-turbo-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sw/2005/wrx-2-5-turbo-awd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza WRX",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25-turbo",
+      "power": 230,
+      "torque": 32.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2010,
+      "description": "WRX hatch 2.5 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-wrx-25-turbo-2006",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-hatch-wrx-25-turbo-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-hatch/2008/impreza-wrx-2-5-16v-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza WRX",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25-turbo",
+      "power": 270,
+      "torque": 34.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2014,
+      "description": "WRX 2.5 turbo de 270 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-wrx-25-turbo-2009",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-wrx-25-turbo-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sedan/2011/wrx-2-5t-awd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Impreza WRX",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25-turbo",
+      "power": 270,
+      "torque": 34.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2012,
+      "description": "WRX hatch de 270 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-wrx-25-turbo-2009",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-wrx-25-turbo-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-hatch/2011/impreza-wrx-2-5t-awd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "WRX STI",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25-turbo",
+      "power": 310,
+      "torque": 41.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2014,
+      "description": "WRX STI hatch 2.5 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-wrx-sti-25-turbo-2011",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-wrx-sti-25-turbo-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-hatch/2008/impreza-wrx-sti-2-5-16v-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "WRX STI",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25-turbo",
+      "power": 310,
+      "torque": 41.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2014,
+      "description": "WRX STI sedã 2.5 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-wrx-sti-25-turbo-2011",
+        "https://guiacarros.com.br/ficha-carro/subaru-impreza-wrx-sti-25-turbo-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sedan/2010/2-5t-awd-wrx-sti",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "WRX",
+      "generation": 4,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-fa20-turbo",
+      "power": 270,
+      "torque": 35.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2021,
+      "description": "WRX 2.0 turbo de injeção direta.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-wrx-20-turbo-at-2016",
+        "https://guiacarros.com.br/ficha-carro/subaru-wrx-20-turbo-at-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/impreza-sedan/2011/wrx-2-5t-awd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "WRX STI",
+      "generation": 4,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25-turbo",
+      "power": 310,
+      "torque": 41.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2021,
+      "description": "WRX STI 2.5 turbo de quarta geração.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-wrx-sti-25-turbo-2016",
+        "https://guiacarros.com.br/ficha-carro/subaru-wrx-sti-25-turbo-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/wrx-sti/2019/wrx-sti",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20",
+      "power": 115,
+      "torque": 17.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Legacy GL e GLS 2.0.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/legacy-sedan/1997/gl-4x2-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.2-16v-ej22",
+      "power": 128,
+      "torque": 19.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Legacy SW e Touring Wagon GX 2.2.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-legacy-tw-gx-22-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.2-16v-ej22",
+      "power": 128,
+      "torque": 19.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Legacy GX 2.2 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-legacy-tw-gx-22-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20",
+      "power": 125,
+      "torque": 18.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Legacy GL 2.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-legacy-tw-gl-20-4x4-2000",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/legacy-sedan/1997/gl-4x4-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25",
+      "power": 150,
+      "torque": 22.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Legacy Touring Wagon GX 2.5 4x4.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/legacy-tw/1998/gx-4x4-2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": 4,
+      "manufacturer": "subaru",
+      "engine": "subaru-3.0-24v-ez30",
+      "power": 250,
+      "torque": 30.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Legacy 3.0 R de seis cilindros.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/legacy-sedan/2004/3-0-24v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ],
+      "review": "algumas fichas trazem 245 cv"
+    },
+    {
+      "model": "Legacy",
+      "generation": 5,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25-turbo",
+      "power": 280,
+      "torque": 35.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Legacy GT 2.5 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-legacy-gt-25-turbo-2010",
+        "https://guiacarros.com.br/ficha-carro/subaru-legacy-gt-25-turbo-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/legacy-sedan/2010/legacy-2-5-gt-4x4-aut-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": 5,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20",
+      "power": 160,
+      "torque": 19.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Legacy 2.0 de 160 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-legacy-20-2010",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/legacy-sedan/2011/legacy-2-0-cvt-4x4-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Legacy",
+      "generation": 6,
+      "manufacturer": "subaru",
+      "engine": "subaru-3.6-24v-ez36",
+      "power": 256,
+      "torque": 35.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Legacy 3.6 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-legacy-36-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/legacy-sedan/2015/legacy-3-6-cvt-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ],
+      "review": "ficha única; torque repetido do Outback"
+    },
+    {
+      "model": "Outback",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25",
+      "power": 150,
+      "torque": 22.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Outback 2.5 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-outback-25-at-1997",
+        "https://guiacarros.com.br/ficha-carro/subaru-outback-25-1997",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/outback/1997/legacy-4x4-2-5-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": 2,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25",
+      "power": 156,
+      "torque": 22.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Outback 2.5 de segunda geração.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-outback-25-at-2002",
+        "https://guiacarros.com.br/ficha-carro/subaru-outback-25-at-2003",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/outback/1997/legacy-4x4-2-5-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25",
+      "power": 165,
+      "torque": 23,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Outback 2.5 de 165 cv.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/outback/2004/legacy-2-5-awd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-3.0-24v-ez30",
+      "power": 245,
+      "torque": 30.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Outback 3.0 H6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-outback-30-2006",
+        "https://guiacarros.com.br/ficha-carro/subaru-outback-30-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/outback/2004/legacy-3-0-h6-awd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Outback",
+      "generation": 4,
+      "manufacturer": "subaru",
+      "engine": "subaru-3.6-24v-ez36",
+      "power": 256,
+      "torque": 35.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Outback 3.6 H6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-outback-36-2010",
+        "https://guiacarros.com.br/ficha-carro/subaru-outback-36-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/outback/2015/3-6-cvt-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ],
+      "review": "as fichas trazem 256 a 280 cv"
+    },
+    {
+      "model": "Forester",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20",
+      "power": 125,
+      "torque": 18.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Forester 2.0 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-20-1998",
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-20-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20-turbo",
+      "power": 170,
+      "torque": 24.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Forester 2.0 turbo.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/forester/2000/4x4-2-0-16v-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": 2,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20-turbo",
+      "power": 177,
+      "torque": 24.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Forester 2.0 turbo de segunda geração.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-xt-20-turbo-2003",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/forester/2000/s-2-0-16v-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": 2,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-ej20",
+      "power": 158,
+      "torque": 18.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Forester 2.0 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-lx-20-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/forester/2004/lx-4x4-2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": 2,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25-turbo",
+      "power": 230,
+      "torque": 32.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Forester XT 2.5 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-xt-25-turbo-2008",
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-xt-25-turbo-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/forester/2006/xt-4x4-2-5-16v-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-fb20",
+      "power": 150,
+      "torque": 20,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Forester 2.0 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-lx-20-2011",
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-s-hybrid-20-2023",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/forester/2013/s-2-0-16v-cvt-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ],
+      "review": "motor de parte dos anos pode ser o EJ20"
+    },
+    {
+      "model": "Forester",
+      "generation": 3,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.5-16v-ej25-turbo",
+      "power": 270,
+      "torque": 35.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Forester XT S-Edition 2.5 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-s-edition-25-turbo-2011",
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-s-edition-25-turbo-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/forester/2011/s-edition-2-5-16v-4wd-turbo-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": 4,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-fb20",
+      "power": 150,
+      "torque": 20.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Forester 2.0 de quarta geração.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-lx-20-2011",
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-s-hybrid-20-2023",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/forester/2013/s-2-0-16v-cvt-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": 4,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-fa20-turbo",
+      "power": 240,
+      "torque": 35.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Forester XT 2.0 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-xt-20-turbo-2014",
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-xt-20-turbo-2018",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/forester/2014/xt-2-0-16v-turbo-cvt-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Forester",
+      "generation": 5,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-fb20-hibrido",
+      "power": 150,
+      "torque": 19.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2023,
+      "description": "Forester 2.0 e-Boxer híbrido leve.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-lx-20-2011",
+        "https://guiacarros.com.br/ficha-carro/subaru-forester-s-hybrid-20-2023",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/forester/2013/s-2-0-16v-cvt-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "XV",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-fb20",
+      "power": 150,
+      "torque": 20,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2017,
+      "description": "XV 2.0 AWD.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-xv-20-2012",
+        "https://guiacarros.com.br/ficha-carro/subaru-xv-s-hybrid-20-2023",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/xv/2016/2-0i-s-crosstrek-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ],
+      "review": "a Mobiauto traz 155 cv"
+    },
+    {
+      "model": "XV",
+      "generation": 2,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-fb20",
+      "power": 156,
+      "torque": 20,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2021,
+      "description": "XV 2.0 de segunda geração.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-xv-s-20-2018",
+        "https://guiacarros.com.br/ficha-carro/subaru-xv-s-20-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/xv/2019/2-0i-s-auto-4x4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "XV",
+      "generation": 2,
+      "manufacturer": "subaru",
+      "engine": "subaru-2.0-16v-fb20-hibrido",
+      "power": 150,
+      "torque": 19.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2023,
+      "description": "XV 2.0 S e-Boxer híbrido leve.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-xv-20-2012",
+        "https://guiacarros.com.br/ficha-carro/subaru-xv-s-hybrid-20-2023",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/xv/2016/2-0i-s-crosstrek-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ]
+    },
+    {
+      "model": "Tribeca",
+      "generation": 1,
+      "manufacturer": "subaru",
+      "engine": "subaru-3.6-24v-ez36",
+      "power": 280,
+      "torque": 35.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Tribeca 3.6 de sete lugares.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/subaru-tribeca-limited-36-2008",
+        "https://guiacarros.com.br/ficha-carro/subaru-tribeca-limited-36-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/subaru/tribeca/2011/3-6-lux-pack-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/54/models"
+      ],
+      "review": "algumas fichas trazem 270 cv"
+    }
+  ]
+}

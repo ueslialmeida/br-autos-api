@@ -1,0 +1,393 @@
+{
+  "engines": [
+    {
+      "key": "alfa-romeo-2.3-8v-twincam",
+      "manufacturer": "alfa-romeo",
+      "code": "2.3 8V duplo comando",
+      "displacement": 2.3,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Alfa_Romeo_Twin_Cam_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "alfa-romeo-1.7-16v-boxer",
+      "manufacturer": "alfa-romeo",
+      "code": "Boxer 1.7 16V",
+      "displacement": 1.7,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Alfa_Romeo_Boxer_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "alfa-romeo-1.8-16v-ts",
+      "manufacturer": "alfa-romeo",
+      "code": "Twin Spark 1.8 16V",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Alfa_Romeo_Twin_Spark_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "alfa-romeo-2.0-16v-ts",
+      "manufacturer": "alfa-romeo",
+      "code": "Twin Spark 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Alfa_Romeo_Twin_Spark_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "alfa-romeo-2.5-24v-v6",
+      "manufacturer": "alfa-romeo",
+      "code": "V6 Busso 2.5 24V",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Alfa_Romeo_V6_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "alfa-romeo-3.0-12v-v6",
+      "manufacturer": "alfa-romeo",
+      "code": "V6 Busso 3.0 12V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 12,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Alfa_Romeo_V6_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "alfa-romeo-3.0-24v-v6",
+      "manufacturer": "alfa-romeo",
+      "code": "V6 Busso 3.0 24V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Alfa_Romeo_V6_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "2300",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-2.3-8v-twincam",
+      "power": 141,
+      "torque": 23,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1980,
+      "manufacturingPeriodEnd": 1981,
+      "description": "Alfa Romeo 2300 fabricado em Betim (MG), versões básicas.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-2300-b-23-1979",
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-2300-ti-23-1981",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ],
+      "review": "potência bruta; combustível e versões dos anos 1980 a confirmar"
+    },
+    {
+      "model": "2300",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-2.3-8v-twincam",
+      "power": 149,
+      "torque": 24,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1980,
+      "manufacturingPeriodEnd": 1986,
+      "description": "2300 ti e ti4, de carburação dupla.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-2300-ti-23-1979",
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-2300-ti4-23-1986",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ],
+      "review": "potência bruta; há fichas com 23 kgfm"
+    },
+    {
+      "model": "164",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-3.0-12v-v6",
+      "power": 192,
+      "torque": 25,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1995,
+      "description": "164 3.0 V6 importado pela Fiat.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-164-30-v6-1991",
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-164-30-v6-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ]
+    },
+    {
+      "model": "164",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-3.0-24v-v6",
+      "power": 215,
+      "torque": 27.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1996,
+      "description": "164 Super V6 24V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-164-super-30-v6-at-1995",
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-164-super-30-v6-1996",
+        "https://www.mobiauto.com.br/catalogo/carros/alfa-romeo/164/1996/3-0-v6-12v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ]
+    },
+    {
+      "model": "145",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-1.7-16v-boxer",
+      "power": 129,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1996,
+      "description": "145 Elegant 1.7 boxer.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/alfa-romeo/145/1995/elegant-1-7-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ],
+      "review": "só da Mobiauto"
+    },
+    {
+      "model": "145",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-1.8-16v-ts",
+      "power": 138,
+      "torque": 16.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 1999,
+      "description": "145 Elegant 1.8 Twin Spark.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-145-elegance-18-1998",
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-145-elegance-18-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ],
+      "review": "a Mobiauto traz 140 cv"
+    },
+    {
+      "model": "145",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-2.0-16v-ts",
+      "power": 150,
+      "torque": 18.9,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1999,
+      "description": "145 Elegant 2.0 e Quadrifoglio.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-145-quadrifoglio-20-1996",
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-145-quadrifoglio-20-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ]
+    },
+    {
+      "model": "155",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-2.0-16v-ts",
+      "power": 150,
+      "torque": 18.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1997,
+      "description": "155 e 155 Super 2.0 Twin Spark.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-155-super-20-1995",
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-155-elegance-20-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ]
+    },
+    {
+      "model": "156",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-2.0-16v-ts",
+      "power": 155,
+      "torque": 19.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2002,
+      "description": "156 2.0 16V: TS, Sport e Elegant.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-156-20-1999",
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-156-elegance-20-2002",
+        "https://www.mobiauto.com.br/catalogo/carros/alfa-romeo/156/1998/elegant-2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ],
+      "review": "algumas fichas trazem 153 cv"
+    },
+    {
+      "model": "156",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-2.5-24v-v6",
+      "power": 190,
+      "torque": 22.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2004,
+      "description": "156 2.5 V6 automático.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-156-25-v6-2003",
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-156-sportwagon-25-v6-2004",
+        "https://www.mobiauto.com.br/catalogo/carros/alfa-romeo/156/2002/2-5-v6-24v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ]
+    },
+    {
+      "model": "156 Sport Wagon",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-2.0-16v-ts",
+      "power": 155,
+      "torque": 19.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2002,
+      "description": "156 Sport Wagon 2.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-156-20-1999",
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-156-elegance-20-2002",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ],
+      "review": "potência repetida do sedã"
+    },
+    {
+      "model": "156 Sport Wagon",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-2.5-24v-v6",
+      "power": 190,
+      "torque": 22.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2004,
+      "description": "156 Sport Wagon 2.5 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-156-25-v6-2003",
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-156-sportwagon-25-v6-2004",
+        "https://www.mobiauto.com.br/catalogo/carros/alfa-romeo/156-sportwagon/2002/2-5-v6-24v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ]
+    },
+    {
+      "model": "147",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-2.0-16v-ts",
+      "power": 148,
+      "torque": 18.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2005,
+      "description": "147 2.0 16V Selespeed.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-147-ts-selespeed-20-16v-2003",
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-147-ts-selespeed-20-16v-2005",
+        "https://www.mobiauto.com.br/catalogo/carros/alfa-romeo/147/2002/2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ]
+    },
+    {
+      "model": "166",
+      "generation": 1,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-3.0-24v-v6",
+      "power": 226,
+      "torque": 28,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2003,
+      "description": "166 3.0 V6 24V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-166-30-v6-1999",
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-166-30-v6-2002",
+        "https://www.mobiauto.com.br/catalogo/carros/alfa-romeo/166/1999/3-0-v6-24v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ]
+    },
+    {
+      "model": "Spider",
+      "generation": 5,
+      "manufacturer": "alfa-romeo",
+      "engine": "alfa-romeo-3.0-12v-v6",
+      "power": 190,
+      "torque": 26.2,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Spider 3.0 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/alfa-romeo-spider-30-v6-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/3/models"
+      ],
+      "review": "ficha única de 1997"
+    }
+  ]
+}

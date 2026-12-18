@@ -1,0 +1,285 @@
+{
+  "engines": [
+    {
+      "key": "cummins-6.7-24v-isb",
+      "manufacturer": "cummins",
+      "code": "Cummins ISB 6.7 24V",
+      "displacement": 6.7,
+      "fuelType": "Diesel",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Engrenagens",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Cummins_B_Series_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "chrysler-3.0-24v-hurricane",
+      "manufacturer": "chrysler",
+      "code": "Hurricane 3.0 24V Biturbo",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Stellantis_Hurricane_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "2500",
+      "generation": 4,
+      "manufacturer": "ram",
+      "engine": "cummins-6.7-24v-isb",
+      "power": 310,
+      "torque": 84.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "RAM 2500 Laramie 6.7 turbodiesel 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ram-2500-laie-67-turbo-cd-2012",
+        "https://guiacarros.com.br/ficha-carro/ram-2500-laie-67-cd-2022",
+        "https://www.mobiauto.com.br/catalogo/carros/ram/2500/2013/ram-qc-2500-6-7-4x4-laramie",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/185/models"
+      ]
+    },
+    {
+      "model": "2500",
+      "generation": 4,
+      "manufacturer": "ram",
+      "engine": "cummins-6.7-24v-isb",
+      "power": 330,
+      "torque": 104,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2018,
+      "description": "RAM 2500 Laramie 6.7 recalibrada.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ram-2500-laie-67-turbo-cd-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/ram/2500/2016/ram-2500-cd-6-7-4x4-laramie",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/185/models"
+      ]
+    },
+    {
+      "model": "2500",
+      "generation": 5,
+      "manufacturer": "ram",
+      "engine": "cummins-6.7-24v-isb",
+      "power": 365,
+      "torque": 110.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Quinta geração: Laramie, Night e Rodeo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ram-2500-laie-67-turbo-cd-2019",
+        "https://guiacarros.com.br/ficha-carro/ram-2500-night-edition-67-cd-2022",
+        "https://www.mobiauto.com.br/catalogo/carros/ram/2500/2020/ram-2500-cd-6-7-4x4-night-edition",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/185/models"
+      ]
+    },
+    {
+      "model": "2500",
+      "generation": 5,
+      "manufacturer": "ram",
+      "engine": "cummins-6.7-24v-isb",
+      "power": 377,
+      "torque": 117.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2023,
+      "description": "RAM 2500 6.7 de 377 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ram-2500-laie-67-2023",
+        "https://guiacarros.com.br/ficha-carro/ram-2500-laie-67-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/ram/2500/2023/laramie-6-7-4x4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/185/models"
+      ]
+    },
+    {
+      "model": "3500",
+      "generation": 5,
+      "manufacturer": "ram",
+      "engine": "cummins-6.7-24v-isb",
+      "power": 377,
+      "torque": 117.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2022,
+      "description": "RAM 3500 Laramie, Night e Limited Longhorn 6.7.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ram-3500-yellowstone-edition-67-2022",
+        "https://guiacarros.com.br/ficha-carro/ram-3500-limited-longhorn-67-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/ram/3500/2022/limited-longhorn-6-7",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/185/models"
+      ]
+    },
+    {
+      "model": "1500",
+      "generation": 5,
+      "manufacturer": "ram",
+      "engine": "chrysler-5.7-16v-v8",
+      "power": 400,
+      "torque": 56.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2024,
+      "description": "RAM 1500 Rebel e Limited 5.7 HEMI.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ram-1500-rebel-57-v8-cd-2021",
+        "https://guiacarros.com.br/ficha-carro/ram-1500-limited-57-v8-2024",
+        "https://www.mobiauto.com.br/catalogo/carros/ram/1500/2021/rebel-v8-5-7-gasolina-aut-level-i",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/185/models"
+      ]
+    },
+    {
+      "model": "1500 Classic",
+      "generation": 4,
+      "manufacturer": "ram",
+      "engine": "chrysler-5.7-16v-v8",
+      "power": 400,
+      "torque": 56.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2022,
+      "manufacturingPeriodEnd": 2023,
+      "description": "RAM Classic Laramie e R/T 5.7 HEMI.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ram-1500-rebel-57-v8-cd-2021",
+        "https://guiacarros.com.br/ficha-carro/ram-1500-limited-57-v8-2024",
+        "https://www.mobiauto.com.br/catalogo/carros/ram/classic/2022/laramie-5-7",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/185/models"
+      ]
+    },
+    {
+      "model": "1500",
+      "generation": 5,
+      "manufacturer": "ram",
+      "engine": "chrysler-3.0-24v-hurricane",
+      "power": 426,
+      "torque": 64.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2025,
+      "description": "RAM 1500 Laramie e Big Horn 3.0 biturbo de seis cilindros.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ram-1500-laramie-30-cd-bi-tb-4x4-aut-2025",
+        "https://guiacarros.com.br/ficha-carro/ram-1500-laram-night-ed-bi-tb-30-4x4-aut-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/ram/1500/2025/laramie-night-edition",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/185/models"
+      ]
+    },
+    {
+      "model": "Rampage",
+      "generation": 1,
+      "manufacturer": "ram",
+      "engine": "fiat-2.0-16v-multijet",
+      "power": 170,
+      "torque": 38.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2023,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Rampage Rebel e Laramie 2.0 turbodiesel, produzida em Goiana (PE).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ram-rampage-page-rebel-20-turbodiesel-2023",
+        "https://guiacarros.com.br/ficha-carro/ram-rampage-page-laie-20-turbodiesel-2024",
+        "https://www.mobiauto.com.br/catalogo/carros/ram/rampage/2024/rebel-2-0-turbodiesel",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/185/models"
+      ]
+    },
+    {
+      "model": "Rampage",
+      "generation": 1,
+      "manufacturer": "ram",
+      "engine": "fiat-2.2-16v-multijet",
+      "power": 200,
+      "torque": 45.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2025,
+      "description": "Rampage 2.2 turbodiesel: Big Horn, Rebel e Laramie.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ram-rampage-big-horn-22-tb-cd-4x4-die-aut-2025",
+        "https://guiacarros.com.br/ficha-carro/ram-rampage-laramie-22-tb-cd-4x4-die-aut-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/ram/rampage/2025/rebel-2-2-turbodiesel",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/185/models"
+      ]
+    },
+    {
+      "model": "Rampage",
+      "generation": 1,
+      "manufacturer": "ram",
+      "engine": "chrysler-2.0-16v-hurricane",
+      "power": 272,
+      "torque": 40.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2023,
+      "manufacturingPeriodEnd": 2026,
+      "description": "Rampage Rebel, Laramie e R/T 2.0 Hurricane a gasolina.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ram-rampage-page-rebel-20-2023",
+        "https://guiacarros.com.br/ficha-carro/ram-rampage-r-t-hurricane-20-turbo-cd-4x4-aut-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/ram/rampage/2024/r-t-2-0-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/185/models"
+      ]
+    },
+    {
+      "model": "Rampage",
+      "generation": 1,
+      "manufacturer": "ram",
+      "engine": "chrysler-2.0-16v-hurricane-flex",
+      "power": 272,
+      "torque": 40.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2027,
+      "description": "Rampage 2.0 Hurricane flex.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ram-rampage-page-rebel-20-2023",
+        "https://guiacarros.com.br/ficha-carro/ram-rampage-r-t-hurricane-20-turbo-cd-4x4-aut-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/ram/rampage/2024/r-t-2-0-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/185/models"
+      ],
+      "review": "ano do flex e números repetidos da versão a gasolina"
+    },
+    {
+      "model": "Dakota",
+      "generation": 4,
+      "manufacturer": "ram",
+      "engine": "fiat-2.2-16v-multijet",
+      "power": 200,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2026,
+      "description": "Nova Dakota 2.2 turbodiesel 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/ram-dakota-laramie-night-edition-22-tb-cd-4x4-aut-2026",
+        "https://guiacarros.com.br/ficha-carro/ram-dakota-big-horn-22-tb-cd-4x4-aut-2027",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/185/models"
+      ]
+    }
+  ]
+}

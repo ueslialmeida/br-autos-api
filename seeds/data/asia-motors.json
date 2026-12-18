@@ -1,0 +1,76 @@
+{
+  "engines": [
+    {
+      "key": "asia-motors-0.8-6v",
+      "manufacturer": "asia-motors",
+      "code": "Towner 0.8 6V",
+      "displacement": 0.8,
+      "fuelType": "Gasolina",
+      "valves": 6,
+      "cylinders": 3,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/5/models"],
+      "review": "projeto de origem, número de válvulas e acionamento não confirmados em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Towner",
+      "generation": 1,
+      "manufacturer": "asia-motors",
+      "engine": "asia-motors-0.8-6v",
+      "power": 40,
+      "torque": 6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Towner de passageiros: Coach, Glass Van, Multiuso, SDX, DLX e Luxo.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/asia-motors/towner/1996/coach-sdx-0-8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/5/models"
+      ],
+      "review": "motor sob os bancos dianteiros; layout aproximado"
+    },
+    {
+      "model": "Towner",
+      "generation": 1,
+      "manufacturer": "asia-motors",
+      "engine": "asia-motors-0.8-6v",
+      "power": 40,
+      "torque": 6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Towner Furgão e Panel Van.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/asia-motors/towner/1996/panel-van-0-8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/5/models"
+      ],
+      "review": "motor sob os bancos dianteiros; layout aproximado"
+    },
+    {
+      "model": "Towner",
+      "generation": 1,
+      "manufacturer": "asia-motors",
+      "engine": "asia-motors-0.8-6v",
+      "power": 40,
+      "torque": 6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Towner Pick-Up e Truck.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/asia-motors/towner-pick-up/1997/towner-truck-0-8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/5/models"
+      ],
+      "review": "motor sob os bancos dianteiros; layout aproximado"
+    }
+  ]
+}

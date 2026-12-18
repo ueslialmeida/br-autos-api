@@ -1,4 +1,4 @@
-import { CreateVehicleDTO, UpdateVehicleDTO } from '@modules/vehicles/dtos/index';
+import { createVehicleSchema, updateVehicleSchema } from '@modules/vehicles/dtos/index';
 import {
   CreateVehicleService,
   DeleteVehicleService,
@@ -38,7 +38,9 @@ const listVehiclesQuerySchema = paginationQuerySchema.extend({
   manufacturerName: z.string().min(1).optional(),
   engineId: z.uuid().optional(),
   engineCode: z.string().min(1).optional(),
-  sortBy: z.enum(['model', 'generation', 'manufacturingPeriodStart', 'createdAt']).optional(),
+  sortBy: z
+    .enum(['model', 'generation', 'power', 'torque', 'manufacturingPeriodStart', 'createdAt'])
+    .optional(),
   order: z.enum(['asc', 'desc']).optional(),
 });
 
@@ -54,7 +56,7 @@ export class VehiclesController {
   ) {}
 
   async create(req: Request, res: Response): Promise<void> {
-    const data: CreateVehicleDTO = req.body;
+    const data = createVehicleSchema.parse(req.body);
     const vehicle = await this.createVehicleService.execute(data);
 
     res.status(201).json({
@@ -123,7 +125,7 @@ export class VehiclesController {
 
   async update(req: Request, res: Response): Promise<void> {
     const { id } = idParamSchema.parse(req.params);
-    const data: UpdateVehicleDTO = req.body;
+    const data = updateVehicleSchema.parse(req.body);
     const vehicle = await this.updateVehicleService.execute(id, data);
 
     res.status(200).json({

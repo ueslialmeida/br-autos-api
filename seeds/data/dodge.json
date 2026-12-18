@@ -1,0 +1,445 @@
+{
+  "engines": [
+    {
+      "key": "chrysler-1.8-8v-avenger",
+      "manufacturer": "chrysler",
+      "code": "Avenger 1.8 8V",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Rootes_Avenger_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "chrysler-5.2-16v-la",
+      "manufacturer": "chrysler",
+      "code": "LA 318 V8 5.2 16V",
+      "displacement": 5.2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 8,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Chrysler_LA_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "chrysler-2.5-8v-amc150",
+      "manufacturer": "chrysler",
+      "code": "AMC 150 2.5 8V",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/AMC_straight-4_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "chrysler-3.9-12v-magnum",
+      "manufacturer": "chrysler",
+      "code": "Magnum V6 3.9 12V",
+      "displacement": 3.9,
+      "fuelType": "Gasolina",
+      "valves": 12,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Chrysler_LA_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "chrysler-2.7-24v-v6",
+      "manufacturer": "chrysler",
+      "code": "EER V6 2.7 24V",
+      "displacement": 2.7,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Chrysler_LH_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "cummins-5.9-24v-isb",
+      "manufacturer": "cummins",
+      "code": "Cummins ISB 5.9 24V",
+      "displacement": 5.9,
+      "fuelType": "Diesel",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Engrenagens",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Cummins_B_Series_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Polara",
+      "generation": 1,
+      "manufacturer": "dodge",
+      "engine": "chrysler-1.8-8v-avenger",
+      "power": 93,
+      "torque": 15.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1980,
+      "manufacturingPeriodEnd": 1981,
+      "description": "Dodge 1800 e Polara 1.8, manual ou automático. Potência bruta.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-polara-gl-18-automatic-1979",
+        "https://guiacarros.com.br/ficha-carro/dodge-polara-gl-18-automatic-1981",
+        "https://www.lexicarbrasil.com.br/dodge/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ],
+      "review": "fichas sem número na Mobiauto"
+    },
+    {
+      "model": "Dart",
+      "generation": 1,
+      "manufacturer": "dodge",
+      "engine": "chrysler-5.2-16v-la",
+      "power": 201,
+      "torque": 41.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1980,
+      "manufacturingPeriodEnd": 1981,
+      "description": "Dart sedã V8 318. Potência bruta.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-dart-coupe-luxo-52-v8-1979",
+        "https://www.lexicarbrasil.com.br/dodge/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ],
+      "review": "valores da ficha de 1979"
+    },
+    {
+      "model": "Dart",
+      "generation": 1,
+      "manufacturer": "dodge",
+      "engine": "chrysler-5.2-16v-la",
+      "power": 201,
+      "torque": 41.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1980,
+      "manufacturingPeriodEnd": 1981,
+      "description": "Dart cupê V8 318. Potência bruta.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-dart-coupe-luxo-52-v8-1979",
+        "https://www.lexicarbrasil.com.br/dodge/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ],
+      "review": "valores da ficha de 1979"
+    },
+    {
+      "model": "Charger R/T",
+      "generation": 1,
+      "manufacturer": "dodge",
+      "engine": "chrysler-5.2-16v-la",
+      "power": 208,
+      "torque": 42,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1980,
+      "manufacturingPeriodEnd": 1981,
+      "description": "Charger R/T V8 318. Potência bruta.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-charger-rt-52-v8-1979",
+        "https://guiacarros.com.br/ficha-carro/dodge-charger-rt-52-v8-1981",
+        "https://www.lexicarbrasil.com.br/dodge/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ]
+    },
+    {
+      "model": "Magnum",
+      "generation": 1,
+      "manufacturer": "dodge",
+      "engine": "chrysler-5.2-16v-la",
+      "power": 208,
+      "torque": 42,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1980,
+      "manufacturingPeriodEnd": 1980,
+      "description": "Magnum, versão de luxo do cupê V8. Potência bruta.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-magnum-52-v8-1979",
+        "https://guiacarros.com.br/ficha-carro/dodge-magnum-52-v8-1980",
+        "https://www.lexicarbrasil.com.br/dodge/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ]
+    },
+    {
+      "model": "LeBaron",
+      "generation": 1,
+      "manufacturer": "dodge",
+      "engine": "chrysler-5.2-16v-la",
+      "power": 208,
+      "torque": 42,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1980,
+      "manufacturingPeriodEnd": 1981,
+      "description": "LeBaron, sedã de luxo V8. Potência bruta.",
+      "sources": [
+        "https://www.lexicarbrasil.com.br/dodge/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ],
+      "review": "sem ficha própria; potência e torque repetidos do Charger e Magnum"
+    },
+    {
+      "model": "Dakota",
+      "generation": 2,
+      "manufacturer": "dodge",
+      "engine": "chrysler-2.5-8v-amc150",
+      "power": 121,
+      "torque": 20.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Dakota 2.5 a gasolina, produzida em Campo Largo (PR).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-dakota-25-cs-1998",
+        "https://guiacarros.com.br/ficha-carro/dodge-dakota-25-cs-2001",
+        "https://www.lexicarbrasil.com.br/dodge/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ]
+    },
+    {
+      "model": "Dakota",
+      "generation": 2,
+      "manufacturer": "dodge",
+      "engine": "chrysler-3.9-12v-magnum",
+      "power": 177,
+      "torque": 31.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Dakota Sport 3.9 V6, cabine simples, estendida ou dupla.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-dakota-sport-39-v6-cs-1998",
+        "https://guiacarros.com.br/ficha-carro/dodge-dakota-sport-39-v6-cd-2001",
+        "https://www.mobiauto.com.br/catalogo/carros/dodge/dakota/1997/club-cab-sport-3-9-v6",
+        "https://www.lexicarbrasil.com.br/dodge/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ]
+    },
+    {
+      "model": "Dakota",
+      "generation": 2,
+      "manufacturer": "dodge",
+      "engine": "vm-2.5-8v-425",
+      "power": 115,
+      "torque": 30.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Dakota 2.5 turbodiesel.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-dakota-sport-25-cs-turbo-1999",
+        "https://guiacarros.com.br/ficha-carro/dodge-dakota-sport-25-ce-turbo-2001",
+        "https://www.mobiauto.com.br/catalogo/carros/dodge/dakota/1999/club-cab-sport-2-5-turbo",
+        "https://www.lexicarbrasil.com.br/dodge/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ]
+    },
+    {
+      "model": "Dakota",
+      "generation": 2,
+      "manufacturer": "dodge",
+      "engine": "chrysler-5.2-16v-v8",
+      "power": 232,
+      "torque": 40,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Dakota R/T 5.2 V8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-dakota-rt-52-v8-ce-at-2000",
+        "https://guiacarros.com.br/ficha-carro/dodge-dakota-rt-52-v8-ce-at-2001",
+        "https://www.mobiauto.com.br/catalogo/carros/dodge/dakota/2000/r-t-v8-5-2-cab-estendida",
+        "https://www.lexicarbrasil.com.br/dodge/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ],
+      "review": "a Mobiauto traz 41 a 41,5 kgfm"
+    },
+    {
+      "model": "Ram",
+      "generation": 2,
+      "manufacturer": "dodge",
+      "engine": "chrysler-5.2-16v-v8",
+      "power": 220,
+      "torque": 41.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Ram 5.2 V8 Laramie e SLT, importada.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-ram-1500-52-v8-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ]
+    },
+    {
+      "model": "Ram",
+      "generation": 2,
+      "manufacturer": "dodge",
+      "engine": "chrysler-5.9-16v-v8",
+      "power": 230,
+      "torque": 45.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Ram Sport e Laramie 5.9 V8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-ram-1500-59-v8-1995",
+        "https://guiacarros.com.br/ficha-carro/dodge-ram-1500-59-v8-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ]
+    },
+    {
+      "model": "Ram",
+      "generation": 3,
+      "manufacturer": "dodge",
+      "engine": "cummins-5.9-24v-isb",
+      "power": 330,
+      "torque": 83,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Ram 2500 Heavy Duty 5.9 turbodiesel 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-ram-2500-slt-59-turbo-cd-2005",
+        "https://guiacarros.com.br/ficha-carro/dodge-ram-2500-slt-59-turbo-cd-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/dodge/ram/2003/ram-2500-xlt-5-9-v8-cab-dupla",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ]
+    },
+    {
+      "model": "Stealth",
+      "generation": 1,
+      "manufacturer": "dodge",
+      "engine": "mitsubishi-3.0-24v-6g72-turbo",
+      "power": 304,
+      "torque": 42.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Stealth 3.0 V6 biturbo, fabricado pela Mitsubishi.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-stealth-rt-30-turbo-1993",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ],
+      "review": "ficha única de 1993"
+    },
+    {
+      "model": "Journey",
+      "generation": 1,
+      "manufacturer": "dodge",
+      "engine": "chrysler-2.7-24v-v6",
+      "power": 185,
+      "torque": 26.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Journey SXT, SE e R/T 2.7 V6 de sete lugares.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-journey-sxt-27-v6-2009",
+        "https://guiacarros.com.br/ficha-carro/dodge-journey-sxt-27-v6-2011",
+        "https://www.mobiauto.com.br/catalogo/carros/dodge/journey/2008/sxt-2-7-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ],
+      "review": "a Mobiauto traz 25,5 kgfm"
+    },
+    {
+      "model": "Journey",
+      "generation": 1,
+      "manufacturer": "dodge",
+      "engine": "chrysler-3.6-24v-v6",
+      "power": 280,
+      "torque": 34.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Journey SXT, R/T e Crossroad 3.6 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-journey-rt-36-v6-2012",
+        "https://guiacarros.com.br/ficha-carro/dodge-journey-rt-36-v6-2018",
+        "https://www.mobiauto.com.br/catalogo/carros/dodge/journey/2012/rt-3-6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ]
+    },
+    {
+      "model": "Durango",
+      "generation": 3,
+      "manufacturer": "dodge",
+      "engine": "chrysler-3.6-24v-v6",
+      "power": 286,
+      "torque": 35.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Durango Crew e Citadel 3.6 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-durango-crew-36-v6-2013",
+        "https://guiacarros.com.br/ficha-carro/dodge-durango-citadel-36-v6-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/dodge/durango/2013/3-6-v6-citadel-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ]
+    },
+    {
+      "model": "Durango",
+      "generation": 3,
+      "manufacturer": "dodge",
+      "engine": "chrysler-3.6-24v-v6",
+      "power": 294,
+      "torque": 36,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Durango Limited 3.6 V6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/dodge-durango-limited-36-v6-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/dodge/durango/2015/3-6-4wd-limited",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/17/models"
+      ],
+      "review": "ficha única"
+    }
+  ]
+}

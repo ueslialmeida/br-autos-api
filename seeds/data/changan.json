@@ -1,0 +1,100 @@
+{
+  "engines": [
+    {
+      "key": "changan-1.0-8v-jl465",
+      "manufacturer": "changan",
+      "code": "JL465Q 1.0 8V",
+      "displacement": 1,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/136/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "changan-1.5-16v-tgdi",
+      "manufacturer": "changan",
+      "code": "1.5 16V TGDi Turbo Flex",
+      "displacement": 1.5,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/265/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Uni-T",
+      "generation": 1,
+      "manufacturer": "changan",
+      "engine": "changan-1.5-16v-tgdi",
+      "power": 180,
+      "torque": 29.2,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "SUV cupê 1.5 turbo flex.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-changan/uni-t/2026/infinity",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/265/models"
+      ]
+    },
+    {
+      "model": "Mini Star",
+      "generation": 1,
+      "manufacturer": "changan",
+      "engine": "changan-1.0-8v-jl465",
+      "power": 53,
+      "torque": 7.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Picape Mini Star, cabine simples, estendida ou dupla.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/caoa-changan/ministar/2012/1-0-8v-cab-dupla",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/182/models"
+      ],
+      "review": "motor sob os bancos dianteiros; layout aproximado"
+    },
+    {
+      "model": "Mini Star",
+      "generation": 1,
+      "manufacturer": "changan",
+      "engine": "changan-1.0-8v-jl465",
+      "power": 53,
+      "torque": 7.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Mini Star Family, para passageiros.",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/182/models"],
+      "review": "torque repetido da picape; a Mobiauto traz 82 cv para as versões fechadas"
+    },
+    {
+      "model": "Mini Star",
+      "generation": 1,
+      "manufacturer": "changan",
+      "engine": "changan-1.0-8v-jl465",
+      "power": 53,
+      "torque": 7.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Mini Star Utility, furgão.",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/182/models"],
+      "review": "torque repetido da picape; a Mobiauto traz 82 cv para as versões fechadas"
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "engines": [
+    {
+      "key": "jac-1.4-16v",
+      "manufacturer": "jac",
+      "code": "JAC 1.4 16V",
+      "displacement": 1.3,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "jac-1.4-16v-flex",
+      "manufacturer": "jac",
+      "code": "JAC 1.4 16V Jet Flex",
+      "displacement": 1.3,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "jac-1.5-16v",
+      "manufacturer": "jac",
+      "code": "JAC 1.5 16V",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "jac-1.5-16v-flex",
+      "manufacturer": "jac",
+      "code": "JAC 1.5 16V Jet Flex VVT",
+      "displacement": 1.5,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "jac-1.5-16v-turbo",
+      "manufacturer": "jac",
+      "code": "JAC 1.5 16V Turbo",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "jac-1.6-16v",
+      "manufacturer": "jac",
+      "code": "JAC 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "jac-2.0-16v",
+      "manufacturer": "jac",
+      "code": "JAC 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "jac-2.0-16v-flex",
+      "manufacturer": "jac",
+      "code": "JAC 2.0 16V Jet Flex",
+      "displacement": 2,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "jac-2.0-16v-turbo",
+      "manufacturer": "jac",
+      "code": "JAC 2.0 16V Turbo",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "jac-2.0-16v-cti",
+      "manufacturer": "jac",
+      "code": "JAC 2.0 CTI 16V Turbodiesel",
+      "displacement": 2,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "J2",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-1.4-16v",
+      "power": 108,
+      "torque": 14.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2014,
+      "description": "J2 1.4 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-j2-14-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/j2/2012/1-4-16v-vvt",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    },
+    {
+      "model": "J2",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-1.4-16v-flex",
+      "power": 113,
+      "torque": 14.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2016,
+      "description": "J2 1.4 Jet Flex.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-j2-14-2015",
+        "https://guiacarros.com.br/ficha-carro/jac-j2-14-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/j2/2015/1-4-16v-vvt-jetflex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ],
+      "review": "a Mobiauto traz 14,5 kgfm"
+    },
+    {
+      "model": "J3",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-1.4-16v",
+      "power": 108,
+      "torque": 14.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2015,
+      "description": "J3 1.4, inclusive a série Brasil.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-j3-14-2011",
+        "https://guiacarros.com.br/ficha-carro/jac-j3-turin-14-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/j3/2014/1-4-16v-vvt-play",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ],
+      "review": "a Mobiauto traz 104 cv nos primeiros anos"
+    },
+    {
+      "model": "J3 Turin",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-1.4-16v",
+      "power": 108,
+      "torque": 14.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2015,
+      "description": "J3 Turin 1.4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-j3-14-2011",
+        "https://guiacarros.com.br/ficha-carro/jac-j3-turin-14-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/j3-turin/2012/j3-1-4-turin-brasil",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ],
+      "review": "a Mobiauto traz 104 cv nos primeiros anos"
+    },
+    {
+      "model": "J3",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-1.5-16v-flex",
+      "power": 127,
+      "torque": 15.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2017,
+      "description": "J3 S 1.5 Jet Flex.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-j3-s-15-jet-flex-2013",
+        "https://guiacarros.com.br/ficha-carro/jac-j3-turin-s-15-jet-flex-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/j3/2011/1-5-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    },
+    {
+      "model": "J3 Turin",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-1.5-16v-flex",
+      "power": 127,
+      "torque": 15.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2015,
+      "description": "J3 S Turin 1.5 Jet Flex.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-j3-s-15-jet-flex-2013",
+        "https://guiacarros.com.br/ficha-carro/jac-j3-turin-s-15-jet-flex-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/j3-turin/2014/j3-1-5-16v-vvt-turin-s-jetflex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    },
+    {
+      "model": "J5",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-1.5-16v",
+      "power": 125,
+      "torque": 15.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2016,
+      "description": "J5 sedã 1.5 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-j5-15-2012",
+        "https://guiacarros.com.br/ficha-carro/jac-j5-15-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/j5/2011/1-5-16v-vvt",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    },
+    {
+      "model": "J6",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-2.0-16v",
+      "power": 136,
+      "torque": 19.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2014,
+      "description": "J6 2.0 de cinco ou sete lugares.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-j6-diamond-20-2011",
+        "https://guiacarros.com.br/ficha-carro/jac-j6-diamond-20-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/j6/2011/2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    },
+    {
+      "model": "J6",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-2.0-16v-flex",
+      "power": 160,
+      "torque": 20.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2016,
+      "description": "J6 2.0 Jet Flex.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-j6-diamond-20-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/j6/2015/2-0-16v-jet-flex-7s",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    },
+    {
+      "model": "T40",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-1.5-16v-flex",
+      "power": 127,
+      "torque": 15.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2022,
+      "description": "T40 e T40 Plus 1.5 Jet Flex.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-t40-15-2018",
+        "https://guiacarros.com.br/ficha-carro/jac-t40-15-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/t40/2018/1-5",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    },
+    {
+      "model": "T40",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-1.6-16v",
+      "power": 138,
+      "torque": 17.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2022,
+      "description": "T40 1.6 automático.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-t40-16-at-2019",
+        "https://guiacarros.com.br/ficha-carro/jac-t40-16-at-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/t40/2019/1-6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    },
+    {
+      "model": "T5",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-1.5-16v-flex",
+      "power": 127,
+      "torque": 15.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2019,
+      "description": "T5 1.5 Jet Flex, manual ou automático.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-t5-15-2016",
+        "https://guiacarros.com.br/ficha-carro/jac-t5-15-at-2019",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    },
+    {
+      "model": "T50",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-1.6-16v",
+      "power": 138,
+      "torque": 17.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2022,
+      "description": "T50 e T50 Plus 1.6 automático.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-t50-16-at-2019",
+        "https://guiacarros.com.br/ficha-carro/jac-t50-16-at-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/t50/2017/1-6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    },
+    {
+      "model": "T6",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-2.0-16v-flex",
+      "power": 160,
+      "torque": 20.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2016,
+      "description": "T6 2.0 Jet Flex.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-t6-20-2015",
+        "https://guiacarros.com.br/ficha-carro/jac-t6-20-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/t6/2014/2-0-16v-vvt-jet-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    },
+    {
+      "model": "T60",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-1.5-16v-turbo",
+      "power": 168,
+      "torque": 21.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2022,
+      "description": "T60 e T60 Plus 1.5 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-t60-15-turbo-2020",
+        "https://guiacarros.com.br/ficha-carro/jac-t60-15-turbo-2022",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/t60/2019/1-5-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    },
+    {
+      "model": "T8",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-2.0-16v-turbo",
+      "power": 175,
+      "torque": 26.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2018,
+      "description": "T8 2.0 turbo de sete lugares.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-t8-20-turbo-2014",
+        "https://guiacarros.com.br/ficha-carro/jac-t8-20-turbo-2018",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/t80/2014/t8-2-0t-16v-7l",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ],
+      "review": "a Mobiauto cataloga estas fichas como T80"
+    },
+    {
+      "model": "T80",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-2.0-16v-turbo",
+      "power": 210,
+      "torque": 30.6,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2022,
+      "description": "T80 2.0 turbo de sete lugares.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-t80-20-turbo-2019",
+        "https://guiacarros.com.br/ficha-carro/jac-t80-20-turbo-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/jac/t80/2019/t80-2-0-dct",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    },
+    {
+      "model": "Hunter",
+      "generation": 1,
+      "manufacturer": "jac",
+      "engine": "jac-2.0-16v-cti",
+      "power": 191,
+      "torque": 46.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2025,
+      "description": "Picape Hunter 2.0 turbodiesel 4x4 automática.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/jac-hunter-hd-4x4-20-cti-diesel-aut-2024",
+        "https://guiacarros.com.br/ficha-carro/jac-hunter-hd-4x4-20-cti-diesel-aut-2027",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/177/models"
+      ]
+    }
+  ]
+}

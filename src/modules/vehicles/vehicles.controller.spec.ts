@@ -14,6 +14,20 @@ import { ZodError } from 'zod';
 const VALID_UUID = '550e8400-e29b-41d4-a716-446655440000';
 const SECOND_UUID = '660e8400-e29b-41d4-a716-446655440001';
 
+const validPayload = {
+  model: 'Onix Plus',
+  generation: 2,
+  manufacturerId: VALID_UUID,
+  engineId: SECOND_UUID,
+  power: 116,
+  torque: 16.8,
+  layout: 'Transversal dianteiro',
+  category: 'Compacto',
+  bodyType: 'Sedã',
+  manufacturingPeriodStart: 2019,
+  manufacturingPeriodEnd: null,
+};
+
 describe('VehiclesController', () => {
   let controller: VehiclesController;
 
@@ -76,21 +90,15 @@ describe('VehiclesController', () => {
 
   describe('create', () => {
     it('deve criar um veículo e retornar status 201 com os dados', async () => {
-      const payload = {
-        model: 'Onix Plus',
-        manufacturerId: VALID_UUID,
-        engineId: SECOND_UUID,
-        year: 2024,
-      };
-      const createdVehicle = { id: VALID_UUID, ...payload };
+      const createdVehicle = { id: VALID_UUID, ...validPayload };
 
-      mockReq.body = payload;
+      mockReq.body = validPayload;
       createVehicleService.execute.mockResolvedValue(createdVehicle as never);
 
       await controller.create(mockReq as Request, mockRes as Response);
 
       expect(createVehicleService.execute).toHaveBeenCalledTimes(1);
-      expect(createVehicleService.execute).toHaveBeenCalledWith(payload);
+      expect(createVehicleService.execute).toHaveBeenCalledWith(validPayload);
       expect(statusMock).toHaveBeenCalledWith(201);
       expect(jsonMock).toHaveBeenCalledWith({
         status: 'success',
@@ -100,13 +108,26 @@ describe('VehiclesController', () => {
 
     it('deve propagar erro se CreateVehicleService falhar', async () => {
       const error = new Error('Erro ao criar veículo');
-      mockReq.body = { model: 'HB20' };
+      mockReq.body = validPayload;
       createVehicleService.execute.mockRejectedValue(error);
 
       await expect(controller.create(mockReq as Request, mockRes as Response)).rejects.toThrow(
         'Erro ao criar veículo',
       );
       expect(statusMock).not.toHaveBeenCalled();
+    });
+
+    it.each([
+      ['power ausente', { power: undefined }],
+      ['power negativo', { power: -5 }],
+      ['engineId inválido', { engineId: 'nao-e-uuid' }],
+    ])('deve lançar ZodError no create com %s', async (_caso, override) => {
+      mockReq.body = { ...validPayload, ...override };
+
+      await expect(controller.create(mockReq as Request, mockRes as Response)).rejects.toThrow(
+        ZodError,
+      );
+      expect(createVehicleService.execute).not.toHaveBeenCalled();
     });
   });
 
@@ -256,6 +277,18 @@ describe('VehiclesController', () => {
       expect(statusMock).toHaveBeenCalledWith(200);
     });
 
+    it.each(['power', 'torque'])('deve aceitar ordenação por %s', async (sortBy) => {
+      mockReq.query = { sortBy };
+      listVehicleService.execute.mockResolvedValue({ data: [], pagination: {} } as never);
+
+      await controller.list(mockReq as Request, mockRes as Response);
+
+      expect(listVehicleService.execute).toHaveBeenCalledWith(
+        expect.any(Object),
+        expect.objectContaining({ sortBy }),
+      );
+    });
+
     it('deve lançar ZodError quando manufacturingPeriod tiver formato inválido', async () => {
       mockReq.query = { manufacturingPeriod: '2025-25' };
 
@@ -390,6 +423,28 @@ describe('VehiclesController', () => {
         status: 'success',
         data: updatedVehicle,
       });
+    });
+
+    it('deve descartar campos que não fazem parte do DTO no update', async () => {
+      mockReq.params = { id: VALID_UUID };
+      mockReq.body = { model: 'Onix RS', id: SECOND_UUID, createdAt: '2020-01-01' };
+
+      await controller.update(mockReq as Request, mockRes as Response);
+
+      expect(updateVehicleService.execute).toHaveBeenCalledWith(VALID_UUID, { model: 'Onix RS' });
+    });
+
+    it.each([
+      ['sem nenhum campo', {}],
+      ['com power negativo', { power: -5 }],
+    ])('deve lançar ZodError no update %s', async (_caso, body) => {
+      mockReq.params = { id: VALID_UUID };
+      mockReq.body = body;
+
+      await expect(controller.update(mockReq as Request, mockRes as Response)).rejects.toThrow(
+        ZodError,
+      );
+      expect(updateVehicleService.execute).not.toHaveBeenCalled();
     });
 
     it('deve lançar ZodError se id for inválido no update', async () => {

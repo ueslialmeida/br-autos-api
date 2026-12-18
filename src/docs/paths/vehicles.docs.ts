@@ -21,7 +21,9 @@ const vehicleQuerySchema = z.object({
   manufacturerName: z.string().min(1).optional(),
   engineId: z.uuid().optional(),
   engineCode: z.string().min(1).optional(),
-  sortBy: z.enum(['model', 'generation', 'manufacturingPeriodStart', 'createdAt']).optional(),
+  sortBy: z
+    .enum(['model', 'generation', 'power', 'torque', 'manufacturingPeriodStart', 'createdAt'])
+    .optional(),
   order: z.enum(['asc', 'desc']).optional(),
 });
 
@@ -33,6 +35,9 @@ const sampleVehicle = {
   generation: 1,
   manufacturerId: '550e8400-e29b-41d4-a716-446655440000',
   engineId: '660e8400-e29b-41d4-a716-446655440001',
+  power: 111,
+  torque: 17.7,
+  layout: 'Transversal dianteiro',
   category: 'Sedan',
   bodyType: 'Sedã',
   manufacturingPeriodStart: 2018,
@@ -59,6 +64,9 @@ registry.registerPath({
             generation: 1,
             manufacturerId: '550e8400-e29b-41d4-a716-446655440000',
             engineId: '660e8400-e29b-41d4-a716-446655440001',
+            power: 111,
+            torque: 17.7,
+            layout: 'Transversal dianteiro',
             category: 'Sedan',
             bodyType: 'Sedã',
             manufacturingPeriodStart: 2018,
