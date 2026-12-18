@@ -1,0 +1,2234 @@
+{
+  "engines": [
+    {
+      "key": "honda-1.4-16v",
+      "manufacturer": "honda",
+      "code": "i-VTEC 1.4 16V",
+      "displacement": 1.4,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/fit/2010/new-lx-1-4-flex-aut",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-1.5-16v",
+      "manufacturer": "honda",
+      "code": "i-VTEC 1.5 16V",
+      "displacement": 1.5,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.car.blog.br/2014/09/novo-honda-city-2015-preco-itens.html",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-1.5-16v-di",
+      "manufacturer": "honda",
+      "code": "DI DOHC i-VTEC 1.5 16V",
+      "displacement": 1.5,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/city/2023/ex-1-5-aut",
+        "https://carro.blog.br/honda-wr-v-2026-chega-maior-com-motor-1-5-flex-e-espaco-acima-dos-rivais.html",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-1.5-16v-turbo",
+      "manufacturer": "honda",
+      "code": "VTEC Turbo 1.5 16V",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://www.car.blog.br/2016/07/novo-civic-2017-fotos-precos-e-itens.html",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-1.5-16v-turbo-flex",
+      "manufacturer": "honda",
+      "code": "VTEC Turbo 1.5 16V Flex",
+      "displacement": 1.5,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://www.carroclub.com.br/artigos/honda-hr-v/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-1.8-16v",
+      "manufacturer": "honda",
+      "code": "i-VTEC 1.8 16V",
+      "displacement": 1.8,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2010/new-lxl-1-8-16v-i-vtec-aut-flex",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-2.0-16v",
+      "manufacturer": "honda",
+      "code": "i-VTEC 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://omecanico.com.br/honda-cr-v-2012-tem-novidades-no-powertrain-e-mais-tecnologia-embarcada/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-2.0-16v-flex",
+      "manufacturer": "honda",
+      "code": "i-VTEC 2.0 16V Flex",
+      "displacement": 2,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2018/ex-2-0-i-vtec-cvt",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-2.0-16v-dohc",
+      "manufacturer": "honda",
+      "code": "DOHC i-VTEC 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/zr-v/2025/touring-2-0",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-2.0-16v-k20",
+      "manufacturer": "honda",
+      "code": "K20 DOHC i-VTEC 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2010/new-si-2-0-16v",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-2.0-16v-turbo",
+      "manufacturer": "honda",
+      "code": "VTEC Turbo 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://mecanicaonline.com.br/2026/08/honda-prelude-renasce-hibrido-por-r-380-mil-com-paddle-shift-inedito/",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord/2019/sedan-2-0-tb-touring-aut",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-2.0-16v-hibrido-mpfi",
+      "manufacturer": "honda",
+      "code": "e:HEV 2.0 16V Híbrido MPFI",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://autopapo.com.br/noticia/primeiro-hibrido-honda-accord-ehev/",
+        "https://saladeimprensa.honda.com.br/releases/honda-apresenta-o-novo-accord-hibrido-o-primeiro-modelo-com-tecnologia-ehev-no-brasil",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-2.0-16v-hibrido-di",
+      "manufacturer": "honda",
+      "code": "e:HEV 2.0 16V Híbrido DI",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://autoentusiastas.com.br/2024/02/honda-cr-v-agora-e-hibrido/",
+        "https://canalve.com.br/honda-civic-hibrido-chega-ao-brasil-com-motorizacao-eficiente/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-2.4-16v-k24",
+      "manufacturer": "honda",
+      "code": "K24 DOHC i-VTEC 2.4 16V",
+      "displacement": 2.4,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2014/si-i-vtec-2-4",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-2.4-16v-di",
+      "manufacturer": "honda",
+      "code": "DI DOHC i-VTEC 2.4 16V",
+      "displacement": 2.4,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autossegredos.com.br/avaliacao/ao-volante-a-dupla-cidadania-do-honda-accord/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "honda-3.5-24v-v6",
+      "manufacturer": "honda",
+      "code": "i-VTEC V6 3.5 24V",
+      "displacement": 3.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord/2010/sedan-ex-3-5-v6-aut",
+        "https://regicarautopecas.com.br/produto/correia-dentada-honda-accord-3-0-3-5-v6-24v-2003-ate-2017/16555?cat=1174"
+      ]
+    },
+    {
+      "key": "honda-1.5-16v-d15b2",
+      "manufacturer": "honda",
+      "code": "D15B2 1.5 16V",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://en.wikipedia.org/wiki/Honda_D_engine",
+        "https://www.injecont.ibridgesolutions.com.br/correias/ca58.htm"
+      ]
+    },
+    {
+      "key": "honda-1.5-16v-d15b7",
+      "manufacturer": "honda",
+      "code": "D15B7 1.5 16V",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://en.wikipedia.org/wiki/Honda_D_engine",
+        "https://www.injecont.ibridgesolutions.com.br/correias/ca58.htm"
+      ]
+    },
+    {
+      "key": "honda-1.6-16v-d16z6",
+      "manufacturer": "honda",
+      "code": "D16Z6 VTEC 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://en.wikipedia.org/wiki/Honda_D_engine",
+        "https://www.injecont.ibridgesolutions.com.br/correias/ca58.htm"
+      ]
+    },
+    {
+      "key": "honda-1.6-16v-d16y7",
+      "manufacturer": "honda",
+      "code": "D16Y7 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://en.wikipedia.org/wiki/Honda_D_engine",
+        "https://www.injecont.ibridgesolutions.com.br/correias/ca58.htm"
+      ]
+    },
+    {
+      "key": "honda-1.6-16v-d16y8",
+      "manufacturer": "honda",
+      "code": "D16Y8 VTEC 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://en.wikipedia.org/wiki/Honda_D_engine",
+        "https://www.injecont.ibridgesolutions.com.br/correias/ca58.htm"
+      ]
+    },
+    {
+      "key": "honda-1.7-16v-d17z2",
+      "manufacturer": "honda",
+      "code": "D17Z2 1.7 16V",
+      "displacement": 1.7,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://en.wikipedia.org/wiki/Honda_D_engine",
+        "https://omecanico.com.br/motor-do-civic-girando-em-ordem/"
+      ]
+    },
+    {
+      "key": "honda-1.7-16v-d17z3",
+      "manufacturer": "honda",
+      "code": "D17Z3 VTEC 1.7 16V",
+      "displacement": 1.7,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://en.wikipedia.org/wiki/Honda_D_engine",
+        "https://omecanico.com.br/motor-do-civic-girando-em-ordem/"
+      ]
+    },
+    {
+      "key": "honda-1.6-16v-b16",
+      "manufacturer": "honda",
+      "code": "B16A DOHC VTEC 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://en.wikipedia.org/wiki/Honda_B_engine",
+        "https://www.enginetechspecs.com/honda_b16a2_technical_data.html"
+      ]
+    },
+    {
+      "key": "honda-2.0-16v-b20",
+      "manufacturer": "honda",
+      "code": "B20B DOHC 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Honda_B_engine",
+        "https://www.motorbiscuit.com/honda-engine-timing-belt-chain-chart/"
+      ]
+    },
+    {
+      "key": "honda-1.4-8v",
+      "manufacturer": "honda",
+      "code": "L13A i-DSI 1.4 8V",
+      "displacement": 1.4,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://lexicarbrasil.com.br/honda/",
+        "https://en.wikipedia.org/wiki/Honda_L_engine",
+        "https://www.coronelautopecas.com.br/honda/kit-corrente-honda-1-4-8v-l13a4-gasflex-03-fit-lx-lxl"
+      ]
+    },
+    {
+      "key": "honda-1.4-8v-flex",
+      "manufacturer": "honda",
+      "code": "L13A i-DSI 1.4 8V Flex",
+      "displacement": 1.4,
+      "fuelType": "Flex",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://lexicarbrasil.com.br/honda/",
+        "https://en.wikipedia.org/wiki/Honda_L_engine",
+        "https://www.coronelautopecas.com.br/honda/kit-corrente-honda-1-4-8v-l13a4-gasflex-03-fit-lx-lxl"
+      ]
+    },
+    {
+      "key": "honda-1.5-16v-l15a",
+      "manufacturer": "honda",
+      "code": "L15A VTEC 1.5 16V",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://lexicarbrasil.com.br/honda/",
+        "https://en.wikipedia.org/wiki/Honda_L_engine",
+        "https://tediousrepairs.com/honda-timing-belt-complete-guide.html"
+      ]
+    },
+    {
+      "key": "honda-1.8-16v-gasolina",
+      "manufacturer": "honda",
+      "code": "R18A i-VTEC 1.8 16V",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://lexicarbrasil.com.br/honda/",
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/6/",
+        "https://tediousrepairs.com/honda-timing-belt-complete-guide.html"
+      ]
+    },
+    {
+      "key": "honda-2.0-16v-k20a",
+      "manufacturer": "honda",
+      "code": "K20A DOHC i-VTEC 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://omecanico.com.br/honda-accord-2006-chega-ao-brasil-nas-versoes-2-0-e-3-0-l/",
+        "https://en.wikipedia.org/wiki/Honda_K_engine",
+        "https://tediousrepairs.com/honda-timing-belt-complete-guide.html"
+      ]
+    },
+    {
+      "key": "honda-2.4-16v-k24a",
+      "manufacturer": "honda",
+      "code": "K24A DOHC i-VTEC 2.4 16V",
+      "displacement": 2.4,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-7.htm",
+        "https://en.wikipedia.org/wiki/Honda_K_engine",
+        "https://www.motorbiscuit.com/honda-engine-timing-belt-chain-chart/"
+      ]
+    },
+    {
+      "key": "honda-2.2-16v-f22a",
+      "manufacturer": "honda",
+      "code": "F22A 2.2 16V",
+      "displacement": 2.2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-4.htm",
+        "https://en.wikipedia.org/wiki/Honda_F_engine",
+        "https://www.motorbiscuit.com/honda-engine-timing-belt-chain-chart/"
+      ]
+    },
+    {
+      "key": "honda-2.2-16v-f22b",
+      "manufacturer": "honda",
+      "code": "F22B 2.2 16V",
+      "displacement": 2.2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-5.htm",
+        "https://en.wikipedia.org/wiki/Honda_F_engine",
+        "https://www.motorbiscuit.com/honda-engine-timing-belt-chain-chart/"
+      ]
+    },
+    {
+      "key": "honda-2.2-16v-f22b-vtec",
+      "manufacturer": "honda",
+      "code": "F22B1 VTEC 2.2 16V",
+      "displacement": 2.2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-5.htm",
+        "https://en.wikipedia.org/wiki/Honda_F_engine",
+        "https://www.motorbiscuit.com/honda-engine-timing-belt-chain-chart/"
+      ]
+    },
+    {
+      "key": "honda-2.3-16v-f23a",
+      "manufacturer": "honda",
+      "code": "F23A VTEC 2.3 16V",
+      "displacement": 2.3,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-6.htm",
+        "https://en.wikipedia.org/wiki/Honda_F_engine",
+        "https://www.motorbiscuit.com/honda-engine-timing-belt-chain-chart/"
+      ]
+    },
+    {
+      "key": "honda-2.3-16v-h23a",
+      "manufacturer": "honda",
+      "code": "H23A DOHC 2.3 16V",
+      "displacement": 2.3,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/honda-prelude-4.htm",
+        "https://en.wikipedia.org/wiki/Honda_H_engine",
+        "https://www.motorbiscuit.com/honda-engine-timing-belt-chain-chart/"
+      ]
+    },
+    {
+      "key": "honda-2.7-24v-v6",
+      "manufacturer": "honda",
+      "code": "C27A V6 2.7 24V",
+      "displacement": 2.7,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-6.htm",
+        "https://en.wikipedia.org/wiki/Honda_C_engine"
+      ]
+    },
+    {
+      "key": "honda-3.0-24v-v6",
+      "manufacturer": "honda",
+      "code": "J30A VTEC V6 3.0 24V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://omecanico.com.br/honda-accord-2006-chega-ao-brasil-nas-versoes-2-0-e-3-0-l/",
+        "https://en.wikipedia.org/wiki/Honda_J_engine",
+        "https://www.motorbiscuit.com/honda-engine-timing-belt-chain-chart/"
+      ]
+    },
+    {
+      "key": "honda-3.2-24v-v6",
+      "manufacturer": "honda",
+      "code": "C32A V6 3.2 24V",
+      "displacement": 3.2,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/paginas-historia/acura-legend-um-honda-com-requinte-de-mercedes/",
+        "https://en.wikipedia.org/wiki/Honda_C_engine"
+      ]
+    },
+    {
+      "key": "honda-3.5-24v-v6-c35a",
+      "manufacturer": "honda",
+      "code": "C35A V6 3.5 24V",
+      "displacement": 3.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/paginas-historia/acura-legend-um-honda-com-requinte-de-mercedes/",
+        "https://en.wikipedia.org/wiki/Honda_C_engine"
+      ]
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Accord",
+      "generation": 8,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v",
+      "power": 156,
+      "torque": 19.3,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Versões LX e EX.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord/2010/sedan-ex-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models",
+        "https://novoguscar.blogspot.com/2017/08/historia-em-fotos-honda-accord.html",
+        "https://guiacarros.com.br/ficha-carro/honda-accord-lx-20-2008"
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": 8,
+      "manufacturer": "honda",
+      "engine": "honda-3.5-24v-v6",
+      "power": 278,
+      "torque": 34.6,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Versão EX V6.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord/2010/sedan-ex-3-5-v6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": 9,
+      "manufacturer": "honda",
+      "engine": "honda-2.4-16v-di",
+      "power": 175,
+      "torque": 22.9,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Versão EX.",
+      "sources": [
+        "https://www.autossegredos.com.br/avaliacao/ao-volante-a-dupla-cidadania-do-honda-accord/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": 9,
+      "manufacturer": "honda",
+      "engine": "honda-3.5-24v-v6",
+      "power": 280,
+      "torque": 33.9,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2017,
+      "description": "Versão EX V6.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord/2014/sedan-ex-3-5-v6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": 10,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-turbo",
+      "power": 256,
+      "torque": 37.7,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Versão Touring.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord/2019/sedan-2-0-tb-touring-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": 10,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-hibrido-mpfi",
+      "power": 184,
+      "torque": 17.8,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2023,
+      "description": "Versão e:HEV. Híbrido: 184 cv é a potência do motor elétrico de tração; torque só do motor a combustão.",
+      "sources": [
+        "https://autopapo.com.br/noticia/primeiro-hibrido-honda-accord-ehev/",
+        "https://saladeimprensa.honda.com.br/releases/honda-apresenta-o-novo-accord-hibrido-o-primeiro-modelo-com-tecnologia-ehev-no-brasil",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "a Honda não divulgou a potência combinada desta versão"
+    },
+    {
+      "model": "Accord",
+      "generation": 11,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-hibrido-di",
+      "power": 207,
+      "torque": 19.2,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2023,
+      "manufacturingPeriodEnd": 2025,
+      "description": "Versão Advanced Hybrid. Híbrido: potência combinada; torque só do motor a combustão.",
+      "sources": [
+        "https://revistafullpower.com.br/novo-honda-accord-hibrido-chega-ao-brasil-por-r-324-900/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "City",
+      "generation": 1,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v",
+      "power": 116,
+      "torque": 14.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Versões DX, LX, EX, EXL e Sport.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/city/2012/dx-1-5-16v-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "City",
+      "generation": 2,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v",
+      "power": 116,
+      "torque": 15.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões DX, Personal, LX, EX e EXL.",
+      "sources": [
+        "https://www.car.blog.br/2014/09/novo-honda-city-2015-preco-itens.html",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "City",
+      "generation": 3,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v-di",
+      "power": 126,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2021,
+      "description": "Versões LX, EX, EXL e Touring.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/city/2023/ex-1-5-aut",
+        "https://www.gruposentinela.com.br/novo-honda-city-2027-precos-versoes-equipamentos-e-tudo-o-que-muda/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "City Hatchback",
+      "generation": 3,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v-di",
+      "power": 126,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2022,
+      "description": "Versões LX, EX, EXL, RS e Touring.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/city-hatch/2023/exl-1-5-aut",
+        "https://www.gruposentinela.com.br/novo-honda-city-2027-precos-versoes-equipamentos-e-tudo-o-que-muda/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 8,
+      "manufacturer": "honda",
+      "engine": "honda-1.8-16v",
+      "power": 140,
+      "torque": 17.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Versões LXS, LXL e EXS.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2010/new-lxl-1-8-16v-i-vtec-aut-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 9,
+      "manufacturer": "honda",
+      "engine": "honda-1.8-16v",
+      "power": 140,
+      "torque": 17.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Versões LXS, LXL e EXS.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2013/new-lxl-se-1-8-i-vtec-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 9,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-flex",
+      "power": 155,
+      "torque": 19.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Versões LXR e EXR.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2014/new-exr-2-0-i-vtec-aut-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 10,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-flex",
+      "power": 155,
+      "torque": 19.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões LX, Sport, EX e EXL.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2018/ex-2-0-i-vtec-cvt",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 10,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v-turbo",
+      "power": 173,
+      "torque": 22.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versão Touring.",
+      "sources": [
+        "https://www.car.blog.br/2016/07/novo-civic-2017-fotos-precos-e-itens.html",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2017/touring-1-5-turbo-cvt",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 11,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-hibrido-di",
+      "power": 203,
+      "torque": 19.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2023,
+      "description": "Versão Touring e:HEV. Híbrido: potência combinada; torque só do motor a combustão. No lançamento, a Honda divulgava só os 184 cv do motor elétrico.",
+      "sources": [
+        "https://canalve.com.br/honda-civic-hibrido-chega-ao-brasil-com-motorizacao-eficiente/",
+        "https://mecanicaonline.com.br/2026/08/honda-prelude-renasce-hibrido-por-r-380-mil-com-paddle-shift-inedito/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic Si",
+      "generation": 8,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-k20",
+      "power": 192,
+      "torque": 19.2,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Versão esportiva com câmbio manual.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2010/new-si-2-0-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic Si",
+      "generation": 9,
+      "manufacturer": "honda",
+      "engine": "honda-2.4-16v-k24",
+      "power": 206,
+      "torque": 24.4,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Versão esportiva com câmbio manual, importada.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2014/si-i-vtec-2-4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic Si",
+      "generation": 10,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v-turbo",
+      "power": 208,
+      "torque": 26.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Versão esportiva com câmbio manual, importada.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2019/coupe-si-1-5-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic Type R",
+      "generation": 11,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-turbo",
+      "power": 297,
+      "torque": 42.8,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2023,
+      "description": "Versão esportiva com câmbio manual, importada.",
+      "sources": [
+        "https://mecanicaonline.com.br/2026/08/honda-prelude-renasce-hibrido-por-r-380-mil-com-paddle-shift-inedito/",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2024/type-r-2-0-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": 3,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v",
+      "power": 150,
+      "torque": 19.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Versões LX e EXL.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/cr-v/2010/exl-4x4-2-0-16v-aut",
+        "https://omecanico.com.br/honda-cr-v-2012-tem-novidades-no-powertrain-e-mais-tecnologia-embarcada/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": 4,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v",
+      "power": 155,
+      "torque": 19.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Versões LX e EXL a gasolina.",
+      "sources": [
+        "https://omecanico.com.br/honda-cr-v-2012-tem-novidades-no-powertrain-e-mais-tecnologia-embarcada/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": 4,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-flex",
+      "power": 155,
+      "torque": 19.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Versões LX e EXL FlexOne.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/cr-v/2014/exl-2-0-16v-4x2-flexone-aut",
+        "https://guiacarros.com.br/catalogo/honda/cr-v/geracao/4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v-turbo",
+      "power": 190,
+      "torque": 25,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versão Touring, com tração 4x4.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/cr-v/2019/1-5-touring-auto-4x4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": 6,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-hibrido-di",
+      "power": 207,
+      "torque": 19.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2024,
+      "description": "Versão Advanced Hybrid, com tração integral. Híbrido: potência combinada; torque só do motor a combustão.",
+      "sources": [
+        "https://autoentusiastas.com.br/2024/02/honda-cr-v-agora-e-hibrido/",
+        "https://www.otempo.com.br/autotempo/honda-cr-v-2024-suv-retorna-ao-brasil-com-motor-hibrido-por-r-352-9-mil-1.3337905",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Fit",
+      "generation": 2,
+      "manufacturer": "honda",
+      "engine": "honda-1.4-16v",
+      "power": 101,
+      "torque": 13,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Versões DX, CX, LX e LXL.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/fit/2010/new-lx-1-4-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Fit",
+      "generation": 2,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v",
+      "power": 116,
+      "torque": 14.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Versões EX, EXL e Twist.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/fit/2010/1-5-16v-ex-cvt-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Fit",
+      "generation": 3,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v",
+      "power": 116,
+      "torque": 15.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões DX, Personal, LX, EX e EXL.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/fit/2016/1-5-16v-dx-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "HR-V",
+      "generation": 1,
+      "manufacturer": "honda",
+      "engine": "honda-1.8-16v",
+      "power": 140,
+      "torque": 17.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões LX, EX, EXL e Touring.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/hr-v/2016/exl-cvt-1-8-i-vtec-flexone",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "HR-V",
+      "generation": 1,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v-turbo",
+      "power": 173,
+      "torque": 22.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versão Touring.",
+      "sources": [
+        "https://www.carroclub.com.br/artigos/honda-hr-v/",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/hr-v/2020/touring-1-5-tb-16v-5p-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "HR-V",
+      "generation": 2,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v-di",
+      "power": 126,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2022,
+      "description": "Versões EX e EXL.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/hr-v/2023/ex-1-5-i-vtec-cvt",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "HR-V",
+      "generation": 2,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v-turbo-flex",
+      "power": 177,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2022,
+      "description": "Versões Advance e Touring.",
+      "sources": [
+        "https://www.carroclub.com.br/artigos/honda-hr-v/",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/hr-v/2024/touring-1-5-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Prelude",
+      "generation": 6,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-hibrido-di",
+      "power": 203,
+      "torque": 19.1,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2026,
+      "description": "Versão única, importada. Híbrido: potência combinada; torque só do motor a combustão.",
+      "sources": [
+        "https://mecanicaonline.com.br/2026/08/honda-prelude-renasce-hibrido-por-r-380-mil-com-paddle-shift-inedito/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "WR-V",
+      "generation": 1,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v",
+      "power": 116,
+      "torque": 15.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões LX, EX e EXL.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/wr-v/2019/exl-1-5-flexone-cvt-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "WR-V",
+      "generation": 2,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v-di",
+      "power": 126,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Versões EX e EXL.",
+      "sources": [
+        "https://carro.blog.br/honda-wr-v-2026-chega-maior-com-motor-1-5-flex-e-espaco-acima-dos-rivais.html",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "ZR-V",
+      "generation": 1,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-dohc",
+      "power": 161,
+      "torque": 19.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2023,
+      "description": "Versão Touring, importada do México.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/zr-v/2025/touring-2-0",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v-d15b7",
+      "power": 102,
+      "torque": 13.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Versão LX 1.5 16V importada, com câmbio manual ou automático.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-lx-15-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "o Guia Carros lista 103 cv, e o Mobiauto, 102 cv"
+    },
+    {
+      "model": "Civic",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-1.6-16v-d16z6",
+      "power": 125,
+      "torque": 14.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Versão EX 1.6 16V VTEC importada, com câmbio manual ou automático.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-ex-16-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v-d15b2",
+      "power": 92,
+      "torque": 12.2,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Três-portas LSi 1.5 16V importado.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-hatch-lsi-15-1993",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "o AutoLivraria cita 92 cv e o Guia Carros, 90 cv"
+    },
+    {
+      "model": "Civic",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v-d15b7",
+      "power": 102,
+      "torque": 13.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Três-portas DX 1.5 16V importado.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic-hatch/1994/dx-1-5",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-hatch-dx-15-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "o Guia Carros lista 103 cv, e o Mobiauto, 102 cv"
+    },
+    {
+      "model": "Civic",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-1.6-16v-d16z6",
+      "power": 125,
+      "torque": 14.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Três-portas Si 1.6 16V VTEC importado.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-hatch-si-16-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-1.6-16v-d16z6",
+      "power": 125,
+      "torque": 14.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Cupê de duas portas EX e EXS 1.6 16V VTEC, importado dos Estados Unidos.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-coupe-ex-16-1994",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-coupe-exs-16-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic VTi",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-1.6-16v-b16",
+      "power": 160,
+      "torque": 15.3,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Três-portas esportivo com motor 1.6 16V VTEC de duplo comando e câmbio manual.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://en.wikipedia.org/wiki/Honda_B_engine",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-hatch-vti-16-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "torque: o Guia Carros lista 15,5 kgfm; ficou 15,3 kgfm, número da Auto+ TV e da Wikipédia"
+    },
+    {
+      "model": "Civic CRX del Sol",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-1.6-16v-b16",
+      "power": 160,
+      "torque": 15.3,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Targa VTi de dois lugares com teto removível e motor 1.6 16V VTEC de duplo comando.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://www.comprecar.com.br/revista/honda-celebra-45-anos-no-brasil",
+        "https://www.automaistv.com.br/curiosidades/modelos-raros-da-honda-no-brasil-5-carros-que-o-tempo-escondeu/",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-crx-vti-16-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "o AutoLivraria diz que o targa chegou em 1995; FIPE e Guia Carros o listam desde 1993"
+    },
+    {
+      "model": "Civic CRX del Sol",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-1.6-16v-d16z6",
+      "power": 125,
+      "torque": 14.6,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Targa Si de dois lugares com teto removível e motor 1.6 16V VTEC.",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://www.comprecar.com.br/revista/honda-celebra-45-anos-no-brasil",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic-coupe/1994/del-sol-1-6-16v",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-crx-del-sol-16-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "o AutoLivraria diz que o targa chegou em 1995; FIPE e Guia Carros o listam desde 1993"
+    },
+    {
+      "model": "Civic",
+      "generation": 6,
+      "manufacturer": "honda",
+      "engine": "honda-1.6-16v-d16y7",
+      "power": 106,
+      "torque": 14.2,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Versões LX-B e LX 1.6 16V; importado até 1997 e, a partir de outubro daquele ano, fabricado em Sumaré (SP).",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://lexicarbrasil.com.br/honda/",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-lx-16-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 6,
+      "manufacturer": "honda",
+      "engine": "honda-1.6-16v-d16y8",
+      "power": 127,
+      "torque": 14.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Versão EX 1.6 16V VTEC; importado até 1997 e, a partir de outubro daquele ano, fabricado em Sumaré (SP).",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://lexicarbrasil.com.br/honda/",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-ex-16-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 6,
+      "manufacturer": "honda",
+      "engine": "honda-1.6-16v-d16y7",
+      "power": 106,
+      "torque": 14.2,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Cupê de duas portas LX 1.6 16V importado.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic-coupe/1996/lx-1-6-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "o AutoLivraria cita o cupê LX de 106 cv; o Mobiauto lista 125 cv para ele"
+    },
+    {
+      "model": "Civic",
+      "generation": 6,
+      "manufacturer": "honda",
+      "engine": "honda-1.6-16v-d16y8",
+      "power": 127,
+      "torque": 14.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Cupê de duas portas EX 1.6 16V VTEC importado.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://www.automaistv.com.br/curiosidades/modelos-raros-da-honda-no-brasil-5-carros-que-o-tempo-escondeu/",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-coupe-ex-16-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic VTi",
+      "generation": 6,
+      "manufacturer": "honda",
+      "engine": "honda-1.6-16v-b16",
+      "power": 160,
+      "torque": 15.3,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Três-portas esportivo com motor 1.6 16V VTEC de duplo comando e câmbio manual.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://pt.wikipedia.org/wiki/Honda_Civic",
+        "https://en.wikipedia.org/wiki/Honda_B_engine",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-hatch-vti-16-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "torque: o Guia Carros lista 15,5 kgfm; ficou 15,3 kgfm, número da Auto+ TV e da Wikipédia"
+    },
+    {
+      "model": "Civic",
+      "generation": 7,
+      "manufacturer": "honda",
+      "engine": "honda-1.7-16v-d17z2",
+      "power": 115,
+      "torque": 15.2,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Versões LX-B, LX e LXL automática 1.7 16V.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://lexicarbrasil.com.br/honda/",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2004/sedan-lx-1-7-16v",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-lx-17-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 7,
+      "manufacturer": "honda",
+      "engine": "honda-1.7-16v-d17z3",
+      "power": 130,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Versão EX 1.7 16V VTEC e, a partir de 2005, também LXL.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://lexicarbrasil.com.br/honda/",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2004/sedan-ex-1-7-16v-aut",
+        "https://guiacarros.com.br/ficha-carro/honda-civic-ex-17-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 8,
+      "manufacturer": "honda",
+      "engine": "honda-1.8-16v-gasolina",
+      "power": 140,
+      "torque": 17.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Versões LXS e EXS 1.8 16V a gasolina, antes do motor flex.",
+      "sources": [
+        "https://lexicarbrasil.com.br/honda/",
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/6/",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2007/new-lxs-1-8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Civic",
+      "generation": 8,
+      "manufacturer": "honda",
+      "engine": "honda-1.8-16v-gasolina",
+      "power": 125,
+      "torque": 17.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Versão LX 1.8 16V a gasolina, automática e de potência reduzida.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2006/sedan-lx-1-8",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/civic/2007/lx-1-8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "a potência de 125 cv aparece só no Mobiauto; a FIPE confirma a versão, mas não a potência"
+    },
+    {
+      "model": "Accord",
+      "generation": 4,
+      "manufacturer": "honda",
+      "engine": "honda-2.2-16v-f22a",
+      "power": 125,
+      "torque": 19,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1993,
+      "description": "Versão LX 2.2 16V importada.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-4.htm",
+        "https://pt.wikipedia.org/wiki/Honda_Accord",
+        "https://www.honda.com.br/institucional/honda-no-brasil/cronologia",
+        "https://en.wikipedia.org/wiki/Honda_F_engine",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord/1993/sedan-lx-2-2-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "o Guia Carros lista 125 cv e 14,7 kgfm para LX e EX; esse torque não condiz com o motor 2.2, e ficaram os números da versão americana"
+    },
+    {
+      "model": "Accord",
+      "generation": 4,
+      "manufacturer": "honda",
+      "engine": "honda-2.2-16v-f22a",
+      "power": 140,
+      "torque": 19.7,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1993,
+      "description": "Versão EX 2.2 16V importada, primeiro carro trazido pela Honda Automóveis do Brasil.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-4.htm",
+        "https://www.honda.com.br/institucional/honda-no-brasil/cronologia",
+        "https://novoguscar.blogspot.com/2017/08/historia-em-fotos-honda-accord.html",
+        "https://en.wikipedia.org/wiki/Honda_F_engine",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord/1992/sedan-ex-2-2-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "o Guia Carros lista 125 cv e 14,7 kgfm para LX e EX; esse torque não condiz com o motor 2.2, e ficaram os números da versão americana"
+    },
+    {
+      "model": "Accord",
+      "generation": 4,
+      "manufacturer": "honda",
+      "engine": "honda-2.2-16v-f22a",
+      "power": 140,
+      "torque": 19.7,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1993,
+      "description": "Perua Accord Wagon EX 2.2 16V importada.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-4.htm",
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-honda-civic-45-anos-de-carreira-em-grande-desempenho/5/",
+        "https://www.comprecar.com.br/revista/honda-celebra-45-anos-no-brasil",
+        "https://en.wikipedia.org/wiki/Honda_F_engine",
+        "https://guiacarros.com.br/ficha-carro/honda-accord-wagon-ex-22-1992",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "potência da versão EX americana; a ficha brasileira só traz o torque"
+    },
+    {
+      "model": "Accord",
+      "generation": 4,
+      "manufacturer": "honda",
+      "engine": "honda-2.2-16v-f22a",
+      "power": 125,
+      "torque": 19,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1993,
+      "description": "Perua Accord Wagon LX 2.2 16V importada.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-4.htm",
+        "https://www.comprecar.com.br/revista/honda-celebra-45-anos-no-brasil",
+        "https://en.wikipedia.org/wiki/Honda_F_engine",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord-wagon/1993/lx-2-2-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "o Guia Carros lista 130 cv e 19,2 kgfm em 1993, números da geração seguinte"
+    },
+    {
+      "model": "Accord",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-2.2-16v-f22b",
+      "power": 130,
+      "torque": 19.2,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Versão LX 2.2 16V importada dos Estados Unidos.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-5.htm",
+        "https://pt.wikipedia.org/wiki/Honda_Accord",
+        "https://guiacarros.com.br/ficha-carro/honda-accord-lx-22-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-2.2-16v-f22b-vtec",
+      "power": 145,
+      "torque": 20.3,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Versões EX e EXR 2.2 16V VTEC importadas dos Estados Unidos.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-5.htm",
+        "https://pt.wikipedia.org/wiki/Honda_Accord",
+        "https://guiacarros.com.br/ficha-carro/honda-accord-ex-22-1995",
+        "https://guiacarros.com.br/ficha-carro/honda-accord-exr-22-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-2.7-24v-v6",
+      "power": 172,
+      "torque": 22.8,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Versão EX V6 2.7 24V automática.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-6.htm",
+        "https://en.wikipedia.org/wiki/Honda_C_engine",
+        "https://guiacarros.com.br/ficha-carro/honda-accord-ex-27-v6-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-2.2-16v-f22b",
+      "power": 130,
+      "torque": 19.2,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Perua Accord Wagon LX 2.2 16V importada.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-5.htm",
+        "https://www.comprecar.com.br/revista/honda-celebra-45-anos-no-brasil",
+        "https://guiacarros.com.br/ficha-carro/honda-accord-wagon-lx-22-1995",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord-wagon/1996/ex-2-2-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-2.2-16v-f22b-vtec",
+      "power": 145,
+      "torque": 20.3,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Perua Accord Wagon EX e EXRL 2.2 16V VTEC importada.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-5.htm",
+        "https://www.comprecar.com.br/revista/honda-celebra-45-anos-no-brasil",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord-wagon/1996/exrl-2-2-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": 5,
+      "manufacturer": "honda",
+      "engine": "honda-2.2-16v-f22b-vtec",
+      "power": 145,
+      "torque": 20.3,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Cupê de duas portas EX e EXRL 2.2 16V VTEC.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-5.htm",
+        "https://www.automaistv.com.br/novidades/5-carros-da-honda-vendidos-no-brasil-que-voce-nao-lembrava/",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord-coupe/1995/ex-2-2-16v",
+        "https://guiacarros.com.br/ficha-carro/honda-accord-coupe-ex-22-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "o Guia Carros lista 150 cv e 20,2 kgfm; ficou o número da versão EX americana, a mesma do sedã"
+    },
+    {
+      "model": "Accord",
+      "generation": 6,
+      "manufacturer": "honda",
+      "engine": "honda-2.3-16v-f23a",
+      "power": 150,
+      "torque": 21,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Versões EX e EXRL 2.3 16V VTEC importadas.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-6.htm",
+        "https://novoguscar.blogspot.com/2017/08/historia-em-fotos-honda-accord.html",
+        "https://en.wikipedia.org/wiki/Honda_F_engine",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord/2000/sedan-ex-2-3-16v-aut",
+        "https://guiacarros.com.br/ficha-carro/honda-accord-ex-r-23-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": 7,
+      "manufacturer": "honda",
+      "engine": "honda-2.4-16v-k24a",
+      "power": 158,
+      "torque": 22,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Versões EX e LX 2.4 16V importadas do México.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-7.htm",
+        "https://pt.wikipedia.org/wiki/Honda_Accord",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord/2004/sedan-ex-2-4-16v-aut",
+        "https://guiacarros.com.br/ficha-carro/honda-accord-ex-24-2004",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": 7,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-k20a",
+      "power": 150,
+      "torque": 19,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Versão LX 2.0 16V automática da linha 2006.",
+      "sources": [
+        "https://omecanico.com.br/honda-accord-2006-chega-ao-brasil-nas-versoes-2-0-e-3-0-l/",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/accord/2006/sedan-lx-2-0-16v-aut",
+        "https://guiacarros.com.br/ficha-carro/honda-accord-lx-20-2006",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Accord",
+      "generation": 7,
+      "manufacturer": "honda",
+      "engine": "honda-3.0-24v-v6",
+      "power": 240,
+      "torque": 29.3,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Versão EX V6 3.0 24V automática.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado/accord-7.htm",
+        "https://omecanico.com.br/honda-accord-2006-chega-ao-brasil-nas-versoes-2-0-e-3-0-l/",
+        "https://pt.wikipedia.org/wiki/Honda_Accord",
+        "https://guiacarros.com.br/ficha-carro/honda-accord-ex-30-v6-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Prelude",
+      "generation": 4,
+      "manufacturer": "honda",
+      "engine": "honda-2.2-16v-f22a",
+      "power": 135,
+      "torque": 19.6,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Versão S 2.2 16V importada.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/honda-prelude-4.htm",
+        "https://www.honda.com.br/institucional/honda-no-brasil/cronologia",
+        "https://en.wikipedia.org/wiki/Honda_F_engine",
+        "https://guiacarros.com.br/ficha-carro/honda-prelude-s-22-1993",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "o AutoLivraria cita 136 cv e 19,6 kgfm, e o Guia Carros, 135 cv e 20,7 kgfm; fim das vendas: a FIPE lista a versão até este ano e o AutoLivraria fala em importação até 1997"
+    },
+    {
+      "model": "Prelude",
+      "generation": 4,
+      "manufacturer": "honda",
+      "engine": "honda-2.3-16v-h23a",
+      "power": 160,
+      "torque": 21.6,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Versão Si 2.3 16V de duplo comando importada.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/honda-prelude-4.htm",
+        "https://www.honda.com.br/institucional/honda-no-brasil/cronologia",
+        "https://en.wikipedia.org/wiki/Honda_H_engine",
+        "https://guiacarros.com.br/ficha-carro/honda-prelude-si-23-1993",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "fim das vendas: a FIPE lista a versão até este ano e o AutoLivraria fala em importação até 1997"
+    },
+    {
+      "model": "Legend",
+      "generation": 2,
+      "manufacturer": "honda",
+      "engine": "honda-3.2-24v-v6",
+      "power": 200,
+      "torque": 29,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Sedã de luxo com motor V6 3.2 24V longitudinal e câmbio automático ou manual.",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Honda_Legend",
+        "https://autolivraria.com.br/bc/informe-se/passado/paginas-historia/acura-legend-um-honda-com-requinte-de-mercedes/",
+        "https://www.automaistv.com.br/curiosidades/modelos-raros-da-honda-no-brasil-5-carros-que-o-tempo-escondeu/",
+        "https://en.wikipedia.org/wiki/Honda_C_engine",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "potência e torque da versão americana; não achei ficha brasileira do 3.2, e a FIPE não lista o Legend"
+    },
+    {
+      "model": "Legend",
+      "generation": 2,
+      "manufacturer": "honda",
+      "engine": "honda-3.2-24v-v6",
+      "power": 200,
+      "torque": 29,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Cupê de luxo com motor V6 3.2 24V longitudinal.",
+      "sources": [
+        "https://www.comprecar.com.br/revista/honda-celebra-45-anos-no-brasil",
+        "https://pt.wikipedia.org/wiki/Honda_Legend",
+        "https://autolivraria.com.br/bc/informe-se/passado/paginas-historia/acura-legend-um-honda-com-requinte-de-mercedes/",
+        "https://en.wikipedia.org/wiki/Honda_C_engine",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "o comunicado dos 45 anos da Honda fala no \"cupê Legend\", sem data nem potência; período e números vêm do sedã e da versão americana"
+    },
+    {
+      "model": "Legend",
+      "generation": 3,
+      "manufacturer": "honda",
+      "engine": "honda-3.5-24v-v6-c35a",
+      "power": 205,
+      "torque": 30.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Sedã de luxo com motor V6 3.5 24V longitudinal.",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Honda_Legend",
+        "https://autolivraria.com.br/bc/informe-se/passado/paginas-historia/acura-legend-um-honda-com-requinte-de-mercedes/",
+        "https://en.wikipedia.org/wiki/Honda_C_engine",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/legend/1997/honda-3-5-v6-24v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "o Guia Carros lista 200 cv e 29 kgfm, e o início da versão não está documentado"
+    },
+    {
+      "model": "Odyssey",
+      "generation": 1,
+      "manufacturer": "honda",
+      "engine": "honda-2.2-16v-f22b",
+      "power": 142,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Versões LX e EX 2.2 16V de seis lugares, com câmbio automático.",
+      "sources": [
+        "https://www.honda.com.br/institucional/honda-no-brasil/cronologia",
+        "https://www.comprecar.com.br/revista/honda-celebra-45-anos-no-brasil",
+        "https://www.automaistv.com.br/curiosidades/modelos-raros-da-honda-no-brasil-5-carros-que-o-tempo-escondeu/",
+        "https://en.wikipedia.org/wiki/Honda_F_engine",
+        "https://guiacarros.com.br/ficha-carro/honda-odyssey-ex-22-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": 1,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-b20",
+      "power": 147,
+      "torque": 18.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versão Si 2.0 16V com tração 4x4 e câmbio manual ou automático.",
+      "sources": [
+        "https://autopapo.com.br/noticia/carro-usado-honda-cr-v-2013/",
+        "https://en.wikipedia.org/wiki/Honda_B_engine",
+        "https://guiacarros.com.br/ficha-carro/honda-cr-v-si-20-4x4-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": 2,
+      "manufacturer": "honda",
+      "engine": "honda-2.4-16v-k24a",
+      "power": 156,
+      "torque": 22,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2004,
+      "description": "Versão Si 2.4 16V automática com tração 4x4.",
+      "sources": [
+        "https://autopapo.com.br/noticia/carro-usado-honda-cr-v-2013/",
+        "https://en.wikipedia.org/wiki/Honda_K_engine",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/cr-v/2002/2-4-16v-aut",
+        "https://guiacarros.com.br/ficha-carro/honda-cr-v-si-24-4x4-at-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "CR-V",
+      "generation": 2,
+      "manufacturer": "honda",
+      "engine": "honda-2.0-16v-k20a",
+      "power": 150,
+      "torque": 19.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Versão Si 2.0 16V automática com tração 4x4.",
+      "sources": [
+        "https://autopapo.com.br/noticia/carro-usado-honda-cr-v-2013/",
+        "https://en.wikipedia.org/wiki/Honda_K_engine",
+        "https://guiacarros.com.br/ficha-carro/honda-cr-v-si-20-4x4-at-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Fit",
+      "generation": 1,
+      "manufacturer": "honda",
+      "engine": "honda-1.4-8v",
+      "power": 80,
+      "torque": 11.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Versões LX e LXL 1.4 8V a gasolina, com câmbio manual ou CVT.",
+      "sources": [
+        "https://www.car.blog.br/2018/04/honda-comemora-15-anos-de-fit-no-brasil.html",
+        "https://lexicarbrasil.com.br/honda/",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/fit/2005/lx-1-4",
+        "https://guiacarros.com.br/ficha-carro/honda-fit-lx-14-8v-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    },
+    {
+      "model": "Fit",
+      "generation": 1,
+      "manufacturer": "honda",
+      "engine": "honda-1.4-8v-flex",
+      "power": 83,
+      "torque": 12.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Versões LX e LXL 1.4 8V flex com câmbio manual.",
+      "sources": [
+        "https://www.car.blog.br/2018/04/honda-comemora-15-anos-de-fit-no-brasil.html",
+        "https://lexicarbrasil.com.br/honda/",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/fit/2007/lx-1-4-flex",
+        "https://guiacarros.com.br/ficha-carro/honda-fit-lx-14-8v-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ],
+      "review": "a Honda cita o lançamento em 2007, e o Guia Carros, em dezembro de 2006"
+    },
+    {
+      "model": "Fit",
+      "generation": 1,
+      "manufacturer": "honda",
+      "engine": "honda-1.5-16v-l15a",
+      "power": 105,
+      "torque": 14.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Versões EX e S 1.5 16V VTEC a gasolina, com câmbio manual ou CVT.",
+      "sources": [
+        "https://www.car.blog.br/2018/04/honda-comemora-15-anos-de-fit-no-brasil.html",
+        "https://lexicarbrasil.com.br/honda/",
+        "https://www.mobiauto.com.br/catalogo/carros/honda/fit/2007/ex-1-5-16v",
+        "https://guiacarros.com.br/ficha-carro/honda-fit-ex-15-2006",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/25/models"
+      ]
+    }
+  ]
+}

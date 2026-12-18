@@ -7,7 +7,7 @@ export class CreateEngineService {
   async execute(engine: CreateEngineDTO) {
     // It is possible to add multiple engines with the same code
     // as manufacturers can have engines with the same code
-    // but different displacement, power, etc.
+    // but different displacement, aspiration, etc.
     // So we will not check for duplicates here.
     return await this.repository.create(engine);
   }

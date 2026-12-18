@@ -1,0 +1,257 @@
+{
+  "engines": [
+    {
+      "key": "effa-1.0-8v",
+      "manufacturer": "effa",
+      "code": "Effa 1.0 8V",
+      "displacement": 1,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "effa-1.3-16v",
+      "manufacturer": "effa",
+      "code": "Effa 1.3 16V",
+      "displacement": 1.3,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "effa-1.5-16v",
+      "manufacturer": "effa",
+      "code": "Effa 1.5 16V",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    },
+    {
+      "key": "effa-3.2-8v-diesel",
+      "manufacturer": "effa",
+      "code": "Effa 3.2 8V Turbodiesel",
+      "displacement": 3.2,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "M-100",
+      "generation": 1,
+      "manufacturer": "effa",
+      "engine": "effa-1.0-8v",
+      "power": 47,
+      "torque": 7.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Hatch M-100 1.0.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/effa/m100/1997/1-0",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"
+      ]
+    },
+    {
+      "model": "ULC",
+      "generation": 1,
+      "manufacturer": "effa",
+      "engine": "effa-1.0-8v",
+      "power": 47,
+      "torque": 7.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Picape ULC: simples, dupla, longa e baú.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/effa/ulc-picape/2008/ulc-picape-1-0-8v-2p",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"
+      ]
+    },
+    {
+      "model": "ULC",
+      "generation": 1,
+      "manufacturer": "effa",
+      "engine": "effa-1.0-8v",
+      "power": 47,
+      "torque": 7.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2011,
+      "description": "ULC Furgão.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/effa/ulc-furgao/2008/ulc-furg-o-1-0-8v-5p",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"
+      ]
+    },
+    {
+      "model": "ULC",
+      "generation": 1,
+      "manufacturer": "effa",
+      "engine": "effa-1.0-8v",
+      "power": 47,
+      "torque": 7.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2012,
+      "description": "ULC Van de passageiros.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/effa/ulc-van/2008/ulc-van-1-0-8v-5p",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"
+      ]
+    },
+    {
+      "model": "Start",
+      "generation": 1,
+      "manufacturer": "effa",
+      "engine": "effa-1.0-8v",
+      "power": 46,
+      "torque": 7.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Picape Start, cabine simples e dupla.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/effa/start-picape/2011/picape-1-0cab-dupla-l",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"
+      ]
+    },
+    {
+      "model": "Start",
+      "generation": 1,
+      "manufacturer": "effa",
+      "engine": "effa-1.0-8v",
+      "power": 46,
+      "torque": 7.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Start Van.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/effa/start-van/2011/1-0-van",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"
+      ]
+    },
+    {
+      "model": "K01",
+      "generation": 1,
+      "manufacturer": "effa",
+      "engine": "effa-1.0-8v",
+      "power": 53,
+      "torque": 7.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2019,
+      "description": "Picapes K01 (cabine simples) e K02 (cabine dupla).",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/effa/k01/2015/1-0-8v-picape-simples",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"
+      ]
+    },
+    {
+      "model": "V21",
+      "generation": 1,
+      "manufacturer": "effa",
+      "engine": "effa-1.3-16v",
+      "power": 78,
+      "torque": 10.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2025,
+      "description": "Picapes V21 (cabine simples) e V22 (cabine dupla) 1.3.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/effa/v21/2015/1-3-16v-picape-simples",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"
+      ]
+    },
+    {
+      "model": "V21",
+      "generation": 1,
+      "manufacturer": "effa",
+      "engine": "effa-1.5-16v",
+      "power": 112,
+      "torque": 10.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2025,
+      "description": "V21 e V22 1.5.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/effa/v21/2025/1-5-bau-cs",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"
+      ],
+      "review": "torque igual ao do 1.3 na fonte; provavelmente errado"
+    },
+    {
+      "model": "V25",
+      "generation": 1,
+      "manufacturer": "effa",
+      "engine": "effa-1.3-16v",
+      "power": 78,
+      "torque": 10.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2025,
+      "description": "Furgão V25 1.3.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/effa/v21/2015/1-3-16v-picape-simples",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"
+      ],
+      "review": "potência e torque repetidos da picape V21"
+    },
+    {
+      "model": "Plutus",
+      "generation": 1,
+      "manufacturer": "effa",
+      "engine": "effa-3.2-8v-diesel",
+      "power": 103,
+      "torque": 25,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Picape Plutus cabine dupla 3.2 turbodiesel 4x2.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/effa/plutus/2010/3-2",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/147/models"
+      ]
+    }
+  ]
+}

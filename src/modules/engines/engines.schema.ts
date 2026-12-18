@@ -5,14 +5,11 @@ export const engines = pgTable('engines', {
   id: uuid('id').primaryKey().defaultRandom(),
   code: varchar('code', { length: 255 }).notNull(),
   displacement: real('displacement').notNull(),
-  power: integer('power').notNull(),
-  torque: real('torque').notNull(),
   fuelType: varchar('fuel_type', { length: 50 }).notNull(),
   valves: integer('valves').notNull(),
   cylinders: integer('cylinders').notNull(),
   synchronism: varchar('synchronism', { length: 50 }).notNull(),
   aspiration: varchar('aspiration', { length: 50 }).notNull(),
-  layout: varchar('layout', { length: 50 }).notNull(),
   manufacturerId: uuid('manufacturer_id')
     .notNull()
     .references(() => manufacturers.id),

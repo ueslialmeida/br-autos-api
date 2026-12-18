@@ -1,4 +1,4 @@
-import { CreateUserDTO } from '@modules/users/dtos/index';
+import { createUserSchema } from '@modules/users/dtos/index';
 import { CreateUserService, ListUserService } from '@modules/users/services/index';
 import { Request, Response } from 'express';
 
@@ -9,7 +9,7 @@ export class UsersController {
   ) {}
 
   async create(req: Request, res: Response): Promise<void> {
-    const data: CreateUserDTO = req.body;
+    const data = createUserSchema.parse(req.body);
     const user = await this.createUserService.execute(data);
 
     res.status(201).json({

@@ -1,0 +1,1219 @@
+{
+  "engines": [
+    {
+      "key": "chrysler-2.0-16v",
+      "manufacturer": "chrysler",
+      "code": "World Engine 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/compass/2013/2-0-aut",
+        "https://en.wikipedia.org/wiki/World_Gasoline_Engine"
+      ]
+    },
+    {
+      "key": "chrysler-2.0-16v-tigershark",
+      "manufacturer": "chrysler",
+      "code": "Tigershark 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autossegredos.com.br/lancamentos/jeep-compass-2017-parte-de-r-99-990/",
+        "https://www.autossegredos.com.br/lancamentos/com-motor-2-4-flex-fiat-toro-ganha-folego/"
+      ]
+    },
+    {
+      "key": "chrysler-2.0-16v-hurricane",
+      "manufacturer": "chrysler",
+      "code": "Hurricane 2.0 16V Turbo",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://www.autossegredos.com.br/segredos/jeep-compass-commander-blackhawk-2-0-turbo-para-2024/",
+        "https://allthecars.wordpress.com/2024/08/09/jeep-renova-wrangler-e-gladiator-no-brasil/"
+      ],
+      "review": "sincronismo por corrente não confirmado em fonte"
+    },
+    {
+      "key": "chrysler-2.0-16v-hurricane-flex",
+      "manufacturer": "chrysler",
+      "code": "Hurricane 2.0 16V Turbo Flex",
+      "displacement": 2,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://autoentusiastas.com.br/2026/10/jeep-compass-adota-a-tecnologia-mhev-de-48-v/",
+        "https://www.cnnbrasil.com.br/auto/jeep-commander-2027-ganha-opcao-hibrida-leve-e-motor-2-0t-flex/"
+      ],
+      "review": "sincronismo por corrente não confirmado em fonte"
+    },
+    {
+      "key": "chrysler-3.2-24v-v6",
+      "manufacturer": "chrysler",
+      "code": "Pentastar V6 3.2 24V",
+      "displacement": 3.2,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://autoentusiastas.com.br/2014/09/jeep-cherokee-nova-geracao-para-o-que-der-e-vier/"
+      ]
+    },
+    {
+      "key": "chrysler-3.6-24v-v6",
+      "manufacturer": "chrysler",
+      "code": "Pentastar V6 3.6 24V",
+      "displacement": 3.6,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://mecanicaonline.com.br/2013/03/nova-motorizacao-e-destaque-do-grand-cherokee-limited-turbodiesel/",
+        "https://en.wikipedia.org/wiki/Chrysler_Pentastar_engine"
+      ]
+    },
+    {
+      "key": "chrysler-3.7-12v-v6",
+      "manufacturer": "chrysler",
+      "code": "PowerTech V6 3.7 12V",
+      "displacement": 3.7,
+      "fuelType": "Gasolina",
+      "valves": 12,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/cherokee/2011/limited-3-7-v6-4wd",
+        "https://en.wikipedia.org/wiki/Chrysler_PowerTech_engine"
+      ]
+    },
+    {
+      "key": "chrysler-3.8-12v-v6",
+      "manufacturer": "chrysler",
+      "code": "V6 3.8 12V",
+      "displacement": 3.8,
+      "fuelType": "Gasolina",
+      "valves": 12,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/jeep/wrangler",
+        "https://en.wikipedia.org/wiki/Chrysler_3.3_%26_3.8_engines"
+      ]
+    },
+    {
+      "key": "chrysler-6.1-16v-v8",
+      "manufacturer": "chrysler",
+      "code": "HEMI V8 6.1 16V",
+      "displacement": 6.1,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 8,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/grand-cherokee/2010/srt8-6-1-v8-hemi",
+        "https://en.wikipedia.org/wiki/Chrysler_Hemi_engine"
+      ]
+    },
+    {
+      "key": "mercedes-3.0-24v-v6-om642",
+      "manufacturer": "mercedes-benz",
+      "code": "OM642 V6 CRD 3.0 24V",
+      "displacement": 3,
+      "fuelType": "Diesel",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/grand-cherokee/2010/3-0-crd-v6-limited-4wd",
+        "https://www.hjlautoparts.com/products/timing-chain-kit-replacement-for-mercedes-benz-jeep-sprinter-3-0l-diesel-om642-v6-hj-32642"
+      ]
+    },
+    {
+      "key": "vm-3.0-24v-v6",
+      "manufacturer": "vm-motori",
+      "code": "V6 Multijet II 3.0 24V",
+      "displacement": 3,
+      "fuelType": "Diesel",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://mecanicaonline.com.br/2013/03/nova-motorizacao-e-destaque-do-grand-cherokee-limited-turbodiesel/",
+        "https://autolivraria.com.br/bc/informe-se/avaliacao/jeep-avaliacao/jeep-grand-cherokee-diesel-pronto-para-tudo-e-mais-economico/"
+      ],
+      "review": "sincronismo por corrente não confirmado em fonte"
+    },
+    {
+      "key": "fiat-1.3-16v-t270-hibrido",
+      "manufacturer": "fiat",
+      "code": "Turbo 270 1.3 16V Híbrido",
+      "displacement": 1.3,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://www.vrum.com.br/noticias/jeep-lanca-o-compass-4xe-o-hibrido-plug-in-com-consumo-medio-de-254km-l/",
+        "https://revistacarro.com.br/jeep-lanca-o-compass-4xe-hibrido-por-r-349-990/"
+      ]
+    },
+    {
+      "key": "chrysler-2.0-16v-hurricane-hibrido",
+      "manufacturer": "chrysler",
+      "code": "Hurricane 2.0 16V Turbo Híbrido",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://www.gruposentinela.com.br/jeep-compass-4xe-e-grand-cherokee-saem-de-linha-e-marca-tera-novos-hibridos/"
+      ],
+      "review": "sincronismo por corrente não confirmado em fonte"
+    },
+    {
+      "key": "chrysler-4.0-12v-amc242",
+      "manufacturer": "chrysler",
+      "code": "AMC 242 4.0 12V",
+      "displacement": 4,
+      "fuelType": "Gasolina",
+      "valves": 12,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "http://falando-sobre-carros.blogspot.com/2014/01/plataforma-zjwj-jeep-grand-cherokee.html",
+        "https://en.wikipedia.org/wiki/AMC_straight-6_engine",
+        "https://cdn.xjjeeps.com/pdf/en-us/jeep-engines-guide.pdf"
+      ]
+    },
+    {
+      "key": "chrysler-4.7-16v-v8",
+      "manufacturer": "chrysler",
+      "code": "PowerTech V8 4.7 16V",
+      "displacement": 4.7,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 8,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://novoguscar.blogspot.com/2021/03/historia-em-fotos-jeep-grand-cherokee.html",
+        "https://en.wikipedia.org/wiki/Chrysler_PowerTech_engine"
+      ]
+    },
+    {
+      "key": "chrysler-5.2-16v-v8",
+      "manufacturer": "chrysler",
+      "code": "Magnum V8 5.2 16V",
+      "displacement": 5.2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 8,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://novoguscar.blogspot.com/2021/03/historia-em-fotos-jeep-grand-cherokee.html",
+        "https://en.wikipedia.org/wiki/Chrysler_LA_engine"
+      ]
+    },
+    {
+      "key": "chrysler-5.7-16v-v8",
+      "manufacturer": "chrysler",
+      "code": "HEMI V8 5.7 16V",
+      "displacement": 5.7,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 8,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://novoguscar.blogspot.com/2021/03/historia-em-fotos-jeep-grand-cherokee.html",
+        "https://en.wikipedia.org/wiki/Chrysler_Hemi_engine"
+      ]
+    },
+    {
+      "key": "chrysler-5.9-16v-v8",
+      "manufacturer": "chrysler",
+      "code": "Magnum V8 5.9 16V",
+      "displacement": 5.9,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 8,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-sonho-dos-anos-90-jeep-grand-cherokee-quer-voltar-ao-topo/",
+        "https://en.wikipedia.org/wiki/Chrysler_LA_engine"
+      ]
+    },
+    {
+      "key": "mercedes-2.7-20v-om612",
+      "manufacturer": "mercedes-benz",
+      "code": "OM612 CRD 2.7 20V Turbo",
+      "displacement": 2.7,
+      "fuelType": "Diesel",
+      "valves": 20,
+      "cylinders": 5,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://www.folhadelondrina.com.br/carro-e-cia/chrysler-lanca-o-sebring-no-brasil-398797.html",
+        "https://en.wikipedia.org/wiki/Mercedes-Benz_OM612_engine",
+        "https://yeahengine.com/product/timing-chain-kit-for-dodge-sprinter-2-7l-mercedes-c200-e200-cdi-om612-om646-1998-2008/"
+      ]
+    },
+    {
+      "key": "vm-2.5-8v-425",
+      "manufacturer": "vm-motori",
+      "code": "425 OHV 2.5 8V Turbo",
+      "displacement": 2.5,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Engrenagens",
+      "aspiration": "Turbo",
+      "sources": [
+        "http://falando-sobre-carros.blogspot.com/2014/01/plataforma-xj-da-chrysler-famosa.html",
+        "https://en.wikipedia.org/wiki/List_of_VM_Motori_engines",
+        "https://cabmasters.com/product/vm-425/"
+      ],
+      "review": "a Wikipédia registra comando por corrente neste motor só no Chrysler Voyager de 1996 e 1997"
+    },
+    {
+      "key": "vm-3.1-10v-531",
+      "manufacturer": "vm-motori",
+      "code": "531 OHV 3.1 10V Turbo",
+      "displacement": 3.1,
+      "fuelType": "Diesel",
+      "valves": 10,
+      "cylinders": 5,
+      "synchronism": "Engrenagens",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://novoguscar.blogspot.com/2021/03/historia-em-fotos-jeep-grand-cherokee.html",
+        "https://en.wikipedia.org/wiki/List_of_VM_Motori_engines"
+      ],
+      "review": "comando por engrenagens deduzido do 2.5 de quatro cilindros, do qual este motor deriva"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Avenger",
+      "generation": 1,
+      "manufacturer": "jeep",
+      "engine": "fiat-1.0-12v-t200",
+      "power": 116,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2026,
+      "description": "Versões Altitude, Longitude e Limited, todas com sistema híbrido leve (12V).",
+      "sources": [
+        "https://www.autossegredos.com.br/lancamentos/novo-jeep-avenger-chega-brasil-r-114-990-motor-hibrido/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Cherokee",
+      "generation": 4,
+      "manufacturer": "jeep",
+      "engine": "chrysler-3.7-12v-v6",
+      "power": 205,
+      "torque": 32,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Versões Sport e Limited.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/cherokee/2011/limited-3-7-v6-4wd",
+        "https://guiacarros.com.br/catalogo/jeep/cherokee/geracao/4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Cherokee",
+      "generation": 5,
+      "manufacturer": "jeep",
+      "engine": "chrysler-3.2-24v-v6",
+      "power": 271,
+      "torque": 32.2,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Versões Longitude, Limited e Trailhawk.",
+      "sources": [
+        "https://autoentusiastas.com.br/2014/09/jeep-cherokee-nova-geracao-para-o-que-der-e-vier/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Commander",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "fiat-1.3-16v-t270",
+      "power": 185,
+      "torque": 27.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Versões Longitude, Limited e Overland.",
+      "sources": [
+        "https://www.autossegredos.com.br/segredos/jeep-renegade-compass-e-commander-2025-com-motor-t270-agora-tem-176-cv-de-potencia/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Commander",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "fiat-1.3-16v-t270",
+      "power": 176,
+      "torque": 27.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Versões Longitude, Limited e Overland. Na linha 2027, Limited e Overland têm sistema híbrido leve (48V).",
+      "sources": [
+        "https://www.autossegredos.com.br/segredos/jeep-renegade-compass-e-commander-2025-com-motor-t270-agora-tem-176-cv-de-potencia/",
+        "https://www.cnnbrasil.com.br/auto/jeep-commander-2027-ganha-opcao-hibrida-leve-e-motor-2-0t-flex/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Commander",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "fiat-2.0-16v-multijet",
+      "power": 170,
+      "torque": 38.7,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Versões Limited e Overland TD380.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/commander/2022/limited-td380-diesel-4x4-aut",
+        "https://autopapo.com.br/noticia/jeep-commander-diesel-2025/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Commander",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "fiat-2.2-16v-multijet",
+      "power": 200,
+      "torque": 45.9,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Versão Overland 2.2 TD.",
+      "sources": [
+        "https://autopapo.com.br/noticia/jeep-commander-diesel-2025/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Commander",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "chrysler-2.0-16v-hurricane",
+      "power": 272,
+      "torque": 40.8,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2024,
+      "manufacturingPeriodEnd": 2026,
+      "description": "Versões Overland e Blackhawk, com tração 4x4.",
+      "sources": [
+        "https://www.autossegredos.com.br/segredos/jeep-compass-commander-blackhawk-2-0-turbo-para-2024/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Commander",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "chrysler-2.0-16v-hurricane-flex",
+      "power": 272,
+      "torque": 40.8,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2026,
+      "description": "Linha 2027: versão Blackhawk, com tração 4x4.",
+      "sources": [
+        "https://www.cnnbrasil.com.br/auto/jeep-commander-2027-ganha-opcao-hibrida-leve-e-motor-2-0t-flex/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": 1,
+      "manufacturer": "jeep",
+      "engine": "chrysler-2.0-16v",
+      "power": 156,
+      "torque": 19.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Versão Sport, importada dos Estados Unidos.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/compass/2013/2-0-aut",
+        "https://guiacarros.com.br/catalogo/jeep/compass/geracao/1",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "chrysler-2.0-16v-tigershark",
+      "power": 166,
+      "torque": 20.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões Sport, Longitude, Night Eagle e Limited.",
+      "sources": [
+        "https://www.autossegredos.com.br/lancamentos/jeep-compass-2017-parte-de-r-99-990/",
+        "https://www.car.blog.br/2016/09/jeep-compass-2017-primeiras-fotos-e.html",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "fiat-2.0-16v-multijet",
+      "power": 170,
+      "torque": 35.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Versões Longitude, Night Eagle, Limited, S e Trailhawk, com tração 4x4.",
+      "sources": [
+        "https://www.autossegredos.com.br/lancamentos/jeep-compass-2017-parte-de-r-99-990/",
+        "https://www.terra.com.br/mobilidade/jeep-compass-2025-abandona-motor-a-diesel-e-foca-em-opcoes-flex-gasolina-e-hibrida,a03db7cba01a03b4272f94af68bfcab6c9086lm8.html",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "fiat-1.3-16v-t270",
+      "power": 185,
+      "torque": 27.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Versões Sport, Longitude, Limited, S e 80 Anos.",
+      "sources": [
+        "https://www.autossegredos.com.br/segredos/jeep-renegade-compass-e-commander-2025-com-motor-t270-agora-tem-176-cv-de-potencia/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "fiat-1.3-16v-t270",
+      "power": 176,
+      "torque": 27.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Versões Sport, Longitude, Night Eagle, Limited e S. Na linha 2027, Night Eagle e S têm sistema híbrido leve (48V).",
+      "sources": [
+        "https://www.autossegredos.com.br/segredos/jeep-renegade-compass-e-commander-2025-com-motor-t270-agora-tem-176-cv-de-potencia/",
+        "https://autoentusiastas.com.br/2026/10/jeep-compass-adota-a-tecnologia-mhev-de-48-v/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "chrysler-2.0-16v-hurricane",
+      "power": 272,
+      "torque": 40.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2024,
+      "manufacturingPeriodEnd": 2026,
+      "description": "Versões Overland e Blackhawk, com tração 4x4.",
+      "sources": [
+        "https://www.autossegredos.com.br/segredos/jeep-compass-commander-blackhawk-2-0-turbo-para-2024/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "chrysler-2.0-16v-hurricane-flex",
+      "power": 272,
+      "torque": 40.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2026,
+      "description": "Linha 2027: versão Blackhawk, com tração 4x4.",
+      "sources": [
+        "https://autoentusiastas.com.br/2026/10/jeep-compass-adota-a-tecnologia-mhev-de-48-v/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Compass",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "fiat-1.3-16v-t270-hibrido",
+      "power": 240,
+      "torque": 27.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2022,
+      "manufacturingPeriodEnd": 2023,
+      "description": "Versão S 4xe, importada da Itália, com tração 4x4. Híbrido plug-in: potência combinada; torque só do motor a combustão.",
+      "sources": [
+        "https://www.vrum.com.br/noticias/jeep-lanca-o-compass-4xe-o-hibrido-plug-in-com-consumo-medio-de-254km-l/",
+        "https://revistacarro.com.br/jeep-lanca-o-compass-4xe-hibrido-por-r-349-990/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ],
+      "review": "fim das vendas: a FIPE lista até 2023, mas o modelo só saiu do catálogo no início de 2026"
+    },
+    {
+      "model": "Gladiator",
+      "generation": 1,
+      "manufacturer": "jeep",
+      "engine": "chrysler-3.6-24v-v6",
+      "power": 284,
+      "torque": 35.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2022,
+      "description": "Versão Rubicon.",
+      "sources": [
+        "https://allthecars.wordpress.com/2024/08/09/jeep-renova-wrangler-e-gladiator-no-brasil/",
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/gladiator/2023/rubicon",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 3,
+      "manufacturer": "jeep",
+      "engine": "mercedes-3.0-24v-v6-om642",
+      "power": 218,
+      "torque": 52,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Versão Limited CRD.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/grand-cherokee/2010/3-0-crd-v6-limited-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models",
+        "https://guiacarros.com.br/catalogo/jeep/grand-cherokee/geracao/3",
+        "https://novoguscar.blogspot.com/2021/03/historia-em-fotos-jeep-grand-cherokee.html"
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 3,
+      "manufacturer": "jeep",
+      "engine": "chrysler-6.1-16v-v8",
+      "power": 432,
+      "torque": 58,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Versão esportiva SRT8.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/grand-cherokee/2010/srt8-6-1-v8-hemi",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 4,
+      "manufacturer": "jeep",
+      "engine": "chrysler-3.6-24v-v6",
+      "power": 286,
+      "torque": 35.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Versões Laredo, Limited e 75 Anos.",
+      "sources": [
+        "https://mecanicaonline.com.br/2013/03/nova-motorizacao-e-destaque-do-grand-cherokee-limited-turbodiesel/",
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/grand-cherokee/2012/3-6-v6-limited-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 4,
+      "manufacturer": "jeep",
+      "engine": "vm-3.0-24v-v6",
+      "power": 241,
+      "torque": 56,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões Limited e 80 Anos.",
+      "sources": [
+        "https://mecanicaonline.com.br/2013/03/nova-motorizacao-e-destaque-do-grand-cherokee-limited-turbodiesel/",
+        "https://autolivraria.com.br/bc/informe-se/avaliacao/jeep-avaliacao/jeep-grand-cherokee-diesel-pronto-para-tudo-e-mais-economico/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ],
+      "review": "torque dos últimos anos: 56 ou 57,1 kgfm, conforme a fonte"
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 5,
+      "manufacturer": "jeep",
+      "engine": "chrysler-2.0-16v-hurricane-hibrido",
+      "power": 380,
+      "torque": 40.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2023,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Versão 4xe, importada dos Estados Unidos, com tração 4x4. Híbrido plug-in: potência combinada; torque só do motor a combustão (64 kgfm no conjunto).",
+      "sources": [
+        "https://www.gruposentinela.com.br/jeep-compass-4xe-e-grand-cherokee-saem-de-linha-e-marca-tera-novos-hibridos/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ],
+      "review": "fim das vendas: a FIPE lista até 2024, mas o modelo só saiu do catálogo no início de 2026"
+    },
+    {
+      "model": "Renegade",
+      "generation": 1,
+      "manufacturer": "jeep",
+      "engine": "fiat-1.8-16v-etorq-evo",
+      "power": 132,
+      "torque": 19.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Versões Sport, Longitude, Limited Edition e 75 Anos.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/renegade/2016/1-8-aut-flex",
+        "https://autopapo.com.br/noticia/chega-de-lerdeza/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Renegade",
+      "generation": 1,
+      "manufacturer": "jeep",
+      "engine": "fiat-1.8-16v-etorq-evo",
+      "power": 139,
+      "torque": 19.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões STD, Sport, Custom, Longitude, Night Eagle e Limited.",
+      "sources": [
+        "https://autopapo.com.br/noticia/chega-de-lerdeza/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Renegade",
+      "generation": 1,
+      "manufacturer": "jeep",
+      "engine": "fiat-2.0-16v-multijet",
+      "power": 170,
+      "torque": 35.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões Sport, Custom, Longitude, Night Eagle, Limited, Moab, Willys e Trailhawk, com tração 4x4.",
+      "sources": [
+        "https://www.autossegredos.com.br/lancamentos/jeep-compass-2017-parte-de-r-99-990/",
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/renegade/2016",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Renegade",
+      "generation": 1,
+      "manufacturer": "jeep",
+      "engine": "fiat-1.3-16v-t270",
+      "power": 185,
+      "torque": 27.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2022,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Versões de entrada, Sport, Longitude, S e Trailhawk.",
+      "sources": [
+        "https://www.autossegredos.com.br/segredos/jeep-renegade-compass-e-commander-2025-com-motor-t270-agora-tem-176-cv-de-potencia/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Renegade",
+      "generation": 1,
+      "manufacturer": "jeep",
+      "engine": "fiat-1.3-16v-t270",
+      "power": 176,
+      "torque": 27.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Versões de entrada, Sport, Altitude, Longitude, Night Eagle, Sahara, Trailhawk e Willys. Há opções com sistema híbrido leve (48V).",
+      "sources": [
+        "https://www.autossegredos.com.br/segredos/jeep-renegade-compass-e-commander-2025-com-motor-t270-agora-tem-176-cv-de-potencia/",
+        "https://autoentusiastas.com.br/2026/10/jeep-compass-adota-a-tecnologia-mhev-de-48-v/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": 3,
+      "manufacturer": "jeep",
+      "engine": "chrysler-3.8-12v-v6",
+      "power": 199,
+      "torque": 32.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Versões Sport, Sahara e Unlimited.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/jeep/wrangler",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": 3,
+      "manufacturer": "jeep",
+      "engine": "chrysler-3.6-24v-v6",
+      "power": 284,
+      "torque": 35.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Versões Sport, Sahara e Unlimited.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/jeep/wrangler",
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/wrangler/2015/3-6-v6-sport-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": 4,
+      "manufacturer": "jeep",
+      "engine": "chrysler-2.0-16v-hurricane",
+      "power": 272,
+      "torque": 40.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "description": "Versões Sahara, Unlimited, Overland e Rubicon.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/jeep/wrangler",
+        "https://allthecars.wordpress.com/2024/08/09/jeep-renova-wrangler-e-gladiator-no-brasil/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Cherokee",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "chrysler-4.0-12v-amc242",
+      "power": 178,
+      "torque": 30.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versões Sport e Rubicon 4.0, importadas dos Estados Unidos e depois da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/jeep/cherokee",
+        "https://novoguscar.blogspot.com/2025/11/de-geracao-em-geracao-jeep-cherokee.html",
+        "http://falando-sobre-carros.blogspot.com/2014/01/plataforma-xj-da-chrysler-famosa.html",
+        "https://www.folhadelondrina.com.br/carro-e-cia/chrysler-iniciou-producao-no-brasil-com-o-esplanada-5963.html",
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/cherokee/1998/sport-4-0",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ],
+      "review": "importação oficial a partir de 1996; as unidades anteriores vieram por importador independente; há fonte que cita a chegada só em 1997; o Guia Carros lista 177 cv e 29,6 kgfm"
+    },
+    {
+      "model": "Cherokee",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "vm-2.5-8v-425",
+      "power": 115,
+      "torque": 30.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versão Sport 2.5 turbodiesel importada da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/jeep/cherokee",
+        "http://falando-sobre-carros.blogspot.com/2014/01/plataforma-xj-da-chrysler-famosa.html",
+        "https://guiacarros.com.br/ficha-carro/jeep-cherokee-sport-25-turbo-2000",
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/cherokee/2000/sport-2-5-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ],
+      "review": "o Guia Carros e a FIPE indicam a estreia em 1999; outra fonte, em agosto de 2000"
+    },
+    {
+      "model": "Cherokee",
+      "generation": 3,
+      "manufacturer": "jeep",
+      "engine": "chrysler-3.7-12v-v6",
+      "power": 211,
+      "torque": 31.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Versão Sport 3.7 V6 automática com tração 4x4, conhecida como Liberty nos Estados Unidos.",
+      "sources": [
+        "https://www.folhadelondrina.com.br/carro-e-cia/chrysler-lanca-o-sebring-no-brasil-398797.html",
+        "https://novoguscar.blogspot.com/2025/11/de-geracao-em-geracao-jeep-cherokee.html",
+        "https://guiacarros.com.br/ficha-carro/jeep-cherokee-sport-37-v6-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 1,
+      "manufacturer": "jeep",
+      "engine": "chrysler-4.0-12v-amc242",
+      "power": 178,
+      "torque": 30.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Versão Laredo 4.0, importada dos Estados Unidos e depois da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/jeep/grand-cherokee/geracao/1",
+        "https://novoguscar.blogspot.com/2021/03/historia-em-fotos-jeep-grand-cherokee.html",
+        "http://falando-sobre-carros.blogspot.com/2014/01/plataforma-zjwj-jeep-grand-cherokee.html",
+        "https://www.folhadelondrina.com.br/carro-e-cia/chrysler-iniciou-producao-no-brasil-com-o-esplanada-5963.html",
+        "https://abrajeep.org.br/institucional/historia-abradic/",
+        "https://guiacarros.com.br/ficha-carro/jeep-grand-cherokee-laredo-40-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ],
+      "review": "importação oficial a partir de 1996; a Abrajeep fala em distribuição por grupo nacional licenciado desde 1993, e outras fontes, em importador independente; o Guia Carros lista 177 cv e 29,6 kgfm; fim: a geração argentina conviveu com a nova até o início de 2000, e o Guia Carros a lista só até 1998"
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 1,
+      "manufacturer": "jeep",
+      "engine": "chrysler-5.2-16v-v8",
+      "power": 212,
+      "torque": 39.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Versão Limited 5.2 V8, importada dos Estados Unidos e depois da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/jeep/grand-cherokee/geracao/1",
+        "https://novoguscar.blogspot.com/2021/03/historia-em-fotos-jeep-grand-cherokee.html",
+        "http://falando-sobre-carros.blogspot.com/2014/01/plataforma-zjwj-jeep-grand-cherokee.html",
+        "https://abrajeep.org.br/institucional/historia-abradic/",
+        "https://guiacarros.com.br/ficha-carro/jeep-grand-cherokee-limited-52-v8-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ],
+      "review": "importação oficial a partir de 1996; a Abrajeep fala em distribuição por grupo nacional licenciado desde 1993, e outras fontes, em importador independente; fim: a geração argentina conviveu com a nova até o início de 2000, e o Guia Carros a lista só até 1998"
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 1,
+      "manufacturer": "jeep",
+      "engine": "chrysler-5.9-16v-v8",
+      "power": 245,
+      "torque": 47.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Versão Limited LX 5.9 V8, com entradas de ar no capô.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-sonho-dos-anos-90-jeep-grand-cherokee-quer-voltar-ao-topo/",
+        "http://falando-sobre-carros.blogspot.com/2014/01/plataforma-zjwj-jeep-grand-cherokee.html",
+        "https://guiacarros.com.br/ficha-carro/jeep-grand-cherokee-limited-lx-59-v8-1998",
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/grand-cherokee/1998/limited-lx-5-9-v8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ],
+      "review": "o Guia Carros lista 241 cv e 48,1 kgfm, e o Mobiauto, 250 cv e 45 kgfm; ficaram os números do AutoLivraria"
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "chrysler-4.7-16v-v8",
+      "power": 220,
+      "torque": 39.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2004,
+      "description": "Versão Limited 4.7 V8 importada da Áustria.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/jeep/grand-cherokee/geracao/2",
+        "https://novoguscar.blogspot.com/2021/03/historia-em-fotos-jeep-grand-cherokee.html",
+        "http://falando-sobre-carros.blogspot.com/2014/01/plataforma-zjwj-jeep-grand-cherokee.html",
+        "https://www.folhadelondrina.com.br/carro-e-cia/chrysler-lanca-o-sebring-no-brasil-398797.html",
+        "https://guiacarros.com.br/ficha-carro/jeep-grand-cherokee-limited-47-v8-2002",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "chrysler-4.0-12v-amc242",
+      "power": 190,
+      "torque": 30.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versão Laredo 4.0 importada da Argentina.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/jeep/grand-cherokee/geracao/2",
+        "https://novoguscar.blogspot.com/2021/03/historia-em-fotos-jeep-grand-cherokee.html",
+        "https://guiacarros.com.br/ficha-carro/jeep-grand-cherokee-laredo-40-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "vm-3.1-10v-531",
+      "power": 143,
+      "torque": 39.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versão Laredo 3.1 turbodiesel de cinco cilindros.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/jeep/grand-cherokee/geracao/2",
+        "https://novoguscar.blogspot.com/2021/03/historia-em-fotos-jeep-grand-cherokee.html",
+        "https://en.wikipedia.org/wiki/List_of_VM_Motori_engines",
+        "https://guiacarros.com.br/ficha-carro/jeep-grand-cherokee-laredo-31-turbodiesel-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ],
+      "review": "estreia: FIPE e fichas a listam em 2000, e a cronologia do Guia Carros, em 2001"
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "mercedes-2.7-20v-om612",
+      "power": 163,
+      "torque": 40.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2004,
+      "description": "Versão Laredo 2.7 turbodiesel com motor Mercedes-Benz de cinco cilindros.",
+      "sources": [
+        "https://www.folhadelondrina.com.br/carro-e-cia/chrysler-lanca-o-sebring-no-brasil-398797.html",
+        "https://novoguscar.blogspot.com/2021/03/historia-em-fotos-jeep-grand-cherokee.html",
+        "https://guiacarros.com.br/ficha-carro/jeep-grand-cherokee-laredo-27-turbodiesel-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 3,
+      "manufacturer": "jeep",
+      "engine": "chrysler-4.7-16v-v8",
+      "power": 231,
+      "torque": 41.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Versão Limited 4.7 V8 importada da Áustria.",
+      "sources": [
+        "https://novoguscar.blogspot.com/2021/03/historia-em-fotos-jeep-grand-cherokee.html",
+        "https://guiacarros.com.br/catalogo/jeep/grand-cherokee/geracao/3",
+        "https://guiacarros.com.br/ficha-carro/jeep-grand-cherokee-limited-47-v8-2006",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 3,
+      "manufacturer": "jeep",
+      "engine": "chrysler-4.7-16v-v8",
+      "power": 303,
+      "torque": 45.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Versão Limited 4.7 V8 com o motor reforçado da linha 2008.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/jeep/grand-cherokee/geracao/3",
+        "https://guiacarros.com.br/ficha-carro/jeep-grand-cherokee-limited-47-v8-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ],
+      "review": "a potência de 303 cv aparece só no Guia Carros"
+    },
+    {
+      "model": "Grand Cherokee",
+      "generation": 3,
+      "manufacturer": "jeep",
+      "engine": "chrysler-5.7-16v-v8",
+      "power": 326,
+      "torque": 51,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Versões Limited e Overland 5.7 V8 HEMI.",
+      "sources": [
+        "https://novoguscar.blogspot.com/2021/03/historia-em-fotos-jeep-grand-cherokee.html",
+        "https://guiacarros.com.br/catalogo/jeep/grand-cherokee/geracao/3",
+        "https://guiacarros.com.br/ficha-carro/jeep-grand-cherokee-limited-57-v8-2006",
+        "https://guiacarros.com.br/ficha-carro/jeep-grand-cherokee-overland-57-v8-2009",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Wrangler",
+      "generation": 2,
+      "manufacturer": "jeep",
+      "engine": "chrysler-4.0-12v-amc242",
+      "power": 177,
+      "torque": 29.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versão Sport 4.0 com tração 4x4 e capota de lona ou rígida.",
+      "sources": [
+        "https://www.folhadelondrina.com.br/carro-e-cia/chrysler-iniciou-producao-no-brasil-com-o-esplanada-5963.html",
+        "https://guiacarros.com.br/catalogo/jeep/wrangler",
+        "https://guiacarros.com.br/ficha-carro/jeep-wrangler-sport-40-1999",
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/wrangler/1998/sport-4-0-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    },
+    {
+      "model": "Commander",
+      "generation": 1,
+      "manufacturer": "jeep",
+      "engine": "chrysler-5.7-16v-v8",
+      "power": 326,
+      "torque": 51,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Versão Limited 5.7 V8 HEMI de sete lugares importada da Áustria.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/jeep/commander",
+        "https://www.automaistv.com.br/curiosidades/jeep-commander-ja-teve-motor-v8-e-brasileiros-viram-de-perto/",
+        "https://guiacarros.com.br/ficha-carro/jeep-commander-limited-57-v8-2006",
+        "https://www.mobiauto.com.br/catalogo/carros/jeep/commander/2006/limited-5-7-v8-hemi",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/29/models"
+      ]
+    }
+  ]
+}

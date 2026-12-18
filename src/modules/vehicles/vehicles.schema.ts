@@ -1,4 +1,13 @@
-import { pgTable, smallint, text, timestamp, uuid, varchar } from 'drizzle-orm/pg-core';
+import {
+  integer,
+  pgTable,
+  real,
+  smallint,
+  text,
+  timestamp,
+  uuid,
+  varchar,
+} from 'drizzle-orm/pg-core';
 
 import { engines } from '../engines/engines.schema';
 import { manufacturers } from '../manufacturers/manufacturers.schema';
@@ -13,6 +22,9 @@ export const vehicles = pgTable('vehicles', {
   engineId: uuid('engine_id')
     .notNull()
     .references(() => engines.id),
+  power: integer('power').notNull(),
+  torque: real('torque').notNull(),
+  layout: varchar('layout', { length: 50 }).notNull(),
   category: varchar('category', { length: 255 }),
   bodyType: varchar('body_type', { length: 255 }),
   manufacturingPeriodStart: smallint('manufacturing_period_start'),

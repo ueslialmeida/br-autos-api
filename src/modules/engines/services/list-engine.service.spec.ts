@@ -15,14 +15,11 @@ describe('ListEngineService', () => {
     id: '660e8400-e29b-41d4-a716-446655440001',
     code: 'ENG-001',
     displacement: 1.6,
-    power: 120,
-    torque: 150,
     fuelType: 'Gasolina',
     valves: 16,
     cylinders: 4,
     synchronism: 'Corrente',
     aspiration: 'Natural',
-    layout: 'Dianteiro',
     manufacturerId: MANUFACTURER_UUID,
   };
 
@@ -68,7 +65,7 @@ describe('ListEngineService', () => {
     const pagination: EnginePaginationOptions = {
       page: 2,
       limit: 5,
-      sortBy: 'power',
+      sortBy: 'displacement',
       order: 'desc',
     };
 

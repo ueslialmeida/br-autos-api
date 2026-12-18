@@ -1,4 +1,7 @@
-import { CreateManufacturerDTO, UpdateManufacturerDTO } from '@modules/manufacturers/dtos/index';
+import {
+  createManufacturerSchema,
+  updateManufacturerSchema,
+} from '@modules/manufacturers/dtos/index';
 import {
   CreateManufacturerService,
   DeleteManufacturerService,
@@ -29,7 +32,7 @@ export class ManufacturersController {
   ) {}
 
   async create(req: Request, res: Response): Promise<void> {
-    const data: CreateManufacturerDTO = req.body;
+    const data = createManufacturerSchema.parse(req.body);
     const manufacturer = await this.createManufacturerService.execute(data);
 
     res.status(201).json({
@@ -69,7 +72,7 @@ export class ManufacturersController {
 
   async update(req: Request, res: Response): Promise<void> {
     const { id } = idParamSchema.parse(req.params);
-    const data: UpdateManufacturerDTO = req.body;
+    const data = updateManufacturerSchema.parse(req.body);
     const manufacturer = await this.updateManufacturerService.execute(id, data);
 
     res.status(200).json({

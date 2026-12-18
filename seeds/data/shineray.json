@@ -1,0 +1,158 @@
+{
+  "engines": [
+    {
+      "key": "shineray-1.0-8v",
+      "manufacturer": "shineray",
+      "code": "Shineray 1.0",
+      "displacement": 1,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/183/models"],
+      "review": "código do motor, número de válvulas e acionamento não confirmados em fonte"
+    },
+    {
+      "key": "shineray-1.3-16v",
+      "manufacturer": "shineray",
+      "code": "Shineray 1.3 16V",
+      "displacement": 1.3,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/183/models"],
+      "review": "código do motor, número de válvulas e acionamento não confirmados em fonte"
+    },
+    {
+      "key": "shineray-1.6-16v",
+      "manufacturer": "shineray",
+      "code": "Shineray 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/183/models"],
+      "review": "código do motor, número de válvulas e acionamento não confirmados em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "T20",
+      "generation": 1,
+      "manufacturer": "shineray",
+      "engine": "shineray-1.0-8v",
+      "power": 60,
+      "torque": 8.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Picape T20 1.0, cabine simples, também com baú.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/shineray/t20/2013/t20-1-0-cabine-simples-bau",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/183/models"
+      ],
+      "review": "motor sob os bancos dianteiros; layout aproximado"
+    },
+    {
+      "model": "T22",
+      "generation": 1,
+      "manufacturer": "shineray",
+      "engine": "shineray-1.0-8v",
+      "power": 60,
+      "torque": 8.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Picape T22 1.0 cabine dupla.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/shineray/t22/2013/t22-1-0-cabine-dupla",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/183/models"
+      ],
+      "review": "motor sob os bancos dianteiros; layout aproximado"
+    },
+    {
+      "model": "A9",
+      "generation": 1,
+      "manufacturer": "shineray",
+      "engine": "shineray-1.0-8v",
+      "power": 60,
+      "torque": 8.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Vans A7 e A9 1.0 de passageiros.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/shineray/van/2013/van-a7-1-0",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/183/models"
+      ],
+      "review": "motor sob os bancos dianteiros; layout aproximado"
+    },
+    {
+      "model": "A9",
+      "generation": 1,
+      "manufacturer": "shineray",
+      "engine": "shineray-1.0-8v",
+      "power": 60,
+      "torque": 8.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Furgão",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "A9 Cargo, furgão 1.0.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/shineray/van-cargo/2013/cargo-a9-1-0-luxo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/183/models"
+      ],
+      "review": "motor sob os bancos dianteiros; layout aproximado"
+    },
+    {
+      "model": "X30",
+      "generation": 1,
+      "manufacturer": "shineray",
+      "engine": "shineray-1.3-16v",
+      "power": 84,
+      "torque": 10.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Van X30 1.3.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/shineray/x30/2014/x30-1-3-completo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/183/models"
+      ],
+      "review": "motor sob os bancos dianteiros; layout aproximado"
+    },
+    {
+      "model": "T-Lux",
+      "generation": 1,
+      "manufacturer": "shineray",
+      "engine": "shineray-1.6-16v",
+      "power": 122,
+      "torque": 16.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2025,
+      "description": "Picape T-Lux 1.6, também na versão Cargo.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/shineray/tlux/2025/1-6-cs",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/183/models"
+      ],
+      "review": "motor sob os bancos dianteiros; layout aproximado"
+    }
+  ]
+}

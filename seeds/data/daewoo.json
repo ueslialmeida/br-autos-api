@@ -1,0 +1,236 @@
+{
+  "engines": [
+    {
+      "key": "suzuki-0.8-6v-f8c",
+      "manufacturer": "suzuki",
+      "code": "F8C 0.8 6V",
+      "displacement": 0.8,
+      "fuelType": "Gasolina",
+      "valves": 6,
+      "cylinders": 3,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_F_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "daewoo-1.6-16v-etec",
+      "manufacturer": "daewoo",
+      "code": "E-TEC 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/GM_Family_1_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "daewoo-2.0-8v-c20",
+      "manufacturer": "daewoo",
+      "code": "2.0 8V (GM Família II)",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/GM_Family_II_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "daewoo-2.0-16v-dtec",
+      "manufacturer": "daewoo",
+      "code": "D-TEC 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/GM_Family_II_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Tico",
+      "generation": 1,
+      "manufacturer": "daewoo",
+      "engine": "suzuki-0.8-6v-f8c",
+      "power": 41,
+      "torque": 6,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Tico 0.8 de três cilindros.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daewoo-tico-08-1994",
+        "https://guiacarros.com.br/ficha-carro/daewoo-tico-08-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/15/models"
+      ]
+    },
+    {
+      "model": "Espero",
+      "generation": 1,
+      "manufacturer": "daewoo",
+      "engine": "daewoo-2.0-8v-c20",
+      "power": 110,
+      "torque": 17,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Espero CD e DLX 2.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daewoo-espero-dlx-20-1994",
+        "https://guiacarros.com.br/ficha-carro/daewoo-espero-cd-20-at-1997",
+        "https://www.mobiauto.com.br/catalogo/carros/daewoo/espero/1995/2-0",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/15/models"
+      ]
+    },
+    {
+      "model": "Prince",
+      "generation": 1,
+      "manufacturer": "daewoo",
+      "engine": "daewoo-2.0-8v-c20",
+      "power": 110,
+      "torque": 18,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Prince Ace 2.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daewoo-prince-ace-20-1994",
+        "https://guiacarros.com.br/ficha-carro/daewoo-prince-ace-20-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/15/models"
+      ],
+      "review": "a Mobiauto traz 115 cv"
+    },
+    {
+      "model": "Super Salon",
+      "generation": 1,
+      "manufacturer": "daewoo",
+      "engine": "daewoo-2.0-8v-c20",
+      "power": 110,
+      "torque": 18,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Super Salon Ace 2.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daewoo-super-salon-ace-20-1994",
+        "https://guiacarros.com.br/ficha-carro/daewoo-super-salon-ace-20-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/15/models"
+      ],
+      "review": "a Mobiauto traz 115 cv"
+    },
+    {
+      "model": "Lanos",
+      "generation": 1,
+      "manufacturer": "daewoo",
+      "engine": "daewoo-1.6-16v-etec",
+      "power": 106,
+      "torque": 14.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Lanos SX 1.6 16V sedã.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daewoo-lanos-sx-16-at-1997",
+        "https://guiacarros.com.br/ficha-carro/daewoo-lanos-hatch-sx-16-1999",
+        "https://www.mobiauto.com.br/catalogo/carros/daewoo/lanos-sedan/1997/sx-1-6-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/15/models"
+      ]
+    },
+    {
+      "model": "Lanos",
+      "generation": 1,
+      "manufacturer": "daewoo",
+      "engine": "daewoo-1.6-16v-etec",
+      "power": 106,
+      "torque": 14.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Lanos SX 1.6 16V hatch.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daewoo-lanos-sx-16-at-1997",
+        "https://guiacarros.com.br/ficha-carro/daewoo-lanos-hatch-sx-16-1999",
+        "https://www.mobiauto.com.br/catalogo/carros/daewoo/lanos-hatch/1998/sx-1-6-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/15/models"
+      ]
+    },
+    {
+      "model": "Nubira",
+      "generation": 1,
+      "manufacturer": "daewoo",
+      "engine": "daewoo-2.0-16v-dtec",
+      "power": 133,
+      "torque": 18.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Nubira CDX 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daewoo-nubira-cdx-20-1998",
+        "https://guiacarros.com.br/ficha-carro/daewoo-nubira-sw-cdx-20-1999",
+        "https://www.mobiauto.com.br/catalogo/carros/daewoo/nubira-sedan/1998/cdx-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/15/models"
+      ]
+    },
+    {
+      "model": "Nubira",
+      "generation": 1,
+      "manufacturer": "daewoo",
+      "engine": "daewoo-2.0-16v-dtec",
+      "power": 133,
+      "torque": 18.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Nubira SW CDX 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daewoo-nubira-cdx-20-1998",
+        "https://guiacarros.com.br/ficha-carro/daewoo-nubira-sw-cdx-20-1999",
+        "https://www.mobiauto.com.br/catalogo/carros/daewoo/nubira-wagon/1998/cdx-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/15/models"
+      ]
+    },
+    {
+      "model": "Leganza",
+      "generation": 1,
+      "manufacturer": "daewoo",
+      "engine": "daewoo-2.0-16v-dtec",
+      "power": 133,
+      "torque": 18.8,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Leganza CDX 2.0 16V.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/daewoo-leganza-cdx-20-at-1998",
+        "https://guiacarros.com.br/ficha-carro/daewoo-leganza-cdx-20-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/15/models"
+      ]
+    }
+  ]
+}

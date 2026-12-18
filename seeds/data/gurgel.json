@@ -1,0 +1,218 @@
+{
+  "engines": [
+    {
+      "key": "gurgel-0.8-8v-enertron",
+      "manufacturer": "gurgel",
+      "code": "Enertron 0.8 4V",
+      "displacement": 0.8,
+      "fuelType": "Gasolina",
+      "valves": 4,
+      "cylinders": 2,
+      "synchronism": "Engrenagens",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://pt.wikipedia.org/wiki/Gurgel",
+        "https://www.lexicarbrasil.com.br/gurgel/",
+        "https://guiacarros.com.br/catalogo/gurgel/br-800"
+      ],
+      "review": "acionamento do comando por engrenagens deduzido do projeto derivado do boxer VW; não confirmado em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "X-12",
+      "generation": 1,
+      "manufacturer": "gurgel",
+      "engine": "vw-1.6-8v-boxer-gasolina",
+      "power": 60,
+      "torque": 12,
+      "layout": "Longitudinal traseiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1980,
+      "manufacturingPeriodEnd": 1988,
+      "description": "Jipe de fibra de vidro com motor VW 1600 refrigerado a ar, também nas versões TR e Caribe e com opção a álcool.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/gurgel-x-12-16-1981",
+        "https://guiacarros.com.br/ficha-carro/gurgel-x-12-16-1986",
+        "https://www.lexicarbrasil.com.br/gurgel/",
+        "https://guiacarros.com.br/catalogo/gurgel/x-12"
+      ]
+    },
+    {
+      "model": "Tocantins",
+      "generation": 1,
+      "manufacturer": "gurgel",
+      "engine": "vw-1.6-8v-boxer-gasolina",
+      "power": 50,
+      "torque": 10,
+      "layout": "Longitudinal traseiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1988,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Sucessor do X-12, nas versões L, TR e Caribe.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/gurgel-tocantins-l-16-1989",
+        "https://guiacarros.com.br/ficha-carro/gurgel-tocantins-tr-16-1991",
+        "https://www.lexicarbrasil.com.br/gurgel/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/24/models"
+      ]
+    },
+    {
+      "model": "XEF",
+      "generation": 1,
+      "manufacturer": "gurgel",
+      "engine": "vw-1.6-8v-boxer-gasolina",
+      "power": 65,
+      "torque": 11.7,
+      "layout": "Longitudinal traseiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1983,
+      "manufacturingPeriodEnd": 1986,
+      "description": "Carro urbano de três lugares lado a lado, com motor VW 1600 traseiro.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/gurgel-xef-16-1984",
+        "https://www.lexicarbrasil.com.br/gurgel/",
+        "https://guiacarros.com.br/catalogo/gurgel/xef"
+      ],
+      "review": "o Lexicar cita 54 cv no protótipo de 1981"
+    },
+    {
+      "model": "Carajás",
+      "generation": 1,
+      "manufacturer": "gurgel",
+      "engine": "vw-1.8-8v-ap-gasolina",
+      "power": 85,
+      "torque": 14.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1984,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Jipe com motor dianteiro 1.8 e câmbio traseiro, também nas versões Vip e quatro portas.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/gurgel-carajas-18-1988",
+        "https://www.lexicarbrasil.com.br/gurgel/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/24/models"
+      ]
+    },
+    {
+      "model": "Carajás",
+      "generation": 1,
+      "manufacturer": "gurgel",
+      "engine": "vw-1.8-8v-ap-etanol",
+      "power": 92,
+      "torque": 15.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1984,
+      "manufacturingPeriodEnd": 1990,
+      "description": "Carajás 1.8 a álcool.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/gurgel-carajas-18-1986",
+        "https://guiacarros.com.br/ficha-carro/gurgel-carajas-18-1990",
+        "https://www.lexicarbrasil.com.br/gurgel/"
+      ]
+    },
+    {
+      "model": "Carajás",
+      "generation": 1,
+      "manufacturer": "gurgel",
+      "engine": "vw-1.6-8v-ea827-diesel",
+      "power": 50,
+      "torque": 9.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1985,
+      "manufacturingPeriodEnd": 1988,
+      "description": "Carajás com o motor diesel 1.6 do Passat.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/gurgel-carajas-16-1986",
+        "https://guiacarros.com.br/ficha-carro/gurgel-carajas-16-1988",
+        "https://www.lexicarbrasil.com.br/gurgel/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/24/models"
+      ]
+    },
+    {
+      "model": "BR-800",
+      "generation": 1,
+      "manufacturer": "gurgel",
+      "engine": "gurgel-0.8-8v-enertron",
+      "power": 32,
+      "torque": 5.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1988,
+      "manufacturingPeriodEnd": 1989,
+      "description": "Primeiro carro urbano com motor de projeto da Gurgel, de dois cilindros e tração traseira.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/gurgel-br-800-08-1989",
+        "https://www.lexicarbrasil.com.br/gurgel/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/24/models"
+      ]
+    },
+    {
+      "model": "BR-800",
+      "generation": 1,
+      "manufacturer": "gurgel",
+      "engine": "gurgel-0.8-8v-enertron",
+      "power": 33,
+      "torque": 6.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1990,
+      "manufacturingPeriodEnd": 1991,
+      "description": "BR-800 e BR-800 SL recalibrados.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/gurgel-br-800-08-1990",
+        "https://guiacarros.com.br/ficha-carro/gurgel-br-800-08-1991",
+        "https://www.lexicarbrasil.com.br/gurgel/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/24/models"
+      ]
+    },
+    {
+      "model": "Motomachine",
+      "generation": 1,
+      "manufacturer": "gurgel",
+      "engine": "gurgel-0.8-8v-enertron",
+      "power": 34,
+      "torque": 6.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1993,
+      "description": "Dois lugares, com portas transparentes e teto removíveis.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/gurgel-motomachine-08-1991",
+        "https://www.lexicarbrasil.com.br/gurgel/",
+        "https://guiacarros.com.br/catalogo/gurgel/motomachine"
+      ]
+    },
+    {
+      "model": "Supermini",
+      "generation": 1,
+      "manufacturer": "gurgel",
+      "engine": "gurgel-0.8-8v-enertron",
+      "power": 36,
+      "torque": 6.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Substituto do BR-800, com entre-eixos maior.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/gurgel-supermini-sl-08-1992",
+        "https://www.lexicarbrasil.com.br/gurgel/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/24/models"
+      ]
+    }
+  ]
+}

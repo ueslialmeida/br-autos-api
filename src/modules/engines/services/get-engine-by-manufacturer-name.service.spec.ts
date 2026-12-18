@@ -14,14 +14,11 @@ describe('GetEngineByManufacturerNameService', () => {
       {
         code: 'ENG-001',
         displacement: 1.6,
-        power: 120,
-        torque: 150,
         fuelType: 'Gasolina',
         valves: 16,
         cylinders: 4,
         synchronism: 'Corrente',
         aspiration: 'Natural',
-        layout: 'Dianteiro',
         manufacturerId: 'mfr-1',
       },
     ];

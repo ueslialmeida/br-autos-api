@@ -1,0 +1,773 @@
+{
+  "engines": [
+    {
+      "key": "tritec-1.6-16v-sc",
+      "manufacturer": "tritec",
+      "code": "Tritec 1.6 16V Compressor",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Compressor",
+      "sources": ["https://en.wikipedia.org/wiki/Tritec_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "bmw-1.6-16v-n16",
+      "manufacturer": "bmw",
+      "code": "N16B16 1.6 16V (Prince)",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Prince_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "bmw-1.6-16v-n18",
+      "manufacturer": "bmw",
+      "code": "N14/N18 1.6 16V Turbo (Prince)",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Prince_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Cooper",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "tritec-1.6-16v-sc",
+      "power": 163,
+      "torque": 21,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Cooper S com compressor; motor Tritec fabricado em Campo Largo (PR).",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper/2002/s-1-6-16v-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "as fichas vão até 2008"
+    },
+    {
+      "model": "One",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n16",
+      "power": 98,
+      "torque": 15.6,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2013,
+      "description": "MINI One 1.6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-one-16-2011",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-one-16-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/one/2011/1-6-mec",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Cooper",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n16",
+      "power": 120,
+      "torque": 16.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Cooper 1.6 aspirado.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-16-2009",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-cabrio-16-2010",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper/2009/chilli-1-6-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "algumas fichas trazem 122 cv e 16 kgfm"
+    },
+    {
+      "model": "Cooper",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 175,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Cooper S 1.6 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-s-16-2009",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-cabrio-s-16-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper/2009/s-1-6-16v-turbo-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "a Mobiauto traz 26 kgfm"
+    },
+    {
+      "model": "Cooper",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 184,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Cooper S 1.6 turbo de 184 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-s-16-2012",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-e-3p-eletrico-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper/2010/s-camden-1-6-16v-turbo-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "John Cooper Works",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 211,
+      "torque": 26.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2014,
+      "description": "John Cooper Works 1.6 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-john-works-16-2011",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-roadster-john-works-16-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/john-cooper-works/2009/works-1-6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "algumas fichas trazem 28,5 kgfm"
+    },
+    {
+      "model": "Cooper",
+      "generation": 3,
+      "manufacturer": "mini",
+      "engine": "bmw-1.5-12v-b38",
+      "power": 136,
+      "torque": 22.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Cooper 1.5 de três cilindros, três ou cinco portas.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-15-2014",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-15-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper/2014/1-5-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "parte das fichas traz 23,5 kgfm"
+    },
+    {
+      "model": "Cooper",
+      "generation": 3,
+      "manufacturer": "mini",
+      "engine": "bmw-2.0-16v-b48",
+      "power": 192,
+      "torque": 28.6,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Cooper S 2.0 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-s-20-2014",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-s-20-2-portas-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper/2013/john-works-1-6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "as fichas trazem 28,5 a 30,6 kgfm"
+    },
+    {
+      "model": "John Cooper Works",
+      "generation": 3,
+      "manufacturer": "mini",
+      "engine": "bmw-2.0-16v-b48",
+      "power": 231,
+      "torque": 32.6,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2024,
+      "description": "John Cooper Works 2.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-john-works-20-2016",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-john-works-20-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/john-cooper-works/2016/works-2-0-aut-2p",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "John Cooper Works",
+      "generation": 3,
+      "manufacturer": "mini",
+      "engine": "bmw-2.0-16v-b48",
+      "power": 306,
+      "torque": 45.9,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2021,
+      "description": "John Cooper Works GP.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-john-works-gp-20-2021",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-country-se-all4-top-eletrico-2026",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "ficha única"
+    },
+    {
+      "model": "Cooper",
+      "generation": 4,
+      "manufacturer": "mini",
+      "engine": "bmw-2.0-16v-b48",
+      "power": 204,
+      "torque": 30.6,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2025,
+      "description": "Nova geração, Cooper S 2.0.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper/2023/5-portas-s-2-0-exclusive",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "John Cooper Works",
+      "generation": 4,
+      "manufacturer": "mini",
+      "engine": "bmw-2.0-16v-b48",
+      "power": 231,
+      "torque": 32.6,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2025,
+      "description": "John Cooper Works de nova geração.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-john-works-20-2016",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-john-works-20-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/john-cooper-works/2016/works-2-0-aut-2p",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Cooper Cabrio",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n16",
+      "power": 120,
+      "torque": 16.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Cooper Cabrio 1.6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-16-2009",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-cabrio-16-2010",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-cabrio/2012/cooper-1-6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "uma ficha traz 118 cv"
+    },
+    {
+      "model": "Cooper Cabrio",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 175,
+      "torque": 26,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Cooper S Cabrio 1.6 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-s-16-2009",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-cabrio-s-16-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-cabrio/2009/cooper-s-1-6-16v-turbo-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Cooper Cabrio",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 184,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Cooper S Cabrio de 184 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-s-16-2012",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-e-3p-eletrico-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-cabrio/2012/cooper-s-1-6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Cooper Cabrio",
+      "generation": 3,
+      "manufacturer": "mini",
+      "engine": "bmw-2.0-16v-b48",
+      "power": 192,
+      "torque": 28.6,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Cooper S Cabrio 2.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-s-20-2014",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-s-20-2-portas-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-cabrio/2010/john-works-1-6-mec",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Cooper Coupé",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n16",
+      "power": 122,
+      "torque": 16.3,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2012,
+      "description": "MINI Coupé 1.6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-16-2012",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-roadster-16-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-coupe/2012/cooper-1-6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "ficha única"
+    },
+    {
+      "model": "Cooper Coupé",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 184,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2014,
+      "description": "MINI Coupé S.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-s-16-2012",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-e-3p-eletrico-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-coupe/2012/cooper-1-6-s",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Cooper Coupé",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 211,
+      "torque": 28.6,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Coupé John Cooper Works.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-john-works-16-2011",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-roadster-john-works-16-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-coupe/2014/john-cooper-works-coupe-1-6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "ficha única"
+    },
+    {
+      "model": "Cooper Roadster",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 184,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2014,
+      "description": "MINI Roadster S.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-s-16-2012",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-e-3p-eletrico-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-roadster/2013/cooper-s-top-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Cooper Roadster",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 211,
+      "torque": 28.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Roadster John Cooper Works.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-john-works-16-2011",
+        "https://guiacarros.com.br/ficha-carro/mini-cooper-roadster-john-works-16-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-roadster/2012/1-6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Clubman",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n16",
+      "power": 122,
+      "torque": 16.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Clubman 1.6.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/mini/clubman/2012/cooper-1-6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "ficha única"
+    },
+    {
+      "model": "Clubman",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 175,
+      "torque": 24,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Clubman S 1.6 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-clubman-s-16-2009",
+        "https://guiacarros.com.br/ficha-carro/mini-clubman-s-16-2011",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/clubman/2008/cooper-1-6-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Clubman",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 184,
+      "torque": 26.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Clubman S de 184 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-clubman-hampton-16-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/clubman/2012/cooper-1-6-s-hampton-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "a ficha do Guia Carros traz 24,5 kgfm"
+    },
+    {
+      "model": "Clubman",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-2.0-16v-b48",
+      "power": 192,
+      "torque": 28.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Segunda geração, Cooper S Clubman.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-clubman-s-20-2016",
+        "https://guiacarros.com.br/ficha-carro/mini-clubman-s-20-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/clubman/2012/1-6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Clubman",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-2.0-16v-b48",
+      "power": 306,
+      "torque": 45.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Clubman John Cooper Works.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-clubman-john-cooper-works-all4-20-2020",
+        "https://guiacarros.com.br/ficha-carro/mini-clubman-john-cooper-works-all4-20-2022",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Countryman",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n16",
+      "power": 122,
+      "torque": 16.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Countryman 1.6.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-countryman/2011/cooper-pepper-1-6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "algumas fichas trazem 120 cv"
+    },
+    {
+      "model": "Countryman",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 184,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Countryman S e S ALL4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-countryman-s-all4-16-2011",
+        "https://guiacarros.com.br/ficha-carro/mini-countryman-s-16-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-countryman/2011/cooper-s-1-6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Countryman",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 218,
+      "torque": 28.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Countryman John Cooper Works.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-countryman-john-cooper-works-all4-16-2015",
+        "https://guiacarros.com.br/ficha-carro/mini-countryman-john-cooper-works-all4-16-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-countryman/2016/cooper-1-6-jcw-all4-4wd-aut-4p",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Countryman",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-1.5-12v-b38",
+      "power": 136,
+      "torque": 22.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Segunda geração, 1.5 de três cilindros.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-countryman-15-2017",
+        "https://guiacarros.com.br/ficha-carro/mini-countryman-s-e-all4-exclusive-15-2024",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-countryman/2017/cooper-1-5-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Countryman",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-2.0-16v-b48",
+      "power": 192,
+      "torque": 28.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Countryman S 2.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-countryman-s-all4-20-2017",
+        "https://guiacarros.com.br/ficha-carro/mini-countryman-s-all4-20-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-countryman/2012/s-all4-1-6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Countryman",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-2.0-16v-b48",
+      "power": 231,
+      "torque": 35.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2019,
+      "description": "Countryman John Cooper Works.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-countryman-john-cooper-works-all4-20-2018",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/cooper-countryman/2017/cooper-2-0-jcw-all4-4wd-aut-4p",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Countryman",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-2.0-16v-b48",
+      "power": 306,
+      "torque": 45.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2024,
+      "description": "John Cooper Works de 306 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-countryman-john-cooper-works-all4-20-2021",
+        "https://guiacarros.com.br/ficha-carro/mini-countryman-john-cooper-works-all4-20-2026",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    },
+    {
+      "model": "Countryman",
+      "generation": 2,
+      "manufacturer": "mini",
+      "engine": "bmw-1.5-12v-b38-hibrido",
+      "power": 224,
+      "torque": 22.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Countryman S E híbrido plug-in. Potência combinada; torque do motor a combustão.",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"],
+      "review": "o torque combinado é 39,3 kgfm"
+    },
+    {
+      "model": "Countryman",
+      "generation": 3,
+      "manufacturer": "mini",
+      "engine": "bmw-2.0-16v-b48",
+      "power": 317,
+      "torque": 40.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Terceira geração, John Cooper Works.",
+      "sources": ["https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"]
+    },
+    {
+      "model": "Paceman",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 184,
+      "torque": 24.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Paceman S, SUV de três portas.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-paceman-s-all4-16-2013",
+        "https://guiacarros.com.br/ficha-carro/mini-paceman-s-16-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/paceman/2014/cooper-1-6-s-all4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ],
+      "review": "a Mobiauto traz 26,5 kgfm"
+    },
+    {
+      "model": "Paceman",
+      "generation": 1,
+      "manufacturer": "mini",
+      "engine": "bmw-1.6-16v-n18",
+      "power": 218,
+      "torque": 28.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Paceman John Cooper Works.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/mini-paceman-john-cooper-works-all4-16-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/mini/paceman/2013/s-1-6-16v-184cv-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/156/models"
+      ]
+    }
+  ]
+}

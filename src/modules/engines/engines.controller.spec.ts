@@ -44,7 +44,16 @@ describe('EnginesController', () => {
   it('deve criar um motor e retornar status 201', async () => {
     const { controller, services } = makeController();
     const req = {
-      body: { code: 'ENG-001', name: 'Motor 1' },
+      body: {
+        code: 'ENG-001',
+        displacement: 1.6,
+        fuelType: 'Flex',
+        valves: 16,
+        cylinders: 4,
+        synchronism: 'Corrente',
+        aspiration: 'Turbo',
+        manufacturerId: '550e8400-e29b-41d4-a716-446655440000',
+      },
     } as Request;
     const res = makeResponseMock();
 
@@ -60,6 +69,21 @@ describe('EnginesController', () => {
       status: 'success',
       data: createdEngine,
     });
+  });
+
+  it('deve lançar ZodError quando o body for inválido no create e no update', async () => {
+    const { controller, services } = makeController();
+    const res = makeResponseMock();
+    const params = { id: '00000000-0000-0000-0000-000000000000' };
+
+    await expect(controller.create({ body: { code: 'ENG-001' } } as Request, res)).rejects.toThrow(
+      ZodError,
+    );
+    await expect(
+      controller.update({ params, body: { cylinders: 0 } } as unknown as Request, res),
+    ).rejects.toThrow(ZodError);
+    expect(services.createEngineService.execute).not.toHaveBeenCalled();
+    expect(services.updateEngineService.execute).not.toHaveBeenCalled();
   });
 
   it('deve listar motores com paginação padrão e retornar status 200', async () => {
@@ -123,7 +147,7 @@ describe('EnginesController', () => {
         manufacturerName: 'Volkswagen',
         page: '2',
         limit: '10',
-        sortBy: 'power',
+        sortBy: 'displacement',
         order: 'desc',
       },
     } as unknown as Request;
@@ -155,7 +179,7 @@ describe('EnginesController', () => {
       {
         page: 2,
         limit: 10,
-        sortBy: 'power',
+        sortBy: 'displacement',
         order: 'desc',
       },
     );
@@ -277,7 +301,7 @@ describe('EnginesController', () => {
     const { controller, services } = makeController();
     const req = {
       params: { id: '00000000-0000-0000-0000-000000000000' },
-      body: { name: 'Motor Atualizado' },
+      body: { code: 'ENG-002' },
     } as unknown as Request;
     const res = makeResponseMock();
 

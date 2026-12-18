@@ -1,0 +1,2407 @@
+{
+  "engines": [
+    {
+      "key": "porsche-3.6-12v-m64",
+      "manufacturer": "porsche",
+      "code": "M64 3.6 12V (arrefecido a ar)",
+      "displacement": 3.6,
+      "fuelType": "Gasolina",
+      "valves": 12,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-3.6-24v-m96",
+      "manufacturer": "porsche",
+      "code": "M96/M97 3.6 24V",
+      "displacement": 3.6,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-3.8-24v-m97",
+      "manufacturer": "porsche",
+      "code": "M97/MA1 3.8 24V",
+      "displacement": 3.8,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-3.6-24v-turbo-mezger",
+      "manufacturer": "porsche",
+      "code": "Mezger 3.6 24V Biturbo",
+      "displacement": 3.6,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-3.8-24v-turbo",
+      "manufacturer": "porsche",
+      "code": "MA1 3.8 24V Biturbo",
+      "displacement": 3.8,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-3.0-24v-9a2-turbo",
+      "manufacturer": "porsche",
+      "code": "9A2 3.0 24V Biturbo",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-3.7-24v-9a2-turbo",
+      "manufacturer": "porsche",
+      "code": "9A2 3.7 24V Biturbo",
+      "displacement": 3.7,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-3.6-24v-t-hybrid",
+      "manufacturer": "porsche",
+      "code": "3.6 24V T-Hybrid",
+      "displacement": 3.6,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-4.0-24v-gt3",
+      "manufacturer": "porsche",
+      "code": "MDG 4.0 24V",
+      "displacement": 4,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-2.5-24v-m96",
+      "manufacturer": "porsche",
+      "code": "M96 2.5 24V",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-2.7-24v-m96",
+      "manufacturer": "porsche",
+      "code": "M96/M97 2.7 24V",
+      "displacement": 2.7,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-3.2-24v-m96",
+      "manufacturer": "porsche",
+      "code": "M96 3.2 24V",
+      "displacement": 3.2,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-2.9-24v-ma1",
+      "manufacturer": "porsche",
+      "code": "MA1 2.9 24V",
+      "displacement": 2.9,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-3.4-24v-ma1",
+      "manufacturer": "porsche",
+      "code": "MA1 3.4 24V",
+      "displacement": 3.4,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-2.0-16v-718",
+      "manufacturer": "porsche",
+      "code": "9A2 2.0 16V Turbo boxer",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-2.5-16v-718",
+      "manufacturer": "porsche",
+      "code": "9A2 2.5 16V Turbo boxer",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_flat-six_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-5.4-32v-v8",
+      "manufacturer": "porsche",
+      "code": "M28 V8 5.4 32V",
+      "displacement": 5.4,
+      "fuelType": "Gasolina",
+      "valves": 32,
+      "cylinders": 8,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_928"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-3.0-16v-m44",
+      "manufacturer": "porsche",
+      "code": "M44/43 3.0 16V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_968"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-4.5-32v-v8",
+      "manufacturer": "porsche",
+      "code": "M48 V8 4.5 32V",
+      "displacement": 4.5,
+      "fuelType": "Gasolina",
+      "valves": 32,
+      "cylinders": 8,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_Cayenne"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-4.5-32v-v8-turbo",
+      "manufacturer": "porsche",
+      "code": "M48 V8 4.5 32V Biturbo",
+      "displacement": 4.5,
+      "fuelType": "Gasolina",
+      "valves": 32,
+      "cylinders": 8,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_Cayenne"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-4.8-32v-v8",
+      "manufacturer": "porsche",
+      "code": "M48 V8 4.8 32V",
+      "displacement": 4.8,
+      "fuelType": "Gasolina",
+      "valves": 32,
+      "cylinders": 8,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_Cayenne"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-4.8-32v-v8-turbo",
+      "manufacturer": "porsche",
+      "code": "M48 V8 4.8 32V Biturbo",
+      "displacement": 4.8,
+      "fuelType": "Gasolina",
+      "valves": 32,
+      "cylinders": 8,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_Cayenne"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-3.6-24v-v6",
+      "manufacturer": "porsche",
+      "code": "M46 V6 3.6 24V",
+      "displacement": 3.6,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_Panamera"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-3.6-24v-v6-turbo",
+      "manufacturer": "porsche",
+      "code": "V6 3.6 24V Biturbo",
+      "displacement": 3.6,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_Macan"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "porsche-3.0-24v-v6-turbo",
+      "manufacturer": "porsche",
+      "code": "V6 3.0 24V Biturbo",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Porsche_Macan"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "911",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-12v-m64",
+      "power": 250,
+      "torque": 31.6,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1993,
+      "description": "911 Carrera 2 e 4 (964).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-4-36-1992",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ],
+      "review": "importação anterior à representação oficial atual; confirmar"
+    },
+    {
+      "model": "911",
+      "generation": 4,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-12v-m64",
+      "power": 286,
+      "torque": 34.7,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1998,
+      "description": "911 Carrera (993), último arrefecido a ar; algumas fichas trazem 285 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-36-1995",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-4-36-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ],
+      "review": "importação anterior à representação oficial atual; confirmar"
+    },
+    {
+      "model": "911",
+      "generation": 5,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-24v-m96",
+      "power": 320,
+      "torque": 37,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2004,
+      "description": "911 Carrera (996) 3.6.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2002/targa-4-coupe-3-6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 5,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-24v-turbo-mezger",
+      "power": 420,
+      "torque": 57.1,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2005,
+      "description": "911 Turbo (996).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-36-2001",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-targa-4s-30-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2000/turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 5,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-24v-turbo-mezger",
+      "power": 420,
+      "torque": 57.1,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2005,
+      "description": "911 Turbo Cabriolet (996).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-36-2001",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-targa-4s-30-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911-cabriolet/2002/911-carrera-cabriolet-3-6-320hp",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 6,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-24v-m96",
+      "power": 345,
+      "torque": 39.8,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2012,
+      "description": "911 Carrera (997) 3.6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-cabriolet-carrera-36-2009",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 6,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.8-24v-m97",
+      "power": 355,
+      "torque": 40.7,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2008,
+      "description": "911 Carrera S (997).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-s-38-2005",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-s-38-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2002/carrera-s-coupe",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 6,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.8-24v-m97",
+      "power": 385,
+      "torque": 42.8,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2012,
+      "description": "911 Carrera S (997.2).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-cabriolet-carrera-s-38-2010",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-30-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2020/carrera",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 6,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-24v-turbo-mezger",
+      "power": 480,
+      "torque": 63.2,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2009,
+      "description": "911 Turbo (997).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-36-2007",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-4-gts-30-2025",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2007/turbo-coupe",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 6,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.8-24v-turbo",
+      "power": 500,
+      "torque": 66.2,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2012,
+      "description": "911 Turbo (997.2).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-38-2010",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-gt3-40-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2009/turbo-3-8-pdk-10",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 6,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.8-24v-turbo",
+      "power": 530,
+      "torque": 71.3,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2013,
+      "description": "911 Turbo S (997.2).",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2011/turbo-s-coupe-3-8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 7,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.8-24v-m97",
+      "power": 400,
+      "torque": 44.9,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2016,
+      "description": "911 Carrera S (991).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-s-38-2012",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-targa-4s-38-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2012/carrera-s-3-8-coupe",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 7,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.8-24v-m97",
+      "power": 400,
+      "torque": 44.9,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2016,
+      "description": "911 Carrera S Cabriolet (991).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-s-38-2012",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-targa-4s-38-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911-cabriolet/2012/4s-cabriolet-4-3-6-3-8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 7,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.8-24v-m97",
+      "power": 430,
+      "torque": 44.9,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2016,
+      "description": "911 Carrera GTS (991).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-gts-38-2015",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-gts-38-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2015/3-8-carrera-gts-pdk",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 7,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.8-24v-turbo",
+      "power": 520,
+      "torque": 67.3,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2016,
+      "description": "911 Turbo (991).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-38-2013",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-gt3-rs-40-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2014/3-8-turbo-pdk",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 7,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.8-24v-turbo",
+      "power": 560,
+      "torque": 71.4,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2017,
+      "description": "911 Turbo S (991).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-s-38-2014",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-cabriolet-turbo-s-38-2014",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2014/turbo-s-3-8-pdk",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 7,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-24v-9a2-turbo",
+      "power": 370,
+      "torque": 45.9,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2019,
+      "description": "911 Carrera (991.2), agora turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-30-2017",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-targa-4-30-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2016/3-0-carrera",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 7,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-24v-9a2-turbo",
+      "power": 370,
+      "torque": 45.9,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2019,
+      "description": "911 Carrera Cabriolet (991.2).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-30-2017",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-targa-4-30-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911-cabriolet/2016/911-3-0-carrera-cabriolet",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 7,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-24v-9a2-turbo",
+      "power": 420,
+      "torque": 51,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2019,
+      "description": "911 Carrera S (991.2).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-36-2001",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-targa-4s-30-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2000/turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 7,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-24v-9a2-turbo",
+      "power": 420,
+      "torque": 51,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2019,
+      "description": "911 Carrera S Cabriolet (991.2).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-36-2001",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-targa-4s-30-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911-cabriolet/2002/911-carrera-cabriolet-3-6-320hp",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 7,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-24v-9a2-turbo",
+      "power": 450,
+      "torque": 56.1,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2019,
+      "description": "911 Carrera GTS (991.2).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-targa-4-gts-30-2016",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-cabriolet-carrera-s-30-2024-0350729-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/1997/gt2-street-version",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 7,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.8-24v-turbo",
+      "power": 540,
+      "torque": 72.4,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2019,
+      "description": "911 Turbo (991.2).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-38-2017",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-cabriolet-turbo-38-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2018/3-8-turbo-coupe-4wd-pdk",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 7,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.8-24v-turbo",
+      "power": 580,
+      "torque": 76.5,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2019,
+      "description": "911 Turbo S (991.2).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-cabriolet-turbo-s-38-2017",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-cabriolet-turbo-37-2024",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2018/3-8-turbo-s-coupe-4wd-pdk",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 7,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.0-24v-gt3",
+      "power": 500,
+      "torque": 46.9,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2019,
+      "description": "911 GT3 (991.2).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-38-2010",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-gt3-40-2019",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2009/turbo-3-8-pdk-10",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 8,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-24v-9a2-turbo",
+      "power": 385,
+      "torque": 45.9,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2026,
+      "description": "911 Carrera (992).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-cabriolet-carrera-s-38-2010",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-30-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2020/carrera",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 8,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-24v-9a2-turbo",
+      "power": 450,
+      "torque": 54,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2024,
+      "description": "911 Carrera S (992).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-targa-4-gts-30-2016",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-cabriolet-carrera-s-30-2024-0350729-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/1997/gt2-street-version",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 8,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-24v-9a2-turbo",
+      "power": 480,
+      "torque": 58.1,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2022,
+      "manufacturingPeriodEnd": 2025,
+      "description": "911 Carrera GTS (992).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-36-2007",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-4-gts-30-2025",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2007/turbo-coupe",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 8,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-24v-9a2-turbo",
+      "power": 401,
+      "torque": 45.9,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2025,
+      "description": "911 Carrera (992.2).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-t-cabriolet-30-2025",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-t-cabriolet-30-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2025/carrera-t",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 8,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-24v-9a2-turbo",
+      "power": 385,
+      "torque": 45.9,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2024,
+      "description": "911 Carrera Cabriolet (992).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-cabriolet-carrera-s-38-2010",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-30-2026",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 8,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.7-24v-9a2-turbo",
+      "power": 580,
+      "torque": 76.5,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2024,
+      "description": "911 Turbo (992).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-cabriolet-turbo-s-38-2017",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-cabriolet-turbo-37-2024",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2018/3-8-turbo-s-coupe-4wd-pdk",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 8,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.7-24v-9a2-turbo",
+      "power": 650,
+      "torque": 81.6,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2024,
+      "description": "911 Turbo S (992).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-s-37-2021",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-cabriolet-turbo-s-37-2024",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 8,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.0-24v-gt3",
+      "power": 510,
+      "torque": 47.9,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2022,
+      "manufacturingPeriodEnd": 2024,
+      "description": "911 GT3 (992).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-gt3-40-2022",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 8,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.0-24v-gt3",
+      "power": 525,
+      "torque": 47.4,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2023,
+      "description": "911 GT3 RS.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-gt3-rs-40-2023",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-gt3-rs-40-2024",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 8,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-24v-t-hybrid",
+      "power": 541,
+      "torque": 62.2,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2025,
+      "description": "911 Carrera GTS T-Hybrid.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-gts-coupe-36-992-hib-2025",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-carrera-gts-cabriolet-36-992-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/911/2025/carrera-gts",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "911",
+      "generation": 8,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-24v-t-hybrid",
+      "power": 711,
+      "torque": 81.6,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2026,
+      "description": "911 Turbo S T-Hybrid.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-s-cabriolet-36-24v-992-2026",
+        "https://guiacarros.com.br/ficha-carro/porsche-911-turbo-s-coupe-36-24v-992-2026",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "928",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-5.4-32v-v8",
+      "power": 350,
+      "torque": 51,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1995,
+      "description": "928 GTS V8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-928-gts-54-v8-1992",
+        "https://guiacarros.com.br/ficha-carro/porsche-928-gts-54-v8-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ],
+      "review": "importação anterior à representação oficial atual; confirmar"
+    },
+    {
+      "model": "968",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-16v-m44",
+      "power": 240,
+      "torque": 31.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1995,
+      "description": "968 3.0 de quatro cilindros.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-968-cabrio-30-1994",
+        "https://guiacarros.com.br/ficha-carro/porsche-968-30-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ],
+      "review": "importação anterior à representação oficial atual; confirmar"
+    },
+    {
+      "model": "Boxster",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-2.5-24v-m96",
+      "power": 204,
+      "torque": 25,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Boxster 2.5.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-25-1997",
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-25-2003",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/boxster/1997/2-4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Boxster",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.2-24v-m96",
+      "power": 252,
+      "torque": 31.1,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2004,
+      "description": "Boxster S 3.2.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-s-32-2002",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/boxster/2000/s-3-2",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Boxster",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "porsche-2.7-24v-m96",
+      "power": 240,
+      "torque": 27.5,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Boxster 2.7.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-27-2005",
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-27-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/boxster/1999/2-7",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Boxster",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.2-24v-m96",
+      "power": 280,
+      "torque": 32.6,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Boxster S 3.2.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-s-32-2005",
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-s-32-2009",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Boxster",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "porsche-2.9-24v-ma1",
+      "power": 255,
+      "torque": 29.5,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Boxster 2.9.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-29-2010",
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-29-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/boxster/2010/2-9",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Boxster",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.4-24v-ma1",
+      "power": 310,
+      "torque": 36.7,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Boxster S 3.4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-s-34-2010",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Boxster",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "porsche-2.7-24v-m96",
+      "power": 265,
+      "torque": 28.6,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Boxster 2.7 (981).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-27-2013",
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-27-2016",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ],
+      "review": "motor 2.7 da geração 981 é de outra família; revisar"
+    },
+    {
+      "model": "Boxster",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.4-24v-ma1",
+      "power": 315,
+      "torque": 36.7,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Boxster S (981).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-s-34-2013",
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-s-34-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/boxster/2012/3-4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Boxster",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.4-24v-ma1",
+      "power": 330,
+      "torque": 37.7,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Boxster GTS (981).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-gts-34-2014",
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-gts-34-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/boxster/2015/3-4-gts-pdk",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Boxster",
+      "generation": 4,
+      "manufacturer": "porsche",
+      "engine": "porsche-2.0-16v-718",
+      "power": 300,
+      "torque": 38.7,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2024,
+      "description": "718 Boxster 2.0 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-20-2017",
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-20-2024",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/718-boxster/2016/boxster-2-0-300cv",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Boxster",
+      "generation": 4,
+      "manufacturer": "porsche",
+      "engine": "porsche-2.5-16v-718",
+      "power": 350,
+      "torque": 42.8,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2021,
+      "description": "718 Boxster S.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-s-25-2017",
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-s-25-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/718-boxster/2017/boxster-2-5-s",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Boxster",
+      "generation": 4,
+      "manufacturer": "porsche",
+      "engine": "porsche-2.5-16v-718",
+      "power": 365,
+      "torque": 43.8,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "718 Boxster GTS.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-gts-25-turbo-2018",
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-gts-25-turbo-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/718-boxster/2019/boxster-2-5-gts-pdk",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Boxster",
+      "generation": 4,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.0-24v-gt3",
+      "power": 400,
+      "torque": 42.8,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2025,
+      "description": "718 Boxster GTS 4.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-gts-40-2021",
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-gts-40-2025",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Boxster",
+      "generation": 4,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.0-24v-gt3",
+      "power": 420,
+      "torque": 43.8,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Conversível",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2023,
+      "description": "718 Spyder.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-spyder-40-2021",
+        "https://guiacarros.com.br/ficha-carro/porsche-boxster-spyder-40-2023",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayman",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-2.7-24v-m96",
+      "power": 245,
+      "torque": 27.8,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Cayman 2.7.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-27-2007",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayman/2006/2-7",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayman",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.4-24v-ma1",
+      "power": 295,
+      "torque": 34.6,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Cayman S 3.4.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayman/2006/s-3-4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayman",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-2.9-24v-ma1",
+      "power": 265,
+      "torque": 30.6,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Cayman 2.9.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-29-2009",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-29-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayman/2010/2-9",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayman",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.4-24v-ma1",
+      "power": 320,
+      "torque": 37.7,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Cayman S 3.4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-s-34-2009",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-s-34-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayman/2012/3-4-s-pdk",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayman",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "porsche-2.7-24v-m96",
+      "power": 275,
+      "torque": 29.6,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Cayman 2.7 (981).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-27-2015",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-27-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayman/2013/2-7-pdk",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ],
+      "review": "motor 2.7 da geração 981 é de outra família; revisar"
+    },
+    {
+      "model": "Cayman",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.4-24v-ma1",
+      "power": 325,
+      "torque": 37.7,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Cayman S (981).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-s-34-2015",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-s-34-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayman/2013/3-4-s",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayman",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.4-24v-ma1",
+      "power": 340,
+      "torque": 38.8,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Cayman GTS (981).",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-gts-34-2014",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-gts-34-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayman/2015/3-4-gts-pdk",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayman",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.8-24v-m97",
+      "power": 385,
+      "torque": 42.8,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Cayman GT4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-gt4-38-2015",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-gt4-38-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayman/2015/3-8-gt4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayman",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "porsche-2.0-16v-718",
+      "power": 300,
+      "torque": 38.7,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2024,
+      "description": "718 Cayman 2.0 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-20-2017",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-20-2024",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/718-cayman/2017/cayman-2-0",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayman",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "porsche-2.5-16v-718",
+      "power": 350,
+      "torque": 42.8,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2021,
+      "description": "718 Cayman S.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-s-25-2017",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-s-25-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/718-cayman/2017/cayman-s-2-5",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayman",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "porsche-2.5-16v-718",
+      "power": 365,
+      "torque": 43.8,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "718 Cayman GTS.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-gts-25-turbo-2018",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-gts-25-turbo-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/718-cayman/2018/cayman-2-5-gts-pdk",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayman",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.0-24v-gt3",
+      "power": 400,
+      "torque": 42.8,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2025,
+      "description": "718 Cayman GTS 4.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-gts-40-2021",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-gts-40-2025",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayman",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.0-24v-gt3",
+      "power": 500,
+      "torque": 45.9,
+      "layout": "Longitudinal traseiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2023,
+      "manufacturingPeriodEnd": 2024,
+      "description": "718 Cayman GT4 RS.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-gt4-rs-40-2023",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayman-gt4-rs-40-2024",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "vw-3.2-24v-vr6",
+      "power": 250,
+      "torque": 31.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Cayenne V6 3.2.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2002/4-5-v8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ],
+      "review": "algumas fichas trazem 247 cv"
+    },
+    {
+      "model": "Cayenne",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.5-32v-v8",
+      "power": 340,
+      "torque": 42.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Cayenne S 4.5 V8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-s-45-v8-2003",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-coupe-platinum-e-hybrid-30-v6-2023",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2018/3-0-v6-auto-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.5-32v-v8-turbo",
+      "power": 450,
+      "torque": 63.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Cayenne Turbo 4.5.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2002/turbo-4-5-v8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "vw-3.6-24v-vr6",
+      "power": 290,
+      "torque": 39.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Cayenne V6 3.6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-36-v6-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2007/3-6-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.8-32v-v8",
+      "power": 385,
+      "torque": 51,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Cayenne S 4.8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-s-48-v8-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2007/4-8-v8-s-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.8-32v-v8",
+      "power": 405,
+      "torque": 51,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Cayenne GTS 4.8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-gts-48-v8-2008",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-gts-48-v8-2010",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2008/gts-4-8-v8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.8-32v-v8-turbo",
+      "power": 500,
+      "torque": 71.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Cayenne Turbo 4.8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-turbo-48-v8-2007",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-coupe-gts-40-v8-2025",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2007/turbo-4-8-v8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "vw-3.6-24v-vr6",
+      "power": 300,
+      "torque": 40.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Segunda geração, V6 3.6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-36-v6-2011",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-platinum-edition-36-v6-2018",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2011/3-6-v6-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.8-32v-v8",
+      "power": 400,
+      "torque": 51,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Cayenne S 4.8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-s-48-v8-2011",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-s-48-v8-2013",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-24v-v6-turbo",
+      "power": 420,
+      "torque": 56,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2017,
+      "description": "Cayenne S e GTS 3.6 biturbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-s-36-v6-turbo-2015",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-s-36-v6-turbo-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2012/4-8-v8-gts-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-24v-v6-turbo",
+      "power": 440,
+      "torque": 61.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Cayenne GTS de 440 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-gts-36-v6-turbo-2016",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-s-29-v6-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2015/3-6-v6-gts-tiptronic-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.8-32v-v8-turbo",
+      "power": 520,
+      "torque": 76.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Cayenne Turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-turbo-48-v8-2016",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-turbo-48-v8-2018",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2015/4-8-v8-turbo-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.8-32v-v8-turbo",
+      "power": 570,
+      "torque": 81.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2017,
+      "description": "Cayenne Turbo S.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-turbo-s-48-v8-2015",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-turbo-s-48-v8-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2015/4-8-v8-turbo-s-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "audi-3.0-24v-ea839",
+      "power": 340,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2023,
+      "description": "Terceira geração, V6 3.0, SUV e Coupé.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-s-45-v8-2003",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-coupe-platinum-e-hybrid-30-v6-2023",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2018/3-0-v6-auto-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "audi-2.9-24v-ea839",
+      "power": 440,
+      "torque": 56.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2023,
+      "description": "Cayenne S 2.9, SUV e Coupé.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-gts-36-v6-turbo-2016",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-s-29-v6-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2015/3-6-v6-gts-tiptronic-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "audi-4.0-32v-v8-tfsi",
+      "power": 550,
+      "torque": 78.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2023,
+      "description": "Cayenne Turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-turbo-40-v8-2019",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-coupe-turbo-40-v8-2023",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2009/turbo-s-4-8-v8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "audi-3.0-24v-ea839",
+      "power": 353,
+      "torque": 51,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2024,
+      "description": "Cayenne 3.0 reestilizado.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-s-e-hybrid-30-v6-2024",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-coupe-s-e-hybrid-30-v6-2027",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ],
+      "review": "algumas fichas trazem 42,8 kgfm"
+    },
+    {
+      "model": "Cayenne",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "audi-4.0-32v-v8-tfsi",
+      "power": 474,
+      "torque": 61.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2024,
+      "manufacturingPeriodEnd": 2026,
+      "description": "Cayenne S V8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-s-40-v8-2024",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-coupe-s-40-v8-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/cayenne/2024/turbo-e-hybrid-4-0",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "audi-3.0-24v-ea839",
+      "power": 519,
+      "torque": 76.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2026,
+      "description": "Cayenne E-Hybrid de 519 cv. Híbrido plug-in. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-s-coupe-black-edition-30-v6-2026",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-s-black-edition-30-v6-2026",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Cayenne",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "audi-4.0-32v-v8-tfsi",
+      "power": 659,
+      "torque": 86.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Cayenne Turbo GT.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-coupe-turbo-gt-40-v8-2025",
+        "https://guiacarros.com.br/ficha-carro/porsche-cayenne-coupe-turbo-gt-40-v8-2027",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Macan",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "vw-2.0-16v-ea888-tsi",
+      "power": 237,
+      "torque": 35.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Macan 2.0 turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-20-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/macan/2015/2-0-pdk-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Macan",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "vw-2.0-16v-ea888-tsi",
+      "power": 252,
+      "torque": 37.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Macan 2.0 reestilizado.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-20-2018",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/macan/2019/2-0",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Macan",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "vw-2.0-16v-ea888-tsi",
+      "power": 265,
+      "torque": 40.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2022,
+      "description": "Macan 2.0 de 265 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-t-20-2022",
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-20-2024-0350559-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/macan/2022/t-2-0-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Macan",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-24v-v6-turbo",
+      "power": 340,
+      "torque": 46.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Macan S 3.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-s-30-v6-2014",
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-s-30-v6-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/macan/2015/3-0-v6-s-pdk-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Macan",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-24v-v6-turbo",
+      "power": 360,
+      "torque": 51,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Macan GTS.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-gts-30-v6-2017",
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-eletrico-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/macan/2017/3-0-v6-gts-pdk-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Macan",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-24v-v6-turbo",
+      "power": 400,
+      "torque": 56,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Macan Turbo 3.6.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-turbo-36-v6-2014",
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-turbo-36-v6-2018",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/macan/2015/3-6-v6-turbo-pdk-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Macan",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "audi-3.0-24v-ea839",
+      "power": 354,
+      "torque": 49,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Macan S de 354 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-s-30-v6-2020",
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-s-30-v6-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/macan/2019/3-0-s-24v-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ],
+      "review": "a Mobiauto traz 48,9 kgfm"
+    },
+    {
+      "model": "Macan",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "audi-2.9-24v-ea839",
+      "power": 380,
+      "torque": 53,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2026,
+      "description": "Macan S e GTS 2.9.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-gts-29-v6-2020",
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-s-29-v6-2025",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/macan/2023/s-2-9-bi-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Macan",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "audi-2.9-24v-ea839",
+      "power": 440,
+      "torque": 56.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2026,
+      "description": "Macan Turbo e GTS 2.9.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-gts-29-v6-2023",
+        "https://guiacarros.com.br/ficha-carro/porsche-macan-gts-29-v6-2026",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/macan/2020/gts-2-9-bi-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Panamera",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-24v-v6",
+      "power": 300,
+      "torque": 40.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Panamera V6 3.6.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/panamera/2011/3-6-v6-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Panamera",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.6-24v-v6",
+      "power": 310,
+      "torque": 40.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Panamera V6 de 310 cv.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-36-v6-2011",
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-edition-36-v6-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/panamera/2014/3-6-v6-pdk-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Panamera",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.8-32v-v8",
+      "power": 400,
+      "torque": 50.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Panamera S e 4S 4.8.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-s-48-v8-2010",
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-4s-48-v8-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/panamera/2009/4-8-4s-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Panamera",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-3.0-24v-v6-turbo",
+      "power": 420,
+      "torque": 53,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Panamera S 3.0 biturbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-s-30-v6-biturbo-2014",
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-s-30-v6-biturbo-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/panamera/2014/3-0-v6-turbo-s-pdk-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Panamera",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.8-32v-v8-turbo",
+      "power": 500,
+      "torque": 71.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Panamera Turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-turbo-48-v8-2010",
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-turbo-48-v8-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/panamera/2009/4-8-turbo-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Panamera",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.8-32v-v8-turbo",
+      "power": 520,
+      "torque": 71.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Panamera Turbo reestilizado.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-turbo-48-v8-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/panamera/2014/4-8-v8-turbo-pdk-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Panamera",
+      "generation": 1,
+      "manufacturer": "porsche",
+      "engine": "porsche-4.8-32v-v8-turbo",
+      "power": 570,
+      "torque": 76.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Panamera Turbo S.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-turbo-s-48-v8-2015",
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-turbo-s-48-v8-2016",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/panamera/2015/4-8-turbo-s",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Panamera",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "audi-3.0-24v-ea839",
+      "power": 330,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2023,
+      "description": "Segunda geração, V6 3.0.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-30-v6-2017",
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-sport-turismo-4-e-hybrid-29-v6-2023",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/panamera/2017/3-0-v6-pdk-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Panamera",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "audi-2.9-24v-ea839",
+      "power": 440,
+      "torque": 56.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Panamera 4S 2.9.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-gts-48-v8-2015",
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-4s-e-hybrid-29-v6-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/panamera/2017/2-9-v6-4s-executive-pdk-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Panamera",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "audi-4.0-32v-v8-tfsi",
+      "power": 550,
+      "torque": 78.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Panamera Turbo.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-turbo-40-v8-2017",
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-sport-turismo-turbo-40-v8-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/panamera/2012/4-8-turbo-s-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Panamera",
+      "generation": 2,
+      "manufacturer": "porsche",
+      "engine": "audi-4.0-32v-v8-tfsi",
+      "power": 680,
+      "torque": 86.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Turbo S E-Hybrid. Híbrido plug-in. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-turbo-40-hibrido-2025",
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-turbo-40-hibrido-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/panamera/2018/4-0-v8-turbo-s-e-hybrid-sport",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ],
+      "review": "a fonte traz 86,7 kgfm combinados"
+    },
+    {
+      "model": "Panamera",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "audi-2.9-24v-ea839",
+      "power": 353,
+      "torque": 51,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2025,
+      "description": "Terceira geração.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-4s-e-hybrid-29-v6-2025",
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-4s-e-hybrid-29-v6-2027",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ]
+    },
+    {
+      "model": "Panamera",
+      "generation": 3,
+      "manufacturer": "porsche",
+      "engine": "audi-4.0-32v-v8-tfsi",
+      "power": 680,
+      "torque": 94.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2025,
+      "description": "Turbo E-Hybrid da terceira geração. Potência e torque combinados.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-turbo-40-hibrido-2025",
+        "https://guiacarros.com.br/ficha-carro/porsche-panamera-turbo-40-hibrido-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/porsche/panamera/2018/4-0-v8-turbo-s-e-hybrid-sport",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/47/models"
+      ],
+      "review": "torque combinado"
+    }
+  ]
+}

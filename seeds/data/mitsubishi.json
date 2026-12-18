@@ -1,0 +1,2146 @@
+{
+  "engines": [
+    {
+      "key": "mitsubishi-1.6-16v-4g92",
+      "manufacturer": "mitsubishi",
+      "code": "4G92 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4G9_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/colt"
+      ],
+      "review": "acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "mitsubishi-1.8-16v-4g93",
+      "manufacturer": "mitsubishi",
+      "code": "4G93 1.8 16V",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4G9_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/lancer"
+      ],
+      "review": "acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "mitsubishi-2.0-16v-4g63-turbo",
+      "manufacturer": "mitsubishi",
+      "code": "4G63T 2.0 16V Turbo",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4G6_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/eclipse"
+      ],
+      "review": "acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "mitsubishi-2.0-16v-4g94",
+      "manufacturer": "mitsubishi",
+      "code": "4G94 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4G9_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-tr4"
+      ],
+      "review": "código do motor deduzido da cilindrada; acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "mitsubishi-2.0-16v-4g94-flex",
+      "manufacturer": "mitsubishi",
+      "code": "4G94 2.0 16V Flex",
+      "displacement": 2,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4G9_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-tr4"
+      ],
+      "review": "código do motor deduzido da cilindrada; acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "mitsubishi-2.4-16v-4g64",
+      "manufacturer": "mitsubishi",
+      "code": "4G64 2.4 16V",
+      "displacement": 2.4,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4G6_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/space-wagon"
+      ],
+      "review": "acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "mitsubishi-2.4-16v-4g64-flex",
+      "manufacturer": "mitsubishi",
+      "code": "4G64 2.4 16V Flex",
+      "displacement": 2.4,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4G6_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200"
+      ],
+      "review": "código do motor deduzido da cilindrada; acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "mitsubishi-2.4-16v-4g69",
+      "manufacturer": "mitsubishi",
+      "code": "4G69 2.4 16V",
+      "displacement": 2.4,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4G6_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/grandis"
+      ],
+      "review": "código do motor deduzido da cilindrada; acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "mitsubishi-2.0-16v-4b11",
+      "manufacturer": "mitsubishi",
+      "code": "4B11 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4B1_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/asx"
+      ]
+    },
+    {
+      "key": "mitsubishi-2.0-16v-4b11-flex",
+      "manufacturer": "mitsubishi",
+      "code": "4B11 2.0 16V Flex",
+      "displacement": 2,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4B1_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/asx"
+      ]
+    },
+    {
+      "key": "mitsubishi-2.0-16v-4b11-turbo",
+      "manufacturer": "mitsubishi",
+      "code": "4B11T 2.0 16V Turbo",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4B1_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/lancer"
+      ]
+    },
+    {
+      "key": "mitsubishi-2.4-16v-4b12",
+      "manufacturer": "mitsubishi",
+      "code": "4B12 2.4 16V",
+      "displacement": 2.4,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4B1_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/outlander"
+      ]
+    },
+    {
+      "key": "mitsubishi-2.4-16v-4b12-hibrido",
+      "manufacturer": "mitsubishi",
+      "code": "4B12 2.4 16V Híbrido",
+      "displacement": 2.4,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4B1_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/outlander",
+        "https://www.lexicarbrasil.com.br/mitsubishi/"
+      ]
+    },
+    {
+      "key": "mitsubishi-1.5-16v-4b40-turbo",
+      "manufacturer": "mitsubishi",
+      "code": "4B40 1.5 16V Turbo",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4B4_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/eclipse-cross"
+      ],
+      "review": "corrente citada só por um agregador de fichas"
+    },
+    {
+      "key": "mitsubishi-2.5-24v-6a13",
+      "manufacturer": "mitsubishi",
+      "code": "6A13 V6 2.5 24V",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_6A1_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/galant"
+      ],
+      "review": "acionamento por correia não confirmado na fonte"
+    },
+    {
+      "key": "mitsubishi-3.0-24v-6g72",
+      "manufacturer": "mitsubishi",
+      "code": "6G72 V6 3.0 24V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_6G7_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/eclipse"
+      ]
+    },
+    {
+      "key": "mitsubishi-3.0-24v-6g72-turbo",
+      "manufacturer": "mitsubishi",
+      "code": "6G72 V6 3.0 24V Biturbo",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_6G7_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/3000-gt"
+      ]
+    },
+    {
+      "key": "mitsubishi-3.0-24v-6b31",
+      "manufacturer": "mitsubishi",
+      "code": "6B31 V6 3.0 24V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_6B3_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/outlander"
+      ],
+      "review": "correia citada só por um agregador de fichas"
+    },
+    {
+      "key": "mitsubishi-3.5-24v-6g74",
+      "manufacturer": "mitsubishi",
+      "code": "6G74 V6 3.5 24V",
+      "displacement": 3.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_6G7_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full"
+      ]
+    },
+    {
+      "key": "mitsubishi-3.5-24v-6g74-flex",
+      "manufacturer": "mitsubishi",
+      "code": "6G74 V6 3.5 24V Flex",
+      "displacement": 3.5,
+      "fuelType": "Flex",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_6G7_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-sport"
+      ]
+    },
+    {
+      "key": "mitsubishi-3.8-24v-6g75",
+      "manufacturer": "mitsubishi",
+      "code": "6G75 V6 3.8 24V",
+      "displacement": 3.8,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_6G7_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full"
+      ]
+    },
+    {
+      "key": "mitsubishi-2.8-8v-4m40",
+      "manufacturer": "mitsubishi",
+      "code": "4M40 2.8 8V Diesel aspirado",
+      "displacement": 2.8,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4M4_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full"
+      ],
+      "review": "versão aspirada deduzida da potência de 80 cv; acionamento por corrente não confirmado em fonte aberta"
+    },
+    {
+      "key": "mitsubishi-2.8-8v-4m40-turbo",
+      "manufacturer": "mitsubishi",
+      "code": "4M40 2.8 8V Turbodiesel",
+      "displacement": 2.8,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4M4_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full"
+      ],
+      "review": "acionamento por corrente não confirmado em fonte aberta"
+    },
+    {
+      "key": "mitsubishi-3.2-16v-4m41",
+      "manufacturer": "mitsubishi",
+      "code": "4M41 3.2 16V Turbodiesel",
+      "displacement": 3.2,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4M4_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200"
+      ],
+      "review": "acionamento por corrente não confirmado em fonte aberta"
+    },
+    {
+      "key": "mitsubishi-2.2-16v-4n14",
+      "manufacturer": "mitsubishi",
+      "code": "4N14 2.2 16V Turbodiesel",
+      "displacement": 2.2,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4N1_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/outlander"
+      ],
+      "review": "corrente citada só por um agregador de fichas"
+    },
+    {
+      "key": "mitsubishi-2.4-16v-4n15",
+      "manufacturer": "mitsubishi",
+      "code": "4N15 2.4 16V Turbodiesel",
+      "displacement": 2.4,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4N1_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200"
+      ],
+      "review": "acionamento por corrente não confirmado na fonte"
+    },
+    {
+      "key": "mitsubishi-2.4-16v-4n16",
+      "manufacturer": "mitsubishi",
+      "code": "4N16 2.4 16V Biturbo Diesel",
+      "displacement": 2.4,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mitsubishi_4N1_engine",
+        "https://guiacarros.com.br/catalogo/mitsubishi/triton",
+        "https://www.lexicarbrasil.com.br/mitsubishi/"
+      ]
+    },
+    {
+      "key": "chrysler-2.0-16v-420a",
+      "manufacturer": "chrysler",
+      "code": "420A 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://guiacarros.com.br/catalogo/mitsubishi/eclipse"],
+      "review": "motor Chrysler 420A deduzido da cilindrada de 1.996 cm³; correia não confirmada em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Colt",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-1.6-16v-4g92",
+      "power": 113,
+      "torque": 14,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Colt GLXi 1.6 16V. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/colt",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-colt-glxi-16-1995",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-colt-glxi-16-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Colt GTi",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-1.8-16v-4g93",
+      "power": 140,
+      "torque": 17,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Colt GTi 1.8 16V. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/colt",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-colt-gti-18-1995",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-colt-gti-18-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Lancer",
+      "generation": 5,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-1.6-16v-4g92",
+      "power": 105,
+      "torque": 13.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Lancer GLX 1.6 16V com câmbio manual. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/lancer",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-glx-16-1994",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-glx-16-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Lancer",
+      "generation": 5,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-1.6-16v-4g92",
+      "power": 113,
+      "torque": 14,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Lancer GLX 1.6 16V automático. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/lancer",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-glx-16-at-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Lancer",
+      "generation": 5,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-1.6-16v-4g92",
+      "power": 115,
+      "torque": 14.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Lancer GLX 1.6 16V automático. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/lancer",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-glx-16-at-1997",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-glx-16-at-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Lancer GTi",
+      "generation": 5,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-1.8-16v-4g93",
+      "power": 140,
+      "torque": 17,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Lancer GTi e LS 1.8 16V. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/lancer",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-gti-18-1994",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-gti-18-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Galant",
+      "generation": 7,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.4-16v-4g64",
+      "power": 143,
+      "torque": 20.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Galant ES 2.4 16V. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/galant",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-galant-es-24-1994",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-galant-es-24-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Galant",
+      "generation": 8,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4g63",
+      "power": 136,
+      "torque": 18.1,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Galant 2.0 16V Super Saloon. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/galant",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-galant-super-saloon-20-1997",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-galant-super-saloon-20-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Galant",
+      "generation": 8,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.5-24v-6a13",
+      "power": 163,
+      "torque": 22.2,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Galant VR 2.5 V6. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/galant",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-galant-vr-25-v6-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ],
+      "review": "algumas fichas trazem 160 cv ou 22,7 kgfm"
+    },
+    {
+      "model": "Eclipse",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4g63",
+      "power": 140,
+      "torque": 17.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Eclipse GS 2.0 16V aspirado. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/eclipse",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-eclipse-gs-20-1992",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Eclipse",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4g63-turbo",
+      "power": 192,
+      "torque": 28,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Eclipse GS Turbo 2.0. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/eclipse",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-eclipse-gs-20-turbo-1991",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-eclipse-gs-20-turbo-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Eclipse",
+      "generation": 2,
+      "manufacturer": "mitsubishi",
+      "engine": "chrysler-2.0-16v-420a",
+      "power": 142,
+      "torque": 18.1,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Eclipse GS 2.0 aspirado da segunda geração. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/eclipse",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Eclipse",
+      "generation": 2,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4g63-turbo",
+      "power": 213,
+      "torque": 29.6,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Eclipse GST 2.0 turbo, manual ou automático. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/eclipse",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-eclipse-gst-20-turbo-at-1995",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-eclipse-gst-20-turbo-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Eclipse",
+      "generation": 3,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.0-24v-6g72",
+      "power": 203,
+      "torque": 28.3,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Eclipse GT 3.0 V6 24V. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/eclipse",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-eclipse-gt-30-v6-2000",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-eclipse-gt-30-v6-2001",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/eclipse/2000/gt-3-0-v6-24v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Eclipse",
+      "generation": 4,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.8-24v-6g75",
+      "power": 267,
+      "torque": 36,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Eclipse GT 3.8 V6. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/eclipse",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-eclipse-gt-38-v6-2007",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-eclipse-gt-38-v6-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/eclipse/2006/gt-3-8-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "3000 GT",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.0-24v-6g72-turbo",
+      "power": 300,
+      "torque": 42.2,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1994,
+      "description": "3000 GT VR-4 biturbo, com tração integral. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/3000-gt",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-3000-gt-vr-4-30-biturbo-1991",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "3000 GT",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.0-24v-6g72-turbo",
+      "power": 320,
+      "torque": 43.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Cupê",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 1998,
+      "description": "3000 GT VR-4 biturbo reestilizado, com tração integral. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/3000-gt",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-3000-gt-vr-4-30-biturbo-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ],
+      "review": "uma ficha de 1998 traz 300 cv"
+    },
+    {
+      "model": "Diamante",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.0-24v-6g72",
+      "power": 205,
+      "torque": 27.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1993,
+      "description": "Diamant LS 3.0 V6. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/diamante",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-diamante-ls-30-v6-1992",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Expo",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.4-16v-4g64",
+      "power": 138,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Expo SP Van e LRV Sport 2.4 (2,3 na denominação comercial). Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/expo",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-expo-sp-24-1992",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-expo-sp-24-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Space Wagon",
+      "generation": 2,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.4-16v-4g64",
+      "power": 138,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Space Wagon GLS e GLXi 2.4. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/space-wagon",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-space-wagon-glx-24-1995",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-space-wagon-glx-24-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Space Wagon",
+      "generation": 3,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.4-16v-4g64",
+      "power": 127,
+      "torque": 21.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2004,
+      "description": "Space Wagon GLXi 2.4 da nova série. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/space-wagon",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-space-wagon-glx-24-2001",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-space-wagon-glx-24-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Grandis",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.4-16v-4g69",
+      "power": 163,
+      "torque": 22,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Minivan",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Grandis 2.4 de sete lugares. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/grandis",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-grandis-24-2006",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-grandis-24-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/grandis/2005/2-4-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Airtrek",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.4-16v-4g64",
+      "power": 136,
+      "torque": 20.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Airtrek 2.4 4x4 automático. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/airtrek",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-airtrek-24-2003",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/airtrek/2003/4x4-2-4-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Airtrek",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.4-16v-4g69",
+      "power": 163,
+      "torque": 22.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Airtrek 2.4 MIVEC 4x4 automático. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/airtrek",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-airtrek-24-2006",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-airtrek-24-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Airtrek",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4g63-turbo",
+      "power": 202,
+      "torque": 30.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Airtrek 2.0 turbo 4x4. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/airtrek",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/airtrek/2007/4x4-2-0-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ],
+      "review": "o Guia Carros traz 240 cv; adotados os 202 cv da denominação da FIPE"
+    },
+    {
+      "model": "Lancer",
+      "generation": 8,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4b11",
+      "power": 160,
+      "torque": 20.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Lancer 2.0 16V: MT, HL, HLE, HL-T e GT, importado e depois feito em Catalão.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/lancer",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-gt-20-2011",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-hl-20-2019",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Lancer Sportback Ralliart",
+      "generation": 8,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4b11-turbo",
+      "power": 250,
+      "torque": 35,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Lancer Sportback Ralliart 2.0 turbo. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/lancer-sportback",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-sportback-ralliart-20-turbo-2011",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-sportback-ralliart-20-turbo-2013",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Lancer Evolution",
+      "generation": 6,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4g63-turbo",
+      "power": 280,
+      "torque": 39,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Lancer Evolution V e VI 2.0 turbo 4x4. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/lancer",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-evolution-vi-20-turbo-2001",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-evolution-vii-20-turbo-2002",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/lancer-evolution/2000/vi",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Lancer Evolution",
+      "generation": 7,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4g63-turbo",
+      "power": 280,
+      "torque": 39,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Lancer Evolution VII e VIII 2.0 turbo 4x4. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/lancer",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-evolution-vii-20-turbo-2002",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/lancer-evolution/2002/vii-2-0-16v-4x4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Lancer Evolution",
+      "generation": 9,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4g63-turbo",
+      "power": 290,
+      "torque": 40,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Lancer Evolution IX MR 2.0 turbo 4x4. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/lancer",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-evolution-ix-mr-20-turbo-2006",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/lancer-evolution/2007/ix-mr",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Lancer Evolution",
+      "generation": 10,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4b11-turbo",
+      "power": 295,
+      "torque": 37.3,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Lancer Evolution X 2.0 turbo 4x4, incluindo a Carbon Series. A série John Easton de 2015 chegou a 340 cv. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/lancer",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-evolution-x-20-turbo-2010",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-lancer-evolution-x-20-turbo-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/lancer-evolution/2010/x-2-0-16v-turbo-4x4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "L200",
+      "generation": 2,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.5-8v-4d56t",
+      "power": 84,
+      "torque": 20.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1998,
+      "description": "L200 2.5 turbodiesel, cabine simples ou dupla, importada.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-25-turbo-4x4-cd-1994",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-25-turbo-4x4-cd-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ],
+      "review": "potência de ficha de 1994"
+    },
+    {
+      "model": "L200",
+      "generation": 2,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.5-8v-4d56t",
+      "power": 87,
+      "torque": 20.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2000,
+      "description": "L200 GL e GLS 2.5 turbodiesel, feita em Catalão a partir de 1998.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-gls-25-turbo-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "L200",
+      "generation": 2,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.5-8v-4d56t",
+      "power": 100,
+      "torque": 23.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2000,
+      "manufacturingPeriodEnd": 2005,
+      "description": "L200 GLS e L 2.5 turbodiesel atualizada.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-gls-25-turbo-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "L200",
+      "generation": 2,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.5-8v-4d56t",
+      "power": 118,
+      "torque": 26.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2003,
+      "description": "L200 HPE 2.5 turbodiesel com intercooler. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-gls-hpe-25-turbo-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "L200",
+      "generation": 3,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.5-8v-4d56t",
+      "power": 121,
+      "torque": 26.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2003,
+      "manufacturingPeriodEnd": 2012,
+      "description": "L200 Sport, Outdoor, Savana e GL 2.5 turbodiesel. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-sport-gls-25-turbo-2003",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-gl-25-turbo-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/l200-triton-outdoor/2006/l-200-outdoor-gls-4x4-2-5-cab-dupla",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "L200",
+      "generation": 3,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.5-8v-4d56t",
+      "power": 141,
+      "torque": 30.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2012,
+      "description": "L200 Sport e Outdoor HPE 2.5 turbodiesel. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-sport-hpe-25-turbo-2004",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-outdoor-hpe-25-turbo-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/l200-triton-outdoor/2006/l-200-outdoor-hpe-4x4-2-5-aut-cab-dupla",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ],
+      "review": "motor registrado como 4D56 8V; a versão de 141 cv pode usar cabeçote de 16 válvulas"
+    },
+    {
+      "model": "L200 Triton",
+      "generation": 4,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.2-16v-4m41",
+      "power": 165,
+      "torque": 38.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2012,
+      "description": "L200 Triton HPE 3.2 turbodiesel. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-triton-hpe-32-turbo-at-2008",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-triton-xb-32-turbo-2012",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/l200-triton-sport/2008/l-200-triton-hpe-4x4-3-2-aut-cab-dupla",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "L200 Triton",
+      "generation": 4,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.2-16v-4m41",
+      "power": 170,
+      "torque": 35,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "L200 Triton GL, GLS, GLX e Savana 3.2 turbodiesel. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-triton-glx-32-turbo-2012",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-triton-gls-32-turbo-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/l200-triton-sport/2013/3-2-di-d-4x4-savana",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "L200 Triton",
+      "generation": 4,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.2-16v-4m41",
+      "power": 180,
+      "torque": 38,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2018,
+      "description": "L200 Triton 3.2 turbodiesel recalibrada: GL, GLX, GLS, HPE, Savana e Outdoor. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-triton-gl-32-turbo-2014",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-triton-glx-32-turbo-2018",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/l200-triton-sport/2014/3-2-did-h-hpe-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "L200 Triton",
+      "generation": 4,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.5-24v-6g74",
+      "power": 200,
+      "torque": 31.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2009,
+      "description": "L200 Triton HPE 3.5 V6 a gasolina. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-triton-hpe-35-v6-at-2008",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/l200-triton-sport/2008/l-200-triton-hpe-4x4-3-5-cab-dupla-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "L200 Triton",
+      "generation": 4,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.5-24v-6g74-flex",
+      "power": 205,
+      "torque": 33.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2017,
+      "description": "L200 Triton HPE 3.5 V6 flex. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-triton-hpe-35-v6-at-2011",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-triton-hpe-35-v6-at-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/l200-triton-sport/2010/l-200-triton-hpe-4x4-3-5-v6-flex-cab-dupla-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "L200 Triton",
+      "generation": 4,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.4-16v-4g64-flex",
+      "power": 142,
+      "torque": 22,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2018,
+      "description": "L200 Triton HLS, Chrome Edition e Outdoor 2.4 flex. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-triton-hls-24-flex-2013",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-triton-hls-chrome-edition-24-flex-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/l200-triton-sport/2013/2-4-hls-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "L200 Triton",
+      "generation": 5,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.4-16v-4n15",
+      "power": 190,
+      "torque": 43.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2025,
+      "description": "L200 Triton Sport e Outdoor 2.4 turbodiesel: GL, GLX, GLS, HPE, HPE-S, Savana e séries especiais. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/l200",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-triton-sport-hpe-24-turbo-at-2017",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-l200-triton-gl-24-2025",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/l200-triton-outdoor/2018/2-4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "L200 Triton",
+      "generation": 6,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.4-16v-4n16",
+      "power": 205,
+      "torque": 47.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2025,
+      "description": "Triton de sexta geração, biturbo diesel: GLS, HPE, HPE-S, Katana, Savana e Terra. Importada.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/triton",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-triton-hpe-s-24-cd-4x4-tb-diesel-aut-2025",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-triton-katana-24-cd-4x4-tb-diesel-aut-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/triton/2025/gl-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero",
+      "generation": 2,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.0-12v-6g72",
+      "power": 150,
+      "torque": 24.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Pajero GLS, GLX e GLZ 3.0 V6. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-gls-30-v6-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero",
+      "generation": 2,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.8-8v-4m40",
+      "power": 80,
+      "torque": 20.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Pajero GLX 2.8 diesel sem turbo. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-glx-28-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ],
+      "review": "ficha única de 1994"
+    },
+    {
+      "model": "Pajero",
+      "generation": 2,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.8-8v-4m40-turbo",
+      "power": 125,
+      "torque": 29.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Pajero GLZ, GLX e GLS 2.8 turbodiesel. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-gls-28-turbo-1994",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-gls-28-turbo-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero",
+      "generation": 2,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.5-24v-6g74",
+      "power": 202,
+      "torque": 31.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Pajero GLS 3.5 V6. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-gls-35-v6-1998",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-gls-35-v6-4-portas-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero",
+      "generation": 3,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.5-24v-6g74",
+      "power": 202,
+      "torque": 31.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2004,
+      "description": "Pajero GLS 3.5 V6. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-gls-35-v6-2-portas-2001",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-gls-35-v6-2004",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-full/2001/gls-4x4-3-5-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero",
+      "generation": 3,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.8-8v-4m40-turbo",
+      "power": 125,
+      "torque": 29.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Pajero GLS 2.8 turbodiesel. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-gls-28-turbo-2001",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-full/2001/gls-4x4-2-8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero",
+      "generation": 3,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.2-16v-4m41",
+      "power": 165,
+      "torque": 38,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Pajero GLS e HPE 3.2 turbodiesel. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-gls-32-turbo-2002",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-hpe-32-turbo-4-portas-2007",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-full/2001/4x4-3-2-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero",
+      "generation": 3,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.8-24v-6g75",
+      "power": 233,
+      "torque": 35.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Pajero HPE 3.8 V6, três ou cinco portas. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-hpe-38-v6-2-portas-2004",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-hpe-38-v6-2005",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-full/2004/hpe-3-8-5p",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero",
+      "generation": 4,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.2-16v-4m41",
+      "power": 165,
+      "torque": 38,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Pajero HPE e GLS 3.2 turbodiesel. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-hpe-32-turbo-2-portas-2007",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-gls-32-turbo-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-full/2007/3-2-di-d-3d-hpe-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero",
+      "generation": 4,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.2-16v-4m41",
+      "power": 200,
+      "torque": 44.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Pajero HPE 3.2 turbodiesel, incluindo a Legend Edition. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-hpe-32-turbo-4-portas-2013",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-legend-edition-32-turbo-2021",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-full/2021/3-2-di-d-hpe-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ],
+      "review": "as fichas trazem 49 kgfm de 2010 a 2012"
+    },
+    {
+      "model": "Pajero",
+      "generation": 4,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.8-24v-6g75",
+      "power": 233,
+      "torque": 35.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Pajero HPE 3.8 V6. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-full/2007/hpe-3-8-5p",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero",
+      "generation": 4,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.8-24v-6g75",
+      "power": 250,
+      "torque": 33.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Pajero HPE e GLS 3.8 V6, três ou cinco portas. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-full",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-hpe-38-v6-2-portas-2008",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-full-hpe-38-v6-2020",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-full/2008/3-8-v6-5d-hpe-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero iO",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-1.8-16v-4g93",
+      "power": 117,
+      "torque": 16.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Pajero iO 1.8 16V 4x4, três portas. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-io",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-io-18-at-1999",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-io-se-18-at-2001",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero TR4",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4g94",
+      "power": 131,
+      "torque": 18,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Pajero TR4 2.0 16V, chamado de TR4 no lançamento. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-tr4",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-tr4-20-4x4-2003",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-tr4-20-4x4-at-2006",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero TR4",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4g94-flex",
+      "power": 133,
+      "torque": 19,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2009,
+      "description": "TR4 2.0 flex 4x4. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-tr4",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-tr4-20-4x4-2009",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-tr4-20-4x4-at-2009",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero TR4",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4g94-flex",
+      "power": 140,
+      "torque": 22,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Pajero TR4 2.0 flex, 4x2 ou 4x4. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-tr4",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-tr4-20-4x4-2012",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-tr4-20-4x4-at-2015",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero Sport",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.0-24v-6g72",
+      "power": 177,
+      "torque": 26,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Pajero Sport 3.0 V6, 4x2 ou 4x4; algumas fichas de 2001 e 2002 trazem 181 cv. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-sport",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-30-v6-4x2-at-1998",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-hpe-30-v6-at-2005",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-sport/1998/4x2-3-0-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero Sport",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.8-8v-4m40-turbo",
+      "power": 125,
+      "torque": 29.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2004,
+      "description": "Pajero Sport 2.8 turbodiesel. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-sport",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-28-turbo-4x4-at-2000",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-28-turbo-4x4-at-2003",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-sport/2000/4x4-2-8",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero Sport",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.8-8v-4m40-turbo",
+      "power": 145,
+      "torque": 38,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Pajero Sport HPE 2.8 turbodiesel. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-sport",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-hpe-28-turbo-2004",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-hpe-28-turbo-2006",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-sport/2004/hpe-4x4-2-8-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero Sport",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.5-8v-4d56t",
+      "power": 141,
+      "torque": 30.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Pajero Sport HPE 2.5 turbodiesel. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-sport",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-hpe-25-turbo-4x4-at-2007",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-hpe-25-turbo-4x4-2007",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-sport/2006/hpe-4x4-2-5-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ],
+      "review": "motor registrado como 4D56 8V; pode usar cabeçote de 16 válvulas"
+    },
+    {
+      "model": "Pajero Sport",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.5-8v-4d56t",
+      "power": 150,
+      "torque": 30.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Pajero Sport HPE 2.5 turbodiesel recalibrado. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-sport",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-hpe-25-turbo-4x4-at-2010",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-hpe-25-turbo-4x4-2011",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ],
+      "review": "motor registrado como 4D56 8V; pode usar cabeçote de 16 válvulas"
+    },
+    {
+      "model": "Pajero Sport",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.5-24v-6g74",
+      "power": 200,
+      "torque": 31,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Pajero Sport HPE 3.5 V6 a gasolina. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-sport",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-hpe-35-v6-at-2007",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-sport/2006/hpe-4x4-3-5-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero Sport",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.5-24v-6g74-flex",
+      "power": 205,
+      "torque": 33.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Pajero Sport 3.5 V6 flex. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-sport",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-hpe-35-v6-at-2010",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-hpe-35-v6-at-2011",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-sport/2011/3-5-v6-flex-4x4-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero Sport",
+      "generation": 3,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.4-16v-4n15",
+      "power": 190,
+      "torque": 43.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2025,
+      "description": "Pajero Sport HPE, HPE-S e Legend 2.4 turbodiesel, importado da Tailândia.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-sport",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-hpe-24-turbo-2018",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-sport-hpe-24-2025",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-sport/2018/2-4-di-d-hpe-auto-4wd",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero Dakar",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.2-16v-4m41",
+      "power": 165,
+      "torque": 38.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Pajero Dakar 3.2 turbodiesel, depois nacionalizado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-dakar",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-dakar-32-turbo-2010",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-dakar-32-turbo-2013",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-dakar/2009/3-2-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero Dakar",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.2-16v-4m41",
+      "power": 170,
+      "torque": 34.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Pajero Dakar HPE 3.2 turbodiesel. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-dakar",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-dakar/2012/3-2-4wd-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero Dakar",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.5-24v-6g74-flex",
+      "power": 205,
+      "torque": 33.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Pajero Dakar 3.5 V6 flex; vendido como Pajero HPE a partir de 2016. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-dakar",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-dakar-hpe-35-v6-2011",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-pajero-dakar-hpe-35-v6-2015",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/pajero-dakar/2012/3-5-hpe-4wd-autflex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Pajero Dakar",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.2-16v-4m41",
+      "power": 180,
+      "torque": 38,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Pajero Dakar HPE 3.2 turbodiesel recalibrado; a partir de 2016 vendido apenas como Pajero (HPE, HPE-S, HD-S e Outdoor). Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero-dakar",
+        "https://guiacarros.com.br/catalogo/mitsubishi/pajero",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ],
+      "review": "fichas de 2014 trazem 35 kgfm"
+    },
+    {
+      "model": "ASX",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4b11",
+      "power": 160,
+      "torque": 20.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2018,
+      "description": "ASX 2.0 16V, 4x2 ou 4x4, importado e depois feito em Catalão.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/asx",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-asx-20-4x4-at-2011",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-asx-20-4x2-mt-2017",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/asx/2010/2-0-aut-4x2",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "ASX",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4b11-flex",
+      "power": 170,
+      "torque": 23,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2022,
+      "description": "ASX 2.0 flex: GLS, HPE, HPE-S e Outdoor. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/asx",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-asx-outdoor-20-4x2-at-2018",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-asx-gls-20-4x2-2022",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/asx/2019/2-0-hpe-fwd-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Outlander Sport",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4b11-flex",
+      "power": 170,
+      "torque": 23,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Outlander Sport GLS, HPE e HPE AWD 2.0 flex, derivado do ASX. Produzido em Catalão (GO).",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/outlander-sport",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-outlander-sport-hpe-20-4x4-2021",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-outlander-sport-black-edition-20-4x2-2022",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Eclipse Cross",
+      "generation": 1,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-1.5-16v-4b40-turbo",
+      "power": 165,
+      "torque": 25.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2018,
+      "description": "Eclipse Cross 1.5 turbo com CVT: GLS, HPE, HPE-S, Rush, Black e Tarmac. Nacional a partir de 2019.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/eclipse-cross",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-eclipse-cross-hpe-s-15-turbo-4x2-2019",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-eclipse-cross-hpe-s-15-turbo-4x4-2027",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/eclipse-cross/2018/1-5-turbo-hpe-s-awc-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Outlander",
+      "generation": 2,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.4-16v-4b12",
+      "power": 170,
+      "torque": 23,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Outlander 2.4 16V. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/outlander",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-outlander-24-2009",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-outlander-24-2011",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Outlander",
+      "generation": 2,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.0-24v-6b31",
+      "power": 220,
+      "torque": 28.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Outlander 3.0 V6. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/outlander",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-outlander-30-v6-2008",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-outlander-30-v6-2009",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/outlander/2008/3-0-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Outlander",
+      "generation": 3,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.0-16v-4b11",
+      "power": 160,
+      "torque": 20.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Outlander 2.0 16V CVT, cinco ou sete lugares. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/outlander",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-outlander-20-2012",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-outlander-hpe-20-2022",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/outlander/2012/2-0-16v-cvt",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Outlander",
+      "generation": 3,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-3.0-24v-6b31",
+      "power": 240,
+      "torque": 31,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Outlander GT e HPE-S 3.0 V6 4x4. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/outlander",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-outlander-gt-30-v6-2013",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-outlander-hpe-s-30-v6-2022",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/outlander/2013/3-0-v6-gt4",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Outlander",
+      "generation": 3,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.2-16v-4n14",
+      "power": 165,
+      "torque": 36.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Outlander 2.2 turbodiesel 4x4. Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/outlander",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-outlander-23-turbodiesel-2016",
+        "https://guiacarros.com.br/ficha-carro/mitsubishi-outlander-hpe-s-23-turbodiesel-2022",
+        "https://www.mobiauto.com.br/catalogo/carros/mitsubishi/outlander/2016/2-2-di-d-4wd-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ]
+    },
+    {
+      "model": "Outlander",
+      "generation": 4,
+      "manufacturer": "mitsubishi",
+      "engine": "mitsubishi-2.4-16v-4b12-hibrido",
+      "power": 252,
+      "torque": 20.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "Outlander PHEV híbrido plug-in 4x4 de sete lugares. Potência combinada; torque do motor a combustão (combinado de 45,9 kgfm). Importado.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/mitsubishi/outlander",
+        "https://www.lexicarbrasil.com.br/mitsubishi/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/41/models"
+      ],
+      "review": "potência combinada da Mobiauto; o Guia Carros traz só os 137 cv do motor a combustão"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "engines": [],
+  "vehicles": [
+    {
+      "model": "Jaecoo 5",
+      "generation": 1,
+      "manufacturer": "jaecoo",
+      "engine": "chery-1.5-16v-turbo-dht",
+      "power": 224,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2026,
+      "description": "SUV híbrido sem recarga externa, versões Comfort e Prestige. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://omodajaecooclube.com/modelos/jaecoo-5",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/251/models"
+      ],
+      "review": "números vêm de resultado de busca e repetem os do Omoda 5"
+    },
+    {
+      "model": "Jaecoo 7",
+      "generation": 1,
+      "manufacturer": "jaecoo",
+      "engine": "chery-1.5-16v-turbo-dht",
+      "power": 339,
+      "torque": 52,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "SUV híbrido plug-in, versões Elite, Luxury e Prestige. Potência e torque combinados.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/jaecoo/7/2025/luxury",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/251/models"
+      ],
+      "review": "torque combinado; o do motor a combustão é duvidoso na fonte"
+    }
+  ]
+}

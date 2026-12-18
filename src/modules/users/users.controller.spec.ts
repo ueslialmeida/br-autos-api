@@ -1,6 +1,7 @@
 import { CreateUserService, ListUserService } from '@modules/users/services/index';
 import { ConflictError } from '@shared/errors/AppError';
 import { Request, Response } from 'express';
+import { ZodError } from 'zod';
 
 import { UsersController } from './users.controller';
 
@@ -60,6 +61,30 @@ describe('UsersController', () => {
         status: 'success',
         data: createdUser,
       });
+    });
+
+    it('deve normalizar o e-mail antes de chamar o service', async () => {
+      const body = {
+        name: 'Carlos Silva',
+        email: ' Carlos@Email.com ',
+        password: 'MinhaSenhaForte123',
+      };
+
+      await usersController.create({ body } as Request, resMock as unknown as Response);
+
+      expect(createUserServiceMock.execute).toHaveBeenCalledWith({
+        ...body,
+        email: 'carlos@email.com',
+      });
+    });
+
+    it('deve lançar ZodError quando o body for inválido', async () => {
+      const body = { name: 'Carlos Silva', email: 'carlos@email.com', password: 'curta' };
+
+      await expect(
+        usersController.create({ body } as Request, resMock as unknown as Response),
+      ).rejects.toThrow(ZodError);
+      expect(createUserServiceMock.execute).not.toHaveBeenCalled();
     });
 
     it('deve propagar erro quando o CreateUserService lançar exceção', async () => {

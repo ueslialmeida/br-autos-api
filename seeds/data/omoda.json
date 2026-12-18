@@ -1,0 +1,41 @@
+{
+  "engines": [
+    {
+      "key": "chery-1.5-16v-turbo-dht",
+      "manufacturer": "chery",
+      "code": "1.5 16V Turbo GDI Híbrido (DHT)",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://canalve.com.br/ficha-tecnica/omoda-jaecoo/tudo-sobre-5-hev/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/252/models"
+      ],
+      "review": "código do motor e acionamento do comando não confirmados em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Omoda 5",
+      "generation": 1,
+      "manufacturer": "omoda",
+      "engine": "chery-1.5-16v-turbo-dht",
+      "power": 224,
+      "torque": 20.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2025,
+      "description": "SUV híbrido sem recarga externa, versões Luxury e Prestige. Potência combinada; torque do motor a combustão.",
+      "sources": [
+        "https://canalve.com.br/ficha-tecnica/omoda-jaecoo/tudo-sobre-5-hev/",
+        "https://omodajaecooclube.com/modelos/omoda-5-hev",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/252/models"
+      ],
+      "review": "números vêm de resultado de busca; há fontes com outros valores"
+    }
+  ]
+}

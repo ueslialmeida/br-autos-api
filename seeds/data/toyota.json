@@ -1,0 +1,2524 @@
+{
+  "engines": [
+    {
+      "key": "toyota-1.3-16v-vvti",
+      "manufacturer": "toyota",
+      "code": "VVT-i 1.3 16V",
+      "displacement": 1.3,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://omecanico.com.br/motores-1-3-e-1-5-do-toyota-etios-prezam-pela-economia/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-1.3-16v-dual-vvti",
+      "manufacturer": "toyota",
+      "code": "Dual VVT-i 1.3 16V",
+      "displacement": 1.3,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://mecanicaonline.com.br/2016/04/linha-2017-do-toyota-etios-passa-por-evolucao-no-interior-e-ganha-opcao-de-transmissao-automatica/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-1.5-16v-vvti",
+      "manufacturer": "toyota",
+      "code": "VVT-i 1.5 16V",
+      "displacement": 1.5,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://omecanico.com.br/motores-1-3-e-1-5-do-toyota-etios-prezam-pela-economia/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-1.5-16v-dual-vvti",
+      "manufacturer": "toyota",
+      "code": "Dual VVT-i 1.5 16V",
+      "displacement": 1.5,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://mecanicaonline.com.br/2016/04/linha-2017-do-toyota-etios-passa-por-evolucao-no-interior-e-ganha-opcao-de-transmissao-automatica/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-1.5-16v-di",
+      "manufacturer": "toyota",
+      "code": "1.5 16V Injeção Direta",
+      "displacement": 1.5,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.automaistv.com.br/avaliacao/toyota-yaris-cross-1-5-flex-anda-menos-que-o-hibrido-e-gasta-mais-impressoes/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-1.5-16v-hibrido-flex",
+      "manufacturer": "toyota",
+      "code": "1.5 16V Híbrido Flex",
+      "displacement": 1.5,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://autoentusiastas.com.br/2026/06/toyota-yaris-cross-hybrid/"]
+    },
+    {
+      "key": "toyota-1.6-16v-3zz",
+      "manufacturer": "toyota",
+      "code": "3ZZ-FE 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/corolla/2010/sedan-xli-1-6-16v-aut",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-1.6-12v-g16e-turbo",
+      "manufacturer": "toyota",
+      "code": "G16E-GTS 1.6 12V Turbo",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 12,
+      "cylinders": 3,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://autopapo.com.br/noticia/toyota-gr-yaris-2026-lancamento/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-1.8-16v-1zz-flex",
+      "manufacturer": "toyota",
+      "code": "1ZZ-FBE 1.8 16V",
+      "displacement": 1.8,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.car.blog.br/2010/03/toyota-corolla-2011-flex-fotos-precos.html",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-1.8-16v-2zr-flex",
+      "manufacturer": "toyota",
+      "code": "2ZR-FBE 1.8 16V",
+      "displacement": 1.8,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.car.blog.br/2011/03/novo-corolla-gli-e-xli-2012-18.html",
+        "https://blogdatoyota.wordpress.com/2011/05/06/novo-corolla-2012/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-1.8-16v-2zr-hibrido",
+      "manufacturer": "toyota",
+      "code": "2ZR-FXE 1.8 16V Híbrido",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://revistacarro.com.br/toyota-prius-sai-de-linha-no-brasil/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-1.8-16v-2zr-hibrido-flex",
+      "manufacturer": "toyota",
+      "code": "2ZR-FXE 1.8 16V Híbrido Flex",
+      "displacement": 1.8,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://autoinforme.com.br/corolla-e-o-primeiro-hibrido-feito-no-brasil/",
+        "https://carzin.com.br/lancamentos/toyota-lanca-novo-corolla-cross-2027-mudancas.amp",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-2.0-16v-3zr",
+      "manufacturer": "toyota",
+      "code": "3ZR-FE 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/rav4/2014/2-0-4x2",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-2.0-16v-3zr-flex",
+      "manufacturer": "toyota",
+      "code": "3ZR-FBE 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.car.blog.br/2010/03/toyota-corolla-2011-flex-fotos-precos.html",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-2.0-16v-dynamic-force",
+      "manufacturer": "toyota",
+      "code": "Dynamic Force 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://autoinforme.com.br/corolla-e-o-primeiro-hibrido-feito-no-brasil/",
+        "https://carzin.com.br/lancamentos/toyota-lanca-novo-corolla-cross-2027-mudancas.amp",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-2.4-16v-2az",
+      "manufacturer": "toyota",
+      "code": "2AZ-FE 2.4 16V",
+      "displacement": 2.4,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/rav4/2010/4x4-2-4-16v-aut",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-2.5-16v-2kd",
+      "manufacturer": "toyota",
+      "code": "2KD-FTV 2.5 16V D-4D",
+      "displacement": 2.5,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://omecanico.com.br/toyota-lanca-hilux-e-sw4-2012-com-novos-itens-de-serie-e-motor-flex/",
+        "https://universalautospares.com.au/blogs/news/replacing-the-timing-belt-on-a-toyota-hilux-3-0l-diesel-a-step-by-step-guide"
+      ]
+    },
+    {
+      "key": "toyota-2.5-16v-2ar",
+      "manufacturer": "toyota",
+      "code": "2AR-FE 2.5 16V",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/rav4/2014/2-5-16v-4x4-aut",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-2.5-16v-hibrido",
+      "manufacturer": "toyota",
+      "code": "A25A-FXS 2.5 16V Híbrido",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.gazetadopovo.com.br/automoveis/novo-toyota-rav4-aposta-em-motor-hibrido-que-faz-143-km-l-veja-precos/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-2.7-16v-2tr",
+      "manufacturer": "toyota",
+      "code": "2TR-FE 2.7 16V",
+      "displacement": 2.7,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/hilux-sw4/2010/sr-4x2-2-7-vvt-i",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-2.7-16v-2tr-flex",
+      "manufacturer": "toyota",
+      "code": "2TR-FBE 2.7 16V",
+      "displacement": 2.7,
+      "fuelType": "Flex",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://omecanico.com.br/toyota-lanca-hilux-e-sw4-2012-com-novos-itens-de-serie-e-motor-flex/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-2.8-16v-1gd",
+      "manufacturer": "toyota",
+      "code": "1GD-FTV 2.8 16V",
+      "displacement": 2.8,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://www.autossegredos.com.br/marcas/toyota/toyota-hilux-gr-sport-2023-preco-r-367-390/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-3.0-16v-1kd",
+      "manufacturer": "toyota",
+      "code": "1KD-FTV 3.0 16V D-4D",
+      "displacement": 3,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://omecanico.com.br/toyota-lanca-hilux-e-sw4-2012-com-novos-itens-de-serie-e-motor-flex/",
+        "https://universalautospares.com.au/blogs/news/replacing-the-timing-belt-on-a-toyota-hilux-3-0l-diesel-a-step-by-step-guide"
+      ]
+    },
+    {
+      "key": "toyota-3.5-24v-v6-2gr",
+      "manufacturer": "toyota",
+      "code": "2GR V6 3.5 24V",
+      "displacement": 3.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://garagem360.com.br/toyota-camry-30-anos-brasil-relembre-historia-seda/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "toyota-4.0-24v-v6-1gr",
+      "manufacturer": "toyota",
+      "code": "1GR-FE V6 4.0 24V",
+      "displacement": 4,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://omecanico.com.br/toyota-lanca-hilux-e-sw4-2012-com-novos-itens-de-serie-e-motor-flex/",
+        "https://garagem360.com.br/nova-edicao-da-toyota-hilux-gr-s/",
+        "https://autopapo.com.br/noticia/carros-sem-correia-dentada/"
+      ]
+    },
+    {
+      "key": "mercedes-3.8-8v-om314",
+      "manufacturer": "mercedes-benz",
+      "code": "OM314 3.8 8V",
+      "displacement": 3.8,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Engrenagens",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/classicos/band-5.htm",
+        "https://pt.wikipedia.org/wiki/Toyota_Bandeirante",
+        "https://www.audeme.com.br/engrenagem-virabrequim-motor-mb-om-314-om-352-om-364-om-366-std"
+      ],
+      "review": "comando por engrenagens deduzido de catálogo de peças, sem manual do motor à mão"
+    },
+    {
+      "key": "mercedes-4.0-8v-om364",
+      "manufacturer": "mercedes-benz",
+      "code": "OM364 4.0 8V",
+      "displacement": 4,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Engrenagens",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/classicos/band-6.htm",
+        "https://pt.wikipedia.org/wiki/Toyota_Bandeirante",
+        "https://www.audeme.com.br/engrenagem-virabrequim-motor-mb-om-314-om-352-om-364-om-366-std"
+      ],
+      "review": "comando por engrenagens deduzido de catálogo de peças, sem manual do motor à mão"
+    },
+    {
+      "key": "toyota-3.7-8v-14b",
+      "manufacturer": "toyota",
+      "code": "14B 3.7 8V",
+      "displacement": 3.7,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Engrenagens",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/classicos/band-6.htm",
+        "https://pt.wikipedia.org/wiki/Toyota_Bandeirante",
+        "https://en.wikipedia.org/wiki/Toyota_B_engine"
+      ],
+      "review": "comando por engrenagens deduzido da descrição da família B (comando no bloco e acessórios movidos pelas engrenagens)"
+    },
+    {
+      "key": "toyota-1.6-16v-4a",
+      "manufacturer": "toyota",
+      "code": "4A-FE 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-toyota-corolla-confianca-que-ja-dura-50-anos/6/",
+        "https://en.wikipedia.org/wiki/Toyota_A_engine"
+      ]
+    },
+    {
+      "key": "toyota-1.8-16v-7a",
+      "manufacturer": "toyota",
+      "code": "7A-FE 1.8 16V",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-toyota-corolla-confianca-que-ja-dura-50-anos/7/",
+        "https://en.wikipedia.org/wiki/Toyota_A_engine"
+      ]
+    },
+    {
+      "key": "toyota-1.8-16v-1zz",
+      "manufacturer": "toyota",
+      "code": "1ZZ-FE 1.8 16V",
+      "displacement": 1.8,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-toyota-corolla-confianca-que-ja-dura-50-anos/7/",
+        "https://en.wikipedia.org/wiki/Toyota_ZZ_engine"
+      ]
+    },
+    {
+      "key": "toyota-2.0-16v-3s",
+      "manufacturer": "toyota",
+      "code": "3S-FE 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.sedecar.com.br/novidades/6222/toyota-corona-veio-da-asia-como-ameaca-mas-foi-exterminado-pelo-corolla?page=8",
+        "https://en.wikipedia.org/wiki/Toyota_S_engine"
+      ]
+    },
+    {
+      "key": "toyota-2.0-16v-1az",
+      "manufacturer": "toyota",
+      "code": "1AZ-FE 2.0 16V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://novoguscar.blogspot.com/2018/05/historia-toyota-rav4.html",
+        "https://en.wikipedia.org/wiki/Toyota_AZ_engine"
+      ]
+    },
+    {
+      "key": "toyota-2.2-16v-5s",
+      "manufacturer": "toyota",
+      "code": "5S-FE 2.2 16V",
+      "displacement": 2.2,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-camry-3.htm",
+        "https://en.wikipedia.org/wiki/Toyota_S_engine",
+        "https://vehiclebar.com/toyota-camry-timing-belt-guide/"
+      ]
+    },
+    {
+      "key": "toyota-3.0-24v-v6-3vz",
+      "manufacturer": "toyota",
+      "code": "3VZ-FE V6 3.0 24V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-camry-3.htm",
+        "https://en.wikipedia.org/wiki/Toyota_VZ_engine",
+        "https://vehiclebar.com/toyota-camry-timing-belt-guide/"
+      ]
+    },
+    {
+      "key": "toyota-3.0-24v-v6-1mz",
+      "manufacturer": "toyota",
+      "code": "1MZ-FE V6 3.0 24V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-camry-5.htm",
+        "https://en.wikipedia.org/wiki/Toyota_MZ_engine",
+        "https://vehiclebar.com/toyota-camry-timing-belt-guide/"
+      ]
+    },
+    {
+      "key": "toyota-2.4-8v-2l",
+      "manufacturer": "toyota",
+      "code": "2L 2.4 8V",
+      "displacement": 2.4,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://en.wikipedia.org/wiki/Toyota_L_engine"
+      ]
+    },
+    {
+      "key": "toyota-2.8-8v-3l",
+      "manufacturer": "toyota",
+      "code": "3L 2.8 8V",
+      "displacement": 2.8,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-hilux-5.htm",
+        "https://en.wikipedia.org/wiki/Toyota_L_engine",
+        "https://www.surfsyndicate.co.nz/blogs/news/hilux-surf-timing-belt-replacement"
+      ]
+    },
+    {
+      "key": "toyota-3.0-8v-5l",
+      "manufacturer": "toyota",
+      "code": "5L 3.0 8V",
+      "displacement": 3,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-hilux-5.htm",
+        "https://en.wikipedia.org/wiki/Toyota_Hilux",
+        "https://en.wikipedia.org/wiki/Toyota_L_engine"
+      ]
+    },
+    {
+      "key": "toyota-3.0-8v-1kz",
+      "manufacturer": "toyota",
+      "code": "1KZ-TE 3.0 8V Turbo",
+      "displacement": 3,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-hilux-5.htm",
+        "https://en.wikipedia.org/wiki/Toyota_Hilux",
+        "https://en.wikipedia.org/wiki/Toyota_KZ_engine",
+        "https://www.surfsyndicate.co.nz/blogs/news/hilux-surf-timing-belt-replacement"
+      ]
+    },
+    {
+      "key": "toyota-2.4-8v-22r",
+      "manufacturer": "toyota",
+      "code": "22R-E 2.4 8V",
+      "displacement": 2.4,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://en.wikipedia.org/wiki/Toyota_R_engine"
+      ]
+    },
+    {
+      "key": "toyota-2.7-16v-3rz",
+      "manufacturer": "toyota",
+      "code": "3RZ-FE 2.7 16V",
+      "displacement": 2.7,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-hilux-5.htm",
+        "https://en.wikipedia.org/wiki/Toyota_Hilux",
+        "https://en.wikipedia.org/wiki/Toyota_RZ_engine"
+      ]
+    },
+    {
+      "key": "toyota-3.0-12v-v6-3vz",
+      "manufacturer": "toyota",
+      "code": "3VZ-E V6 3.0 12V",
+      "displacement": 3,
+      "fuelType": "Gasolina",
+      "valves": 12,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://en.wikipedia.org/wiki/Toyota_VZ_engine",
+        "https://forum.ih8mud.com/threads/timing-belt-questions.201262/"
+      ]
+    },
+    {
+      "key": "toyota-3.4-24v-v6-5vz",
+      "manufacturer": "toyota",
+      "code": "5VZ-FE V6 3.4 24V",
+      "displacement": 3.4,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://en.wikipedia.org/wiki/Toyota_VZ_engine",
+        "https://www.surfsyndicate.co.nz/blogs/news/hilux-surf-timing-belt-replacement"
+      ]
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Camry",
+      "generation": 6,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.5-24v-v6-2gr",
+      "power": 284,
+      "torque": 35.3,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Versão XLE.",
+      "sources": [
+        "https://garagem360.com.br/toyota-camry-30-anos-brasil-relembre-historia-seda/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/camry/2010/xle-3-5-v6",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": 7,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.5-24v-v6-2gr",
+      "power": 277,
+      "torque": 35.3,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2017,
+      "description": "Versão XLE.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/toyota/camry/geracoes",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/camry/2013/3-5-v6-vvt-i-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": 8,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.5-24v-v6-2gr",
+      "power": 310,
+      "torque": 37.7,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Versão XLE.",
+      "sources": [
+        "https://garagem360.com.br/toyota-camry-30-anos-brasil-relembre-historia-seda/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/camry/2019/3-5-v6-xle",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": 8,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.5-16v-hibrido",
+      "power": 211,
+      "torque": 22.5,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2022,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Versão XLE. Híbrido: potência combinada; torque só do motor a combustão.",
+      "sources": [
+        "https://guiacarros.com.br/catalogo/toyota/camry/geracoes",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/camry/2023/xle-2-5-16v-aut-hibrido",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": 10,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.6-16v-3zz",
+      "power": 110,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2010,
+      "description": "Versão XLi.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/corolla/2010/sedan-xli-1-6-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": 10,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-1zz-flex",
+      "power": 136,
+      "torque": 17.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Versões XLi, GLi, XEi e SE-G.",
+      "sources": [
+        "https://www.car.blog.br/2011/03/novo-corolla-gli-e-xli-2012-18.html",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/corolla/2010/sedan-xei-1-8-16v-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": 10,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-2zr-flex",
+      "power": 144,
+      "torque": 18.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Versões XLi e GLi.",
+      "sources": [
+        "https://www.car.blog.br/2011/03/novo-corolla-gli-e-xli-2012-18.html",
+        "https://blogdatoyota.wordpress.com/2011/05/06/novo-corolla-2012/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": 10,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.0-16v-3zr-flex",
+      "power": 153,
+      "torque": 20.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2010,
+      "manufacturingPeriodEnd": 2014,
+      "description": "Versões XEi, XRS e Altis.",
+      "sources": [
+        "https://www.car.blog.br/2010/03/toyota-corolla-2011-flex-fotos-precos.html",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/corolla/2012/2-0-xrs-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": 11,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-2zr-flex",
+      "power": 144,
+      "torque": 18.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2019,
+      "description": "Versões GLi e GLi Upper.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/corolla/2012/sedan-1-8-dual-vvt-i-gli-aut-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": 11,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.0-16v-3zr-flex",
+      "power": 154,
+      "torque": 20.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2014,
+      "manufacturingPeriodEnd": 2019,
+      "description": "Versões XEi, XRS, Dynamic e Altis.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/corolla/2016/2-0-xei-multi-drive-s-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": 12,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.0-16v-dynamic-force",
+      "power": 177,
+      "torque": 21.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Versões GLi, XEi, GR-Sport e Altis.",
+      "sources": [
+        "https://autoinforme.com.br/corolla-e-o-primeiro-hibrido-feito-no-brasil/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/corolla/2022/xei-2-0-flex-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "ano em que o 2.0 passou de 177 para 175 cv (entre as linhas 2022 e 2023)"
+    },
+    {
+      "model": "Corolla",
+      "generation": 12,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.0-16v-dynamic-force",
+      "power": 175,
+      "torque": 21.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2022,
+      "description": "Versões GLi, XEi, GR-Sport e Altis.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/corolla/2023/xei-2-0-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "ano em que o 2.0 passou de 177 para 175 cv (entre as linhas 2022 e 2023)"
+    },
+    {
+      "model": "Corolla",
+      "generation": 12,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-2zr-hibrido-flex",
+      "power": 122,
+      "torque": 14.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2019,
+      "description": "Versões GLi, Altis e Altis Premium. Híbrido: potência combinada; torque só do motor a combustão.",
+      "sources": [
+        "https://autoinforme.com.br/corolla-e-o-primeiro-hibrido-feito-no-brasil/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla Cross",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.0-16v-dynamic-force",
+      "power": 177,
+      "torque": 21.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2021,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Versões XR e XRE.",
+      "sources": [
+        "https://autoinforme.com.br/corolla-e-o-primeiro-hibrido-feito-no-brasil/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/corolla-cross/2022/gr-sport-2-0-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "ano em que o 2.0 passou de 177 para 175 cv (entre as linhas 2022 e 2023)"
+    },
+    {
+      "model": "Corolla Cross",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.0-16v-dynamic-force",
+      "power": 175,
+      "torque": 21.3,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2022,
+      "description": "Versões XR, XRE, XRX e GR-Sport.",
+      "sources": [
+        "https://carzin.com.br/lancamentos/toyota-lanca-novo-corolla-cross-2027-mudancas.amp",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "ano em que o 2.0 passou de 177 para 175 cv (entre as linhas 2022 e 2023)"
+    },
+    {
+      "model": "Corolla Cross",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-2zr-hibrido-flex",
+      "power": 122,
+      "torque": 14.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2021,
+      "description": "Versões XRV, XRX e Special Edition. Híbrido: potência combinada; torque só do motor a combustão.",
+      "sources": [
+        "https://carzin.com.br/lancamentos/toyota-lanca-novo-corolla-cross-2027-mudancas.amp",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/corolla-cross/2023/xrv-hybrid-1-8-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Etios",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.3-16v-vvti",
+      "power": 90,
+      "torque": 12.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Versões de entrada, X e XS.",
+      "sources": [
+        "https://omecanico.com.br/motores-1-3-e-1-5-do-toyota-etios-prezam-pela-economia/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/etios/2014/xs-1-3-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Etios",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.3-16v-dual-vvti",
+      "power": 98,
+      "torque": 12.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versão X.",
+      "sources": [
+        "https://mecanicaonline.com.br/2016/04/linha-2017-do-toyota-etios-passa-por-evolucao-no-interior-e-ganha-opcao-de-transmissao-automatica/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/etios/2018/x-1-3-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "torque diverge entre fontes: 12,8 ou 13,1 kgfm"
+    },
+    {
+      "model": "Etios",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.5-16v-vvti",
+      "power": 96,
+      "torque": 13.9,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Versões XS, XLS, Cross e Platinum.",
+      "sources": [
+        "https://omecanico.com.br/motores-1-3-e-1-5-do-toyota-etios-prezam-pela-economia/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/etios/2014/xls-platinum-1-5-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Etios",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.5-16v-dual-vvti",
+      "power": 107,
+      "torque": 14.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões XS, XLS, Cross, Ready!, Platinum e X Plus.",
+      "sources": [
+        "https://mecanicaonline.com.br/2016/04/linha-2017-do-toyota-etios-passa-por-evolucao-no-interior-e-ganha-opcao-de-transmissao-automatica/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/etios/2018/platinum-1-5-aut-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "torque diverge entre fontes: 14,4 ou 14,7 kgfm"
+    },
+    {
+      "model": "Etios Sedan",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.5-16v-vvti",
+      "power": 96,
+      "torque": 13.9,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Versões X, XS, XLS e Platinum.",
+      "sources": [
+        "https://omecanico.com.br/motores-1-3-e-1-5-do-toyota-etios-prezam-pela-economia/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Etios Sedan",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.5-16v-dual-vvti",
+      "power": 107,
+      "torque": 14.4,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões X, XS, XLS, Platinum e X Plus.",
+      "sources": [
+        "https://mecanicaonline.com.br/2016/04/linha-2017-do-toyota-etios-passa-por-evolucao-no-interior-e-ganha-opcao-de-transmissao-automatica/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "torque diverge entre fontes: 14,4 ou 14,7 kgfm"
+    },
+    {
+      "model": "GR Corolla",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.6-12v-g16e-turbo",
+      "power": 304,
+      "torque": 40.8,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2023,
+      "description": "Versões Core e Circuit, em lotes limitados. Nos primeiros lotes, o torque era de 37,7 kgfm.",
+      "sources": [
+        "https://soubrasilia.com/gr-corolla-volta-brasil-399990-99-unidades/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "GR Yaris",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.6-12v-g16e-turbo",
+      "power": 304,
+      "torque": 40.8,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2026,
+      "description": "Com câmbio manual ou automático, em lotes limitados.",
+      "sources": [
+        "https://autopapo.com.br/noticia/toyota-gr-yaris-2026-lancamento/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 7,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.5-16v-2kd",
+      "power": 102,
+      "torque": 26.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Versão Standard e chassi.",
+      "sources": [
+        "https://omecanico.com.br/toyota-lanca-hilux-e-sw4-2012-com-novos-itens-de-serie-e-motor-flex/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/hilux-cabine-dupla/2010/hilux-std-4x4-2-5-cab-dupla",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 7,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.7-16v-2tr",
+      "power": 158,
+      "torque": 24.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Versão SR a gasolina.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/hilux-sw4/2010/sr-4x2-2-7-vvt-i",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "ano de estreia do 2.7 a gasolina (a FIPE lista a partir do ano-modelo 2009)"
+    },
+    {
+      "model": "Hilux",
+      "generation": 7,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.7-16v-2tr-flex",
+      "power": 163,
+      "torque": 25,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Versões Standard, SR e SRV.",
+      "sources": [
+        "https://omecanico.com.br/toyota-lanca-hilux-e-sw4-2012-com-novos-itens-de-serie-e-motor-flex/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/hilux-cabine-dupla/2013/hilux-2-7-4x4-cd-std-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 7,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.0-16v-1kd",
+      "power": 163,
+      "torque": 35,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Versões SR e SRV.",
+      "sources": [
+        "https://omecanico.com.br/toyota-lanca-hilux-e-sw4-2012-com-novos-itens-de-serie-e-motor-flex/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/hilux-cabine-dupla/2010/hilux-srv-4x4-3-0-cab-dupla-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 7,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.0-16v-1kd",
+      "power": 171,
+      "torque": 36.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Versões Standard, SR, SRV e Limited. Com câmbio manual, o torque é de 35 kgfm.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/hilux-sw4/2014/3-0-tdi-4x4-sr-5l",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/hilux-cabine-dupla/2013/hilux-3-0-tdi-4x4-cd-sr",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 8,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.7-16v-2tr-flex",
+      "power": 163,
+      "torque": 25,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões SR e SRV.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/hilux-cabine-dupla/2017/hilux-2-7-sr-cd-4x2-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 8,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.8-16v-1gd",
+      "power": 177,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Versões Standard, SR, SRV, SRX, Challenge e GR-S. Com câmbio manual, o torque é de 42,8 kgfm.",
+      "sources": [
+        "https://www.dm.com.br/dm-autos/2020/03/nova-toyota-hilux",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 8,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.8-16v-1gd",
+      "power": 204,
+      "torque": 50.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2020,
+      "description": "Versões Standard, SR, SRV, SRX, Limited, Conquest e SRX Plus. Com câmbio manual, o torque é de 42,8 kgfm.",
+      "sources": [
+        "https://www.autossegredos.com.br/marcas/toyota/toyota-hilux-gr-sport-2023-preco-r-367-390/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/hilux-cabine-dupla/2022/srx-limited-4x4-2-8-diesel",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 8,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.8-16v-1gd",
+      "power": 224,
+      "torque": 55,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2023,
+      "manufacturingPeriodEnd": 2024,
+      "description": "Versão GR-Sport.",
+      "sources": [
+        "https://www.autossegredos.com.br/marcas/toyota/toyota-hilux-gr-sport-2023-preco-r-367-390/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 8,
+      "manufacturer": "toyota",
+      "engine": "toyota-4.0-24v-v6-1gr",
+      "power": 234,
+      "torque": 38.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2020,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Versão GR-S V6, em série limitada.",
+      "sources": [
+        "https://garagem360.com.br/nova-edicao-da-toyota-hilux-gr-s/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Prius",
+      "generation": 3,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-2zr-hibrido",
+      "power": 138,
+      "torque": 14.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Versão única, importada do Japão. Híbrido: potência combinada; torque só do motor a combustão.",
+      "sources": [
+        "https://carroscomcamanzi.com.br/toyota-prius-primeiro-hibrido-da-marca-completa-10-anos-no-brasil/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "torque do motor a combustão da terceira geração"
+    },
+    {
+      "model": "Prius",
+      "generation": 4,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-2zr-hibrido",
+      "power": 122,
+      "torque": 14.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2016,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versão única, importada do Japão. Híbrido: potência combinada; torque só do motor a combustão.",
+      "sources": [
+        "https://revistacarro.com.br/toyota-prius-sai-de-linha-no-brasil/",
+        "https://carroscomcamanzi.com.br/toyota-prius-primeiro-hibrido-da-marca-completa-10-anos-no-brasil/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": 3,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.4-16v-2az",
+      "power": 170,
+      "torque": 22.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2006,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Com tração 4x2 ou 4x4.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/rav4/2010/4x4-2-4-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": 4,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.0-16v-3zr",
+      "power": 145,
+      "torque": 19.1,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2018,
+      "description": "Versões de entrada, High e Top.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/rav4/2014/2-0-4x2",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": 4,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.5-16v-2ar",
+      "power": 179,
+      "torque": 23.8,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2013,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Versão 4x4.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/rav4/2014/2-5-16v-4x4-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": 5,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.5-16v-hibrido",
+      "power": 222,
+      "torque": 22.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2025,
+      "description": "Versões S, SX e Connect. Híbrido: potência combinada; torque só do motor a combustão.",
+      "sources": [
+        "https://www.gazetadopovo.com.br/automoveis/novo-toyota-rav4-aposta-em-motor-hibrido-que-faz-143-km-l-veja-precos/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": 6,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.5-16v-hibrido",
+      "power": 329,
+      "torque": 24.2,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2026,
+      "description": "Versão XSE, com tração integral elétrica. Híbrido plug-in: potência combinada; torque só do motor a combustão.",
+      "sources": [
+        "https://www.agazeta.com.br/motor/toyota-lanca-rav4-hibrido-plug-in-2026-de-329-cv-por-r-399990-0826",
+        "https://blog.santaemilia.com.br/2026/09/08/toyota-rav4-plug-in-hybrid-chega-ao-brasil-com-329-cv-e-ate-61-km-de-autonomia-eletrica/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "SW4",
+      "generation": 4,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.7-16v-2tr",
+      "power": 158,
+      "torque": 24.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2008,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Versão SR a gasolina.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/hilux-sw4/2010/sr-4x2-2-7-vvt-i",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/"
+      ],
+      "review": "ano de estreia do 2.7 a gasolina (a FIPE lista a partir do ano-modelo 2009)"
+    },
+    {
+      "model": "SW4",
+      "generation": 4,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.7-16v-2tr-flex",
+      "power": 163,
+      "torque": 25,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2011,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Versão SR.",
+      "sources": [
+        "https://omecanico.com.br/toyota-lanca-hilux-e-sw4-2012-com-novos-itens-de-serie-e-motor-flex/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/"
+      ]
+    },
+    {
+      "model": "SW4",
+      "generation": 4,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.0-16v-1kd",
+      "power": 163,
+      "torque": 35,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2005,
+      "manufacturingPeriodEnd": 2012,
+      "description": "Versão SRV.",
+      "sources": [
+        "https://omecanico.com.br/toyota-lanca-hilux-e-sw4-2012-com-novos-itens-de-serie-e-motor-flex/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/"
+      ]
+    },
+    {
+      "model": "SW4",
+      "generation": 4,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.0-16v-1kd",
+      "power": 171,
+      "torque": 36.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Versões SR e SRV.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/hilux-sw4/2014/3-0-tdi-4x4-sr-5l",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/"
+      ]
+    },
+    {
+      "model": "SW4",
+      "generation": 4,
+      "manufacturer": "toyota",
+      "engine": "toyota-4.0-24v-v6-1gr",
+      "power": 238,
+      "torque": 38.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2013,
+      "description": "Versão SRV V6.",
+      "sources": [
+        "https://omecanico.com.br/toyota-lanca-hilux-e-sw4-2012-com-novos-itens-de-serie-e-motor-flex/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/hilux-sw4/2010/srv-4x4-4-0-v6-24v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/"
+      ]
+    },
+    {
+      "model": "SW4",
+      "generation": 5,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.7-16v-2tr-flex",
+      "power": 163,
+      "torque": 25,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões SR e SRV.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/hilux-cabine-dupla/2017/hilux-2-7-sr-cd-4x2-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/"
+      ]
+    },
+    {
+      "model": "SW4",
+      "generation": 5,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.8-16v-1gd",
+      "power": 177,
+      "torque": 45.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2020,
+      "description": "Versões SRX e SRX Diamond.",
+      "sources": [
+        "https://www.dm.com.br/dm-autos/2020/03/nova-toyota-hilux",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/"
+      ]
+    },
+    {
+      "model": "SW4",
+      "generation": 5,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.8-16v-1gd",
+      "power": 204,
+      "torque": 50.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2020,
+      "description": "Versões SRX, Diamond e SRX Platinum.",
+      "sources": [
+        "https://www.autossegredos.com.br/marcas/toyota/toyota-hilux-gr-sport-2023-preco-r-367-390/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/"
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.3-16v-dual-vvti",
+      "power": 101,
+      "torque": 13.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Versões XL, XL Live e XL Plus Tech.",
+      "sources": [
+        "https://www.comprecar.com.br/revista/novo-toyota-yaris-chega-com-motores-1-3-e-1-5-litro",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/yaris/2019/1-3-xl-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Yaris",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.5-16v-dual-vvti",
+      "power": 110,
+      "torque": 14.9,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2025,
+      "description": "Versões XL, XS, XLS, S e X-Way.",
+      "sources": [
+        "https://www.comprecar.com.br/revista/novo-toyota-yaris-chega-com-motores-1-3-e-1-5-litro",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/yaris/2024/xls-1-5-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Yaris Cross",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.5-16v-di",
+      "power": 122,
+      "torque": 15.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2026,
+      "description": "Versões XR, XRE e XRX.",
+      "sources": [
+        "https://www.automaistv.com.br/avaliacao/toyota-yaris-cross-1-5-flex-anda-menos-que-o-hibrido-e-gasta-mais-impressoes/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Yaris Cross",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.5-16v-hibrido-flex",
+      "power": 111,
+      "torque": 12.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2026,
+      "description": "Versões XRE e XRX. Híbrido: potência combinada; torque só do motor a combustão.",
+      "sources": [
+        "https://autoentusiastas.com.br/2026/06/toyota-yaris-cross-hybrid/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Yaris Sedan",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.5-16v-dual-vvti",
+      "power": 110,
+      "torque": 14.9,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2018,
+      "manufacturingPeriodEnd": 2025,
+      "description": "Versões XL, XS e XLS.",
+      "sources": [
+        "https://www.comprecar.com.br/revista/novo-toyota-yaris-chega-com-motores-1-3-e-1-5-litro",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/yaris/2024/xls-1-5-flex-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Bandeirante",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "mercedes-3.8-8v-om314",
+      "power": 85,
+      "torque": 24,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1973,
+      "manufacturingPeriodEnd": 1989,
+      "description": "Jipe curto com capota de lona ou de aço e jipe longo, com motor Mercedes-Benz.",
+      "sources": [
+        "https://www.autolivraria.com.br/classicos/band-5.htm",
+        "https://pt.wikipedia.org/wiki/Toyota_Bandeirante",
+        "https://lexicarbrasil.com.br/toyota/",
+        "https://guiacarros.com.br/ficha-carro/toyota-bandeirante-jipe-38-capota-lona-1985",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "as fichas de 1981 trazem 95 cv e 26 kgfm, provável medição bruta; ficou a potência líquida"
+    },
+    {
+      "model": "Bandeirante",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "mercedes-4.0-8v-om364",
+      "power": 90,
+      "torque": 27,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1989,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Jipe curto com capota de lona ou de aço e jipe longo, com motor Mercedes-Benz e faróis retangulares.",
+      "sources": [
+        "https://www.autolivraria.com.br/classicos/band-6.htm",
+        "https://pt.wikipedia.org/wiki/Toyota_Bandeirante",
+        "https://lexicarbrasil.com.br/toyota/",
+        "https://guiacarros.com.br/ficha-carro/toyota-bandeirante-jipe-40-capota-lona-1993",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "torque: a ficha de 1990 traz 24 kgfm e a de 1993, 27 kgfm"
+    },
+    {
+      "model": "Bandeirante",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.7-8v-14b",
+      "power": 96,
+      "torque": 24.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Jipe curto com capota de lona ou de aço, jipe longo e série Sport de 1999, com motor Toyota.",
+      "sources": [
+        "https://www.autolivraria.com.br/classicos/band-6.htm",
+        "https://pt.wikipedia.org/wiki/Toyota_Bandeirante",
+        "https://lexicarbrasil.com.br/toyota/",
+        "https://guiacarros.com.br/ficha-carro/toyota-bandeirante-jipe-37-capota-lona-1996",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "as fichas de 1994 e 1995 trazem 102 cv e 25,5 kgfm, provável medição bruta"
+    },
+    {
+      "model": "Bandeirante",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "mercedes-3.8-8v-om314",
+      "power": 85,
+      "torque": 24,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1973,
+      "manufacturingPeriodEnd": 1989,
+      "description": "Picape de chassi curto ou longo, com cabine simples ou dupla de duas portas, e motor Mercedes-Benz.",
+      "sources": [
+        "https://www.autolivraria.com.br/classicos/band-5.htm",
+        "https://pt.wikipedia.org/wiki/Toyota_Bandeirante",
+        "https://lexicarbrasil.com.br/toyota/",
+        "https://guiacarros.com.br/ficha-carro/toyota-bandeirante-picape-38-chassi-curto-cs-1985",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "as fichas de 1981 trazem 95 cv e 26 kgfm, provável medição bruta; ficou a potência líquida"
+    },
+    {
+      "model": "Bandeirante",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "mercedes-4.0-8v-om364",
+      "power": 90,
+      "torque": 27,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1989,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Picape de chassi curto ou longo, com cabine simples ou dupla de duas portas, e motor Mercedes-Benz.",
+      "sources": [
+        "https://www.autolivraria.com.br/classicos/band-6.htm",
+        "https://pt.wikipedia.org/wiki/Toyota_Bandeirante",
+        "https://lexicarbrasil.com.br/toyota/",
+        "https://guiacarros.com.br/ficha-carro/toyota-bandeirante-picape-40-chassi-longo-cs-1993",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "torque: a ficha de 1990 traz 24 kgfm e a de 1993, 27 kgfm"
+    },
+    {
+      "model": "Bandeirante",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.7-8v-14b",
+      "power": 96,
+      "torque": 24.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Picape de chassi curto ou longo, com cabine simples ou dupla (de quatro portas a partir de 1999), e motor Toyota.",
+      "sources": [
+        "https://www.autolivraria.com.br/classicos/band-6.htm",
+        "https://www.autolivraria.com.br/classicos/band-7.htm",
+        "https://pt.wikipedia.org/wiki/Toyota_Bandeirante",
+        "https://lexicarbrasil.com.br/toyota/",
+        "https://guiacarros.com.br/ficha-carro/toyota-bandeirante-picape-37-chassi-longo-cd-4-portas-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "as fichas de 1994 e 1995 trazem 102 cv e 25,5 kgfm, provável medição bruta"
+    },
+    {
+      "model": "Corolla",
+      "generation": 7,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-7a",
+      "power": 115,
+      "torque": 15.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Versões LE e DX 1.8 16V importadas do Japão.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-toyota-corolla-confianca-que-ja-dura-50-anos/6/",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-corolla-le-18-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": 7,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.6-16v-4a",
+      "power": 106,
+      "torque": 14,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Versão DX 1.6 16V.",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/corolla/1995/sedan-dx-1-6-16v",
+        "https://guiacarros.com.br/ficha-carro/toyota-corolla-dx-16-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "a Toyota cita a chegada em 1995, e o Guia Carros lista 100 cv e 14,8 kgfm desde 1994"
+    },
+    {
+      "model": "Corolla",
+      "generation": 7,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-7a",
+      "power": 115,
+      "torque": 15.9,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1997,
+      "description": "Perua LE 1.8 16V, também chamada de Station Wagon ou SW.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-toyota-corolla-confianca-que-ja-dura-50-anos/6/",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-corolla-wagon-le-18-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "a Toyota cita o lançamento em 1995, mas FIPE e fichas a listam desde 1993; a ficha traz 117 cv"
+    },
+    {
+      "model": "Corolla",
+      "generation": 7,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.6-16v-4a",
+      "power": 106,
+      "torque": 14,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Perua DX 1.6 16V.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/corolla-wagon/1994/dx-1-6-16v",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "a versão aparece só na FIPE e no Mobiauto; potência e torque são os do sedã DX"
+    },
+    {
+      "model": "Corolla",
+      "generation": 8,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.6-16v-4a",
+      "power": 106,
+      "torque": 14.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Versão GLi 1.6 16V importada, com a frente europeia de faróis ovalados.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-toyota-corolla-confianca-que-ja-dura-50-anos/6/",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-corolla-gli-16-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": 8,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.6-16v-4a",
+      "power": 106,
+      "torque": 14.4,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Perua XLi 1.6 16V importada, com a frente europeia de faróis ovalados.",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-corolla-wagon-xli-16-1998",
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-toyota-corolla-confianca-que-ja-dura-50-anos/7/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": 8,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-7a",
+      "power": 116,
+      "torque": 15.7,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2002,
+      "description": "Versões XLi, XEi e SE-G, o primeiro Corolla nacional.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-toyota-corolla-confianca-que-ja-dura-50-anos/7/",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://lexicarbrasil.com.br/toyota/",
+        "https://guiacarros.com.br/ficha-carro/toyota-corolla-xei-18-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": 9,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.6-16v-3zz",
+      "power": 110,
+      "torque": 15,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Versão XLi 1.6 16V.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-toyota-corolla-confianca-que-ja-dura-50-anos/7/",
+        "https://guiacarros.com.br/ficha-carro/toyota-corolla-xli-16-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": 9,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-1zz",
+      "power": 136,
+      "torque": 17.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Versões XLi, XEi e SE-G a gasolina, e a série S.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-toyota-corolla-confianca-que-ja-dura-50-anos/7/",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-corolla-xei-18-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla",
+      "generation": 9,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-1zz-flex",
+      "power": 136,
+      "torque": 17.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Versões XLi, XEi e SE-G flex.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-toyota-corolla-confianca-que-ja-dura-50-anos/7/",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/corolla/2008/sedan-xei-1-8-16v-flex",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla Fielder",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-1zz",
+      "power": 136,
+      "torque": 17.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Perua nacional do Corolla, nas versões 1.8 e S, a gasolina.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-toyota-corolla-confianca-que-ja-dura-50-anos/7/",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-fielder-18-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corolla Fielder",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-1.8-16v-1zz-flex",
+      "power": 136,
+      "torque": 17.5,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Versões XEi e SE-G flex.",
+      "sources": [
+        "https://autolivraria.com.br/bc/informe-se/passado/historia-toyota-corolla-confianca-que-ja-dura-50-anos/7/",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-fielder-xei-18-2008",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": 3,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.0-24v-v6-3vz",
+      "power": 188,
+      "torque": 26,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Versão XLE V6 3.0.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-camry-3.htm",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-camry-xle-30-v6-1993",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "nos Estados Unidos o V6 passou ao 1MZ-FE em 1994; as fichas brasileiras mantêm o 3VZ-FE até 1996"
+    },
+    {
+      "model": "Camry",
+      "generation": 3,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.2-16v-5s",
+      "power": 127,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Versão LE 2.2 16V.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-camry-3.htm",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-camry-le-22-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "a Toyota cita 127 cv e chegada em 1995; AutoLivraria e FIPE indicam 1993, e o Guia Carros lista 136 cv"
+    },
+    {
+      "model": "Camry",
+      "generation": 3,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.0-24v-v6-3vz",
+      "power": 188,
+      "torque": 26,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1993,
+      "description": "Perua Camry SW XLE V6 3.0.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-camry-3.htm",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/camry-wagon/1993/xle-3-0-24v",
+        "https://guiacarros.com.br/ficha-carro/toyota-camry-xle-30-v6-1993",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "perua de venda muito baixa, citada pelo AutoLivraria e pela FIPE; a Toyota não a menciona no histórico dela"
+    },
+    {
+      "model": "Camry",
+      "generation": 3,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.2-16v-5s",
+      "power": 127,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1993,
+      "description": "Perua Camry SW LE 2.2 16V.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-camry-3.htm",
+        "https://www.mobiauto.com.br/catalogo/carros/toyota/camry-wagon/1993/le-2-2-16v",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "perua de venda muito baixa, citada pelo AutoLivraria e pela FIPE; a Toyota não a menciona no histórico dela"
+    },
+    {
+      "model": "Camry",
+      "generation": 4,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.0-24v-v6-1mz",
+      "power": 191,
+      "torque": 28,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versão XLE V6 3.0.",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://www.autolivraria.com.br/cpassado3/toyota-camry-3.htm",
+        "https://guiacarros.com.br/ficha-carro/toyota-camry-xle-30-v6-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Camry",
+      "generation": 4,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.2-16v-5s",
+      "power": 131,
+      "torque": 20,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Versão LE 2.2 16V.",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-camry-le-22-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "fim da versão: a FIPE a lista até 2000 e o Guia Carros só em 1997"
+    },
+    {
+      "model": "Camry",
+      "generation": 5,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.0-24v-v6-1mz",
+      "power": 186,
+      "torque": 27.8,
+      "layout": "Transversal dianteiro",
+      "category": "Grande",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2006,
+      "description": "Versão XLE V6 3.0.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-camry-5.htm",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-camry-xle-30-v6-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Corona",
+      "generation": 9,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.0-16v-3s",
+      "power": 126,
+      "torque": 18.2,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Versão GLi 2.0 16V importada, com câmbio manual ou automático.",
+      "sources": [
+        "https://www.sedecar.com.br/novidades/6222/toyota-corona-veio-da-asia-como-ameaca-mas-foi-exterminado-pelo-corolla?page=8",
+        "https://en.wikipedia.org/wiki/Toyota_Corona",
+        "https://guiacarros.com.br/ficha-carro/toyota-corona-gli-20-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": 1,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.0-16v-3s",
+      "power": 128,
+      "torque": 18.2,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Carroceria de quatro portas, tração 4x4 e câmbio manual ou automático.",
+      "sources": [
+        "https://novoguscar.blogspot.com/2018/05/historia-toyota-rav4.html",
+        "https://en.wikipedia.org/wiki/Toyota_RAV4",
+        "https://guiacarros.com.br/ficha-carro/toyota-rav4-20-4x4-at-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "RAV4",
+      "generation": 2,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.0-16v-1az",
+      "power": 150,
+      "torque": 19.6,
+      "layout": "Transversal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Carroceria de quatro portas, tração 4x4 e câmbio manual ou automático.",
+      "sources": [
+        "https://novoguscar.blogspot.com/2018/05/historia-toyota-rav4.html",
+        "https://en.wikipedia.org/wiki/Toyota_RAV4",
+        "https://guiacarros.com.br/ficha-carro/toyota-rav4-20-4x4-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Land Cruiser Prado",
+      "generation": 3,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.0-8v-1kz",
+      "power": 131,
+      "torque": 35,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2009,
+      "description": "Turbodiesel 4x4 com câmbio manual ou automático.",
+      "sources": [
+        "https://www.car.blog.br/2003/06/land-cruiser-prado-2003-fotos-consumo-e.html",
+        "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado",
+        "https://guiacarros.com.br/ficha-carro/toyota-land-cruiser-prado-30-turbo-at-2005",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 5,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.4-8v-2l",
+      "power": 83,
+      "torque": 16.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Cabine simples ou dupla com tração 4x2, importada do Japão.",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://www.autolivraria.com.br/cpassado3/toyota-hilux-5.htm",
+        "https://guiacarros.com.br/ficha-carro/toyota-hilux-24-cd-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 5,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.8-8v-3l",
+      "power": 88,
+      "torque": 18.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Cabine simples ou dupla com tração 4x4, importada do Japão.",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://www.autolivraria.com.br/cpassado3/toyota-hilux-5.htm",
+        "https://guiacarros.com.br/ficha-carro/toyota-hilux-28-cd-1995",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 6,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.8-8v-3l",
+      "power": 77,
+      "torque": 17.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versões STD, DLX e SR5, importadas da Argentina.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-hilux-5.htm",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-hilux-dlx-28-4x4-cd-1997",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "geração: a Toyota conta a de 1992 como 5ª e a de 2005 como 7ª; a argentina de 1997 ainda tinha o desenho anterior"
+    },
+    {
+      "model": "Hilux",
+      "generation": 6,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.0-8v-5l",
+      "power": 90,
+      "torque": 19.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Versões DX, SR e SRV com motor diesel aspirado.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-hilux-5.htm",
+        "https://en.wikipedia.org/wiki/Toyota_Hilux",
+        "https://guiacarros.com.br/ficha-carro/toyota-hilux-srv-30-4x2-cd-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 6,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.0-8v-1kz",
+      "power": 116,
+      "torque": 32.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2005,
+      "description": "Versões SR e SRV 4x4 com motor turbodiesel.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-hilux-5.htm",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://en.wikipedia.org/wiki/Toyota_Hilux",
+        "https://guiacarros.com.br/ficha-carro/toyota-hilux-srv-30-turbo-4x4-cd-2003",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "Hilux",
+      "generation": 6,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.7-16v-3rz",
+      "power": 142,
+      "torque": 23.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Versões DX e SRV 4x2 a gasolina.",
+      "sources": [
+        "https://www.autolivraria.com.br/cpassado3/toyota-hilux-5.htm",
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://en.wikipedia.org/wiki/Toyota_Hilux",
+        "https://guiacarros.com.br/ficha-carro/toyota-hilux-srv-27-4x2-cd-2002",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "SW4",
+      "generation": 2,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.8-8v-3l",
+      "power": 88,
+      "torque": 18.9,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1992,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Primeiro SW4 vendido no Brasil, diesel 4x4.",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-sw4-28-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "SW4",
+      "generation": 2,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.4-8v-22r",
+      "power": 116,
+      "torque": 19.4,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Versão 2.4 a gasolina 4x4.",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-sw4-24-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "SW4",
+      "generation": 2,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.0-12v-v6-3vz",
+      "power": 152,
+      "torque": 25,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Versão V6 3.0 a gasolina 4x4.",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-sw4-30-v6-1994",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "SW4",
+      "generation": 3,
+      "manufacturer": "toyota",
+      "engine": "toyota-2.7-16v-3rz",
+      "power": 152,
+      "torque": 24.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Versão 2.7 16V a gasolina 4x4.",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-sw4-27-1998",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "SW4",
+      "generation": 3,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.4-24v-v6-5vz",
+      "power": 186,
+      "torque": 30,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Versão V6 3.4 a gasolina 4x4.",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-sw4-34-v6-1999",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ]
+    },
+    {
+      "model": "SW4",
+      "generation": 3,
+      "manufacturer": "toyota",
+      "engine": "toyota-3.0-8v-1kz",
+      "power": 116,
+      "torque": 32.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Grande",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Versão turbodiesel 4x4.",
+      "sources": [
+        "https://www.autossegredos.com.br/mercado/toyota-comemora-30-anos-do-corolla-hilux-sw4-e-camry-no-brasil/",
+        "https://guiacarros.com.br/ficha-carro/toyota-sw4-30-turbo-2000",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/56/models"
+      ],
+      "review": "fim da versão: a FIPE a lista até 2002 e a Toyota fala em importação do Japão até 2003"
+    }
+  ]
+}

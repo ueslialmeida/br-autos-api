@@ -26,7 +26,7 @@ const engineQuerySchema = z.object({
   aspiration: z.string().min(1).optional(),
   manufacturerId: z.uuid().optional(),
   manufacturerName: z.string().min(1).optional(),
-  sortBy: z.enum(['code', 'displacement', 'power', 'torque', 'createdAt']).optional(),
+  sortBy: z.enum(['code', 'displacement', 'createdAt']).optional(),
   order: z.enum(['asc', 'desc']).optional(),
 });
 
@@ -36,14 +36,11 @@ const sampleEngine = {
   id: '660e8400-e29b-41d4-a716-446655440001',
   code: 'ECOTEC 1.8 8V',
   displacement: 1.8,
-  power: 111,
-  torque: 17.7,
   fuelType: 'Flex',
   valves: 8,
   cylinders: 4,
   synchronism: 'Correia dentada',
   aspiration: 'Aspirado natural',
-  layout: 'Transversal dianteiro',
   manufacturerId: '550e8400-e29b-41d4-a716-446655440000',
 };
 
@@ -63,14 +60,11 @@ registry.registerPath({
           example: {
             code: 'ECOTEC 1.8 8V',
             displacement: 1.8,
-            power: 111,
-            torque: 17.7,
             fuelType: 'Flex',
             valves: 8,
             cylinders: 4,
             synchronism: 'Correia dentada',
             aspiration: 'Aspirado natural',
-            layout: 'Transversal dianteiro',
             manufacturerId: '550e8400-e29b-41d4-a716-446655440000',
           },
         },
@@ -245,8 +239,7 @@ registry.registerPath({
         'application/json': {
           schema: updateEngineBodySchema,
           example: {
-            power: 115,
-            torque: 18.0,
+            synchronism: 'Corrente',
           },
         },
       },
@@ -261,8 +254,7 @@ registry.registerPath({
             status: 'success',
             data: {
               ...sampleEngine,
-              power: 115,
-              torque: 18.0,
+              synchronism: 'Corrente',
             },
           },
         },
@@ -291,5 +283,6 @@ registry.registerPath({
     400: { description: 'ID inválido' },
     401: { description: 'Não autenticado (token JWT ausente ou inválido)' },
     404: { description: 'Motor não encontrado' },
+    409: { description: 'Motor em uso por veículos' },
   },
 });

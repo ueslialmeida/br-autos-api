@@ -1,0 +1,842 @@
+{
+  "engines": [
+    {
+      "key": "suzuki-1.0-16v-k10a",
+      "manufacturer": "suzuki",
+      "code": "K10A 1.0 16V",
+      "displacement": 1,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_K_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-1.3-16v-g13bb",
+      "manufacturer": "suzuki",
+      "code": "G13BB 1.3 16V",
+      "displacement": 1.3,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_G_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-1.3-16v-m13a",
+      "manufacturer": "suzuki",
+      "code": "M13A 1.3 16V",
+      "displacement": 1.3,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_M_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-1.5-16v-k15b",
+      "manufacturer": "suzuki",
+      "code": "K15B 1.5 16V",
+      "displacement": 1.5,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_K_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-1.6-16v-g16b",
+      "manufacturer": "suzuki",
+      "code": "G16B 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_G_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-1.6-16v-m16a",
+      "manufacturer": "suzuki",
+      "code": "M16A 1.6 16V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_M_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-1.4-16v-k14c",
+      "manufacturer": "suzuki",
+      "code": "K14C 1.4 16V Boosterjet",
+      "displacement": 1.4,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Corrente",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_K_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-2.0-24v-h20a",
+      "manufacturer": "suzuki",
+      "code": "H20A V6 2.0 24V",
+      "displacement": 2,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_H_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-2.5-24v-h25a",
+      "manufacturer": "suzuki",
+      "code": "H25A V6 2.5 24V",
+      "displacement": 2.5,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_H_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-3.2-24v-n32a",
+      "manufacturer": "suzuki",
+      "code": "N32A V6 3.2 24V",
+      "displacement": 3.2,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_N_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "mazda-2.0-8v-rf-turbo",
+      "manufacturer": "mazda",
+      "code": "RF 2.0 8V Turbodiesel",
+      "displacement": 2,
+      "fuelType": "Diesel",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Turbo",
+      "sources": ["https://en.wikipedia.org/wiki/Mazda_diesel_engines"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-1.0-6v-g10",
+      "manufacturer": "suzuki",
+      "code": "G10 1.0 6V",
+      "displacement": 1,
+      "fuelType": "Gasolina",
+      "valves": 6,
+      "cylinders": 3,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_G_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-1.3-8v-g13ba",
+      "manufacturer": "suzuki",
+      "code": "G13BA 1.3 8V",
+      "displacement": 1.3,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_G_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-1.3-16v-g13b",
+      "manufacturer": "suzuki",
+      "code": "G13B 1.3 16V",
+      "displacement": 1.3,
+      "fuelType": "Gasolina",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_G_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-1.6-8v-g16a",
+      "manufacturer": "suzuki",
+      "code": "G16A 1.6 8V",
+      "displacement": 1.6,
+      "fuelType": "Gasolina",
+      "valves": 8,
+      "cylinders": 4,
+      "synchronism": "Correia dentada",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_G_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    },
+    {
+      "key": "suzuki-2.7-24v-h27a",
+      "manufacturer": "suzuki",
+      "code": "H27A V6 2.7 24V",
+      "displacement": 2.7,
+      "fuelType": "Gasolina",
+      "valves": 24,
+      "cylinders": 6,
+      "synchronism": "Corrente",
+      "aspiration": "Aspirado natural",
+      "sources": ["https://en.wikipedia.org/wiki/Suzuki_H_engine"],
+      "review": "código do motor atribuído pela versão e acionamento do comando não conferido em fonte"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Baleno",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.6-16v-g16b",
+      "power": 99,
+      "torque": 13,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1995,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Baleno 1.6 16V, manual ou automático.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/baleno/1995/hatch-1-6-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-baleno-glx-16-16v-1995",
+        "https://guiacarros.com.br/ficha-carro/suzuki-baleno-glx-16-16v-1998"
+      ]
+    },
+    {
+      "model": "Baleno",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.6-16v-g16b",
+      "power": 95,
+      "torque": 13.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Perua",
+      "manufacturingPeriodStart": 1997,
+      "manufacturingPeriodEnd": 2000,
+      "description": "Baleno Wagon 1.6 16V.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/baleno/1998/wagon-glx-1-6-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models"
+      ]
+    },
+    {
+      "model": "Wagon R",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.0-16v-k10a",
+      "power": 69,
+      "torque": 8.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1999,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Wagon R+ 1.0 16V.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-wagon-r-10-1999"
+      ],
+      "review": "a Mobiauto traz 65 cv"
+    },
+    {
+      "model": "Ignis",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.3-16v-m13a",
+      "power": 82,
+      "torque": 11.2,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2002,
+      "manufacturingPeriodEnd": 2004,
+      "description": "Ignis GL e WRS 4x4 1.3 16V.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/ignis/2002/wrs-4x4-1-3-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-ignis-gl-13-16v-2003"
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-2.0-24v-h20a",
+      "power": 136,
+      "torque": 17.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1996,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Vitara JLX 2.0 V6 4x4.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/vitara/1997/2-0-16v-v6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-vitara-jlx-20-v6-1996",
+        "https://guiacarros.com.br/ficha-carro/suzuki-vitara-jlx-20-v6-1999"
+      ],
+      "review": "ficha única"
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.6-16v-g16b",
+      "power": 94,
+      "torque": 13.8,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Grand Vitara 1.6 16V 4x4.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/grand-vitara/1998/4x4-1-6-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-grand-vitara-16-2000",
+        "https://guiacarros.com.br/ficha-carro/suzuki-grand-vitara-16-2003"
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-2.0-16v-j20a",
+      "power": 128,
+      "torque": 17.3,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2008,
+      "description": "Grand Vitara 2.0 16V, três ou cinco portas.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/grand-vitara/1998/4x4-2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-grand-vitara-20-4x2-1998",
+        "https://guiacarros.com.br/ficha-carro/suzuki-grand-vitara-20-4x2-at-2003"
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-2.5-24v-h25a",
+      "power": 144,
+      "torque": 20.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Grand Vitara 2.5 V6.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/grand-vitara/1998/4x4-2-5-v6-24v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models"
+      ]
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "mazda-2.0-8v-rf-turbo",
+      "power": 110,
+      "torque": 25.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Grand Vitara 2.0 turbodiesel.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/grand-vitara/2000/top-line-4x4-2-0-turbo",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-grand-vitara-20-turbodiesel-2001",
+        "https://guiacarros.com.br/ficha-carro/suzuki-grand-vitara-20-turbodiesel-2003"
+      ],
+      "review": "motor RF atribuído"
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": 2,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-2.0-16v-j20a",
+      "power": 140,
+      "torque": 18.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2016,
+      "description": "Segunda geração 2.0 16V, 4x2 ou 4x4.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/grand-vitara/2011/4x4-2-0-16v-limited-edition-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-grand-vitara-20-4x4-2009",
+        "https://guiacarros.com.br/ficha-carro/suzuki-grand-vitara-20-4x2-at-2016"
+      ],
+      "review": "ano inicial deduzido das fichas"
+    },
+    {
+      "model": "Grand Vitara",
+      "generation": 2,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-3.2-24v-n32a",
+      "power": 232,
+      "torque": 29.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2011,
+      "description": "Grand Vitara 3.2 V6 4WD.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/grand-vitara/2009/4x4-3-2-v6-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-grand-vitara-32-v6-4x4-at-2010",
+        "https://guiacarros.com.br/ficha-carro/suzuki-grand-vitara-32-v6-4x4-at-2011"
+      ]
+    },
+    {
+      "model": "SX4",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-2.0-16v-j20a",
+      "power": 145,
+      "torque": 18.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2009,
+      "manufacturingPeriodEnd": 2015,
+      "description": "SX4 2.0 16V 4WD.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/sx4/2009/2-0-16v-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-sx4-20-at-2010",
+        "https://guiacarros.com.br/ficha-carro/suzuki-sx4-20-2015"
+      ]
+    },
+    {
+      "model": "S-Cross",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.6-16v-m16a",
+      "power": 120,
+      "torque": 15.8,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2016,
+      "description": "SX4 S-Cross 1.6 16V.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/s-cross/2015/1-6-gl",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-s-cross-gl-16-2015",
+        "https://guiacarros.com.br/ficha-carro/suzuki-s-cross-gls-16-4x4-at-2016"
+      ]
+    },
+    {
+      "model": "S-Cross",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.6-16v-m16a",
+      "power": 126,
+      "torque": 16.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2019,
+      "description": "S-Cross 4You 1.6 16V reestilizado.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/s-cross/2017/1-6-4you-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-s-cross-4you-16-at-2017",
+        "https://guiacarros.com.br/ficha-carro/suzuki-s-cross-4you-16-at-2018"
+      ]
+    },
+    {
+      "model": "S-Cross",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.4-16v-k14c",
+      "power": 146,
+      "torque": 23.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2021,
+      "description": "S-Cross 4Style 1.4 turbo.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/s-cross/2017/1-4t-boosterjet-4style-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-s-cross-4style-14-turbo-allgrip-at-2017",
+        "https://guiacarros.com.br/ficha-carro/suzuki-s-cross-4style-14-turbo-allgrip-at-2022"
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": 4,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.6-16v-m16a",
+      "power": 126,
+      "torque": 16.7,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2021,
+      "description": "Vitara 4All e 4You 1.6 16V.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/vitara/2016/1-6-4you-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-vitara-4you-16-at-2017",
+        "https://guiacarros.com.br/ficha-carro/suzuki-vitara-4all-16-at-2021"
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": 4,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.4-16v-k14c",
+      "power": 146,
+      "torque": 23.5,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2017,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Vitara 4Sport e 4Style 1.4 turbo.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/vitara/2017/1-4t-boosterjet-4sport-4wd-aut",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-vitara-4sport-allgrip-14-turbo-at-2017",
+        "https://guiacarros.com.br/ficha-carro/suzuki-vitara-4sport-allgrip-14-turbo-at-2022"
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": 5,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.6-16v-m16a",
+      "power": 142,
+      "torque": 17,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 2015,
+      "manufacturingPeriodEnd": 2015,
+      "description": "Swift Sport e Sport R 1.6 16V.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/swift-hatch/2015/swift-1-6-16v-sport",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-swift-sport-16-2015",
+        "https://guiacarros.com.br/ficha-carro/suzuki-swift-sport-r-16-2015"
+      ]
+    },
+    {
+      "model": "Jimny",
+      "generation": 3,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.3-16v-g13bb",
+      "power": 80,
+      "torque": 10.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1998,
+      "manufacturingPeriodEnd": 2001,
+      "description": "Jimny 1.3 16V 4x4 importado.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-jimny-13-1998",
+        "https://guiacarros.com.br/ficha-carro/suzuki-jimny-13-2001"
+      ],
+      "review": "a Mobiauto traz 81 a 82 cv"
+    },
+    {
+      "model": "Jimny",
+      "generation": 3,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.3-16v-m13a",
+      "power": 85,
+      "torque": 11.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2012,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Jimny 1.3 16V produzido em Goiás: 4All, 4Sport, 4Work e Sierra anterior.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/jimny/2012/1-3-4wd-4all",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-jimny-13-2012",
+        "https://guiacarros.com.br/ficha-carro/suzuki-jimny-4all-13-2022"
+      ]
+    },
+    {
+      "model": "Jimny Sierra",
+      "generation": 4,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.5-16v-k15b",
+      "power": 108,
+      "torque": 14.1,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2019,
+      "manufacturingPeriodEnd": 2025,
+      "description": "Jimny Sierra 1.5 16V AllGrip.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/jimny-sierra/2019/1-5-gasolina-sierra-4you-4x4-manual",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-jimny-sierra-4you-15-at-2019",
+        "https://guiacarros.com.br/ficha-carro/suzuki-jimny-sierra-4expedition-15-at-2025"
+      ]
+    },
+    {
+      "model": "Samurai",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.3-8v-g13ba",
+      "power": 62,
+      "torque": 10.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1993,
+      "description": "Samurai JX 1.3, capota de lona ou rígida.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-samurai-jx-metal-13-1991",
+        "https://guiacarros.com.br/ficha-carro/suzuki-samurai-jx-canvas-13-1991"
+      ]
+    },
+    {
+      "model": "Samurai",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.3-8v-g13ba",
+      "power": 64,
+      "torque": 10.2,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Samurai JX 1.3 com injeção.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-samurai-jx-metal-13-1994",
+        "https://guiacarros.com.br/ficha-carro/suzuki-samurai-jx-canvas-13-1998"
+      ]
+    },
+    {
+      "model": "Sidekick",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.6-16v-g16b",
+      "power": 96,
+      "torque": 13.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1996,
+      "description": "Sidekick 1.6 16V.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-sidekick-metal-16-16v-1993",
+        "https://guiacarros.com.br/ficha-carro/suzuki-sidekick-canvas-16-16v-1996"
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.6-8v-g16a",
+      "power": 74,
+      "torque": 12.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Vitara JLX 1.6 8V de duas portas.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-vitara-jlx-metal-16-8v-1991",
+        "https://guiacarros.com.br/ficha-carro/suzuki-vitara-jlx-canvas-16-8v-1999"
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.6-8v-g16a",
+      "power": 80,
+      "torque": 12.5,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1994,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Vitara JLX 1.6 8V com injeção.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-vitara-jlx-metal-16-8v-1994",
+        "https://guiacarros.com.br/ficha-carro/suzuki-vitara-jlx-metal-16-8v-1999"
+      ]
+    },
+    {
+      "model": "Vitara",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.6-16v-g16b",
+      "power": 96,
+      "torque": 13.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Compacto",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 1993,
+      "manufacturingPeriodEnd": 1998,
+      "description": "Vitara JLX 1.6 16V de quatro portas.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-vitara-jlx-16-16v-1994",
+        "https://guiacarros.com.br/ficha-carro/suzuki-vitara-jlx-16-16v-1998"
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": 2,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.0-6v-g10",
+      "power": 55,
+      "torque": 8.3,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1999,
+      "description": "Swift 1.0 de três cilindros.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-swift-10-1993",
+        "https://guiacarros.com.br/ficha-carro/suzuki-swift-10-1999"
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": 2,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.3-8v-g13ba",
+      "power": 68,
+      "torque": 10.1,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Swift 1.3 hatch e sedã.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-swift-cabriolet-13-1993",
+        "https://guiacarros.com.br/ficha-carro/suzuki-swift-cabriolet-13-1994"
+      ]
+    },
+    {
+      "model": "Swift",
+      "generation": 2,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.6-16v-g16b",
+      "power": 91,
+      "torque": 13.6,
+      "layout": "Transversal dianteiro",
+      "category": "Compacto",
+      "bodyType": "Sedã",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1994,
+      "description": "Swift Sedan 1.6.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-swift-sedan-16-at-1993",
+        "https://guiacarros.com.br/ficha-carro/suzuki-swift-sedan-16-at-1994"
+      ],
+      "review": "uma fonte indica 8 ou 16 válvulas; confirmar"
+    },
+    {
+      "model": "Swift",
+      "generation": 2,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-1.3-16v-g13b",
+      "power": 101,
+      "torque": 11.5,
+      "layout": "Transversal dianteiro",
+      "category": "Esportivo",
+      "bodyType": "Hatch",
+      "manufacturingPeriodStart": 1991,
+      "manufacturingPeriodEnd": 1995,
+      "description": "Swift GTi 1.3 16V.",
+      "sources": [
+        "https://www.mobiauto.com.br/catalogo/carros/suzuki/swift-hatch/1991/gti-1-3-16v",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-swift-gti-13-1992",
+        "https://guiacarros.com.br/ficha-carro/suzuki-swift-gti-13-1995"
+      ]
+    },
+    {
+      "model": "Grand Vitara XL-7",
+      "generation": 1,
+      "manufacturer": "suzuki",
+      "engine": "suzuki-2.7-24v-h27a",
+      "power": 173,
+      "torque": 23.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2001,
+      "manufacturingPeriodEnd": 2003,
+      "description": "Grand Vitara XL-7 de sete lugares, 2.7 V6.",
+      "sources": [
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/55/models",
+        "https://guiacarros.com.br/ficha-carro/suzuki-grand-vitara-xl7-27-v6-at-2002",
+        "https://guiacarros.com.br/ficha-carro/suzuki-grand-vitara-xl7-27-v6-2002"
+      ]
+    }
+  ]
+}

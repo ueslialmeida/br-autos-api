@@ -15,14 +15,11 @@ describe('UpdateEngineService', () => {
       id: 'eng-1',
       code: 'ENG-001',
       displacement: 1.6,
-      power: 120,
-      torque: 150,
       fuelType: 'Gasolina',
       valves: 16,
       cylinders: 4,
       synchronism: 'Corrente',
       aspiration: 'Natural',
-      layout: 'Dianteiro',
       manufacturerId: 'mfr-1',
     };
 
@@ -30,14 +27,11 @@ describe('UpdateEngineService', () => {
       id: 'eng-1',
       code: 'ENG-001',
       displacement: 2.0,
-      power: 150,
-      torque: 180,
       fuelType: 'Gasolina',
       valves: 16,
       cylinders: 4,
       synchronism: 'Corrente',
       aspiration: 'Natural',
-      layout: 'Dianteiro',
       manufacturerId: 'mfr-1',
     };
 

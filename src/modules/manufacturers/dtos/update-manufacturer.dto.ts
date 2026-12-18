@@ -1,10 +1,9 @@
 import { z } from 'zod';
 
-export const updateManufacturerSchema = z.object({
-  name: z
-    .string()
-    .min(1, 'O nome do fabricante deve ter pelo menos 1 caractere')
-    .max(255, 'O nome do fabricante deve ter no máximo 255 caracteres'),
-});
+import { createManufacturerSchema } from './create-manufacturer.dto';
+
+export const updateManufacturerSchema = createManufacturerSchema
+  .partial()
+  .refine((data) => Object.keys(data).length > 0, 'Informe ao menos um campo para atualizar');
 
 export type UpdateManufacturerDTO = z.infer<typeof updateManufacturerSchema>;

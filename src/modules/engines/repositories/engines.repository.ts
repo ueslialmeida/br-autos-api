@@ -11,7 +11,7 @@ export interface EngineFilters {
   manufacturerName?: string;
 }
 
-export type EngineSortField = 'code' | 'displacement' | 'power' | 'torque' | 'createdAt';
+export type EngineSortField = 'code' | 'displacement' | 'createdAt';
 export type SortOrder = 'asc' | 'desc';
 
 export interface EnginePaginationOptions {
@@ -31,8 +31,6 @@ export interface PaginatedEnginesRepositoryResult {
 const sortColumnMap = {
   code: engines.code,
   displacement: engines.displacement,
-  power: engines.power,
-  torque: engines.torque,
   createdAt: engines.createdAt,
 } as const;
 

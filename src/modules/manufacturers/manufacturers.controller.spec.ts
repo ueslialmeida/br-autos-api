@@ -1,5 +1,6 @@
 import { ManufacturersController } from '@modules/manufacturers/manufacturers.controller';
 import type { Request, Response } from 'express';
+import { ZodError } from 'zod';
 
 describe('ManufacturersController', () => {
   const makeServicesMock = () => ({
@@ -55,6 +56,19 @@ describe('ManufacturersController', () => {
       status: 'success',
       data: createdManufacturer,
     });
+  });
+
+  it('deve lançar ZodError quando o nome for inválido no create e no update', async () => {
+    const { controller, services } = makeController();
+    const res = makeResponseMock();
+    const params = { id: '00000000-0000-0000-0000-000000000000' };
+
+    await expect(controller.create({ body: {} } as Request, res)).rejects.toThrow(ZodError);
+    await expect(
+      controller.update({ params, body: { name: '' } } as unknown as Request, res),
+    ).rejects.toThrow(ZodError);
+    expect(services.createManufacturerService.execute).not.toHaveBeenCalled();
+    expect(services.updateManufacturerService.execute).not.toHaveBeenCalled();
   });
 
   it('deve listar fabricantes e retornar status 200', async () => {

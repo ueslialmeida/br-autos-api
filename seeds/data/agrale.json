@@ -1,0 +1,60 @@
+{
+  "engines": [
+    {
+      "key": "cummins-2.8-16v-isf",
+      "manufacturer": "cummins",
+      "code": "Cummins ISF 2.8 16V Turbo",
+      "displacement": 2.8,
+      "fuelType": "Diesel",
+      "valves": 16,
+      "cylinders": 4,
+      "synchronism": "Engrenagens",
+      "aspiration": "Turbo",
+      "sources": [
+        "https://pdf.agrale.com.br/2019/ficha-tecnica/pt/off-road-vehicleagrale-marruaam200-microbus-1/172/"
+      ],
+      "review": "número de válvulas e acionamento não confirmados; outra fonte atribui o AM 200 ao MWM Sprint 2.8"
+    }
+  ],
+  "vehicles": [
+    {
+      "model": "Marruá",
+      "generation": 1,
+      "manufacturer": "agrale",
+      "engine": "mwm-2.8-12v-sprint",
+      "power": 132,
+      "torque": 34.6,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "SUV",
+      "manufacturingPeriodStart": 2004,
+      "manufacturingPeriodEnd": 2007,
+      "description": "Jipe Marruá 2.8 turbodiesel 4x4.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/agrale-marrua-28-turbodiesel-4x4-2007",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/2/models"
+      ]
+    },
+    {
+      "model": "Marruá",
+      "generation": 1,
+      "manufacturer": "agrale",
+      "engine": "cummins-2.8-16v-isf",
+      "power": 150,
+      "torque": 36.7,
+      "layout": "Longitudinal dianteiro",
+      "category": "Médio",
+      "bodyType": "Picape",
+      "manufacturingPeriodStart": 2007,
+      "manufacturingPeriodEnd": 2022,
+      "description": "Marruá AM 200, cabine simples ou dupla; também AM 100 e AM 150.",
+      "sources": [
+        "https://guiacarros.com.br/ficha-carro/agrale-marrua-am-200-28-turbodiesel-4x4-cd-2010",
+        "https://guiacarros.com.br/ficha-carro/agrale-marrua-am-200-28-turbodiesel-4x4-cd-2018",
+        "https://pdf.agrale.com.br/2019/ficha-tecnica/pt/off-road-vehicleagrale-marruaam200-microbus-1/172/",
+        "https://fipe.parallelum.com.br/api/v2/cars/brands/2/models"
+      ],
+      "review": "potência do AM 100 e AM 150 não confirmada; descrita junto com o AM 200"
+    }
+  ]
+}
