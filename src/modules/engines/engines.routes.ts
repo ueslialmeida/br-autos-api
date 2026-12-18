@@ -41,7 +41,7 @@ const enginesRouter = Router();
 enginesRouter.post('/', authMiddleware, (req, res) => controller.create(req, res));
 enginesRouter.get('/', (req, res) => controller.list(req, res));
 enginesRouter.get('/:id', (req, res) => controller.getById(req, res));
-enginesRouter.get('/:code', (req, res) => controller.getByCode(req, res));
+enginesRouter.get('/code/:code', (req, res) => controller.getByCode(req, res));
 enginesRouter.get('/manufacturer/id/:manufacturerId', (req, res) =>
   controller.getByManufacturerId(req, res),
 );

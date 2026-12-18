@@ -146,10 +146,10 @@ registry.registerPath({
   },
 });
 
-// GET /engines/{code}
+// GET /engines/code/{code}
 registry.registerPath({
   method: 'get',
-  path: '/engines/{code}',
+  path: '/engines/code/{code}',
   tags: ['Engines'],
   summary: 'Busca um motor pelo código',
   request: {

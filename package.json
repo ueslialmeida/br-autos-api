@@ -32,7 +32,10 @@
     "deploy:setup": "node dist/db/migrate.js && node dist/db/seed.js && node dist/db/create-admin.js",
     "test": "jest",
     "test:watch": "jest --watch",
-    "test:coverage": "jest --coverage"
+    "test:coverage": "jest --coverage",
+    "test:integration": "playwright test",
+    "test:integration:list": "playwright test --list",
+    "test:integration:report": "playwright show-report"
   },
   "lint-staged": {
     "**/*.{ts,tsx,cy.ts,js,mjs}": [
@@ -42,6 +45,7 @@
   },
   "devDependencies": {
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
+    "@playwright/test": "^1.66.1",
     "@types/bcrypt": "^6.0.0",
     "@types/express": "^5.0.6",
     "@types/jest": "^30.0.0",
