@@ -31,7 +31,7 @@ Designed with a clean modular architecture, strict runtime schema validation, JW
 | Layer                  | Technologies                                                             |
 | ---------------------- | ------------------------------------------------------------------------ |
 | **Runtime & Language** | Node.js, TypeScript                                                      |
-| **Web Framework**      | Express 5, Helmet, Morgan                                                |
+| **Web Framework**      | Express 5, Helmet                                                        |
 | **Database & ORM**     | PostgreSQL, Drizzle ORM, Drizzle Kit                                     |
 | **Validation & Docs**  | Zod, `@asteasolutions/zod-to-openapi`, Swagger UI Express                |
 | **Auth & Logging**     | JSON Web Token (`jsonwebtoken`), bcrypt, Winston                         |
@@ -130,7 +130,7 @@ Required variables:
 
 ### 3. Database Setup
 
-Start PostgreSQL (for example via `docker compose up -d`), then run migrations, optional seed data, and create the initial admin user:
+Start PostgreSQL (for example via `docker compose up -d db`), then run migrations, optional seed data, and create the initial admin user:
 
 ```bash
 npm run db:migrate
@@ -148,6 +148,26 @@ npm run dev
 npm run build
 npm start
 ```
+
+---
+
+## Running with Docker
+
+Set `JWT_SECRET`, `ADMIN_EMAIL` and `ADMIN_PASSWORD` in `.env`, then:
+
+```bash
+# PostgreSQL, migrations and API on http://localhost:3333
+docker compose up --build -d
+
+# First run only: seed data and initial admin user
+docker compose run --rm setup
+
+docker compose logs -f api
+```
+
+The API writes logs only to stdout/stderr (one JSON object per line outside development); set the level with `LOG_LEVEL`. `GET /health` is the liveness probe and `GET /ready` also checks the database.
+
+For production, run `node dist/db/migrate.js` as the release command on each deploy.
 
 ---
 

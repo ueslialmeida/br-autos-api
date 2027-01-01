@@ -52,7 +52,9 @@ export function errorHandler(
 
   // Unexpected errors
   const message = error instanceof Error ? error.message : String(error);
-  logger.error(`Unexpected error: ${message}`);
+  logger.error(`Unexpected error: ${message}`, {
+    stack: error instanceof Error ? error.stack : undefined,
+  });
   res.status(500).json({
     status: 'error',
     message: 'Internal server error',

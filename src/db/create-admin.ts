@@ -1,4 +1,5 @@
 import { db } from '@config/database';
+import logger from '@config/logger';
 import { createUserSchema } from '@modules/users/dtos/index';
 import { UsersRepository } from '@modules/users/repositories/users.repository';
 import { CreateUserService } from '@modules/users/services/index';
@@ -15,20 +16,19 @@ const createAdmin = async () => {
     });
 
     await new CreateUserService(new UsersRepository()).execute(data);
-    console.log('✅ Admin user created successfully.');
+    logger.info('✅ Admin user created successfully.');
   } catch (error) {
     if (error instanceof ConflictError) {
-      console.log('ℹ️  Admin user already exists, nothing to do.');
+      logger.info('ℹ️  Admin user already exists, nothing to do.');
       return;
     }
 
     if (error instanceof ZodError) {
-      console.error('❌ Check ADMIN_NAME, ADMIN_EMAIL and ADMIN_PASSWORD:');
-      error.issues.forEach((issue) =>
-        console.error(`  - ${issue.path.join('.')}: ${issue.message}`),
-      );
+      logger.error('❌ Check ADMIN_NAME, ADMIN_EMAIL and ADMIN_PASSWORD', {
+        issues: error.issues.map((issue) => `${issue.path.join('.')}: ${issue.message}`),
+      });
     } else {
-      console.error('❌ Error creating admin user:', error);
+      logger.error('❌ Error creating admin user', { error: String(error) });
     }
     process.exitCode = 1;
   } finally {
