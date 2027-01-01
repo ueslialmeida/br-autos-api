@@ -1,4 +1,4 @@
-# Local stack. Copy .env.example to .env first (JWT_SECRET is required).
+# Local stack. Copy .env.example to .env first (JWT_SECRET and POSTGRES_PASSWORD are required).
 #   docker compose up --build        database, migrations and API
 #   docker compose run --rm setup    first run only: seed data and admin user
 # POSTGRES_PASSWORD goes inside a connection URL: avoid characters such as @ : / # ?
@@ -8,7 +8,7 @@ x-app: &app
   build: .
 
 x-database-env: &database-env
-  DATABASE_URL: postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@db:5432/${POSTGRES_DB:-br_autos_api}
+  DATABASE_URL: postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:?defina POSTGRES_PASSWORD no arquivo .env}@db:5432/${POSTGRES_DB:-br_autos_api}
   JWT_SECRET: ${JWT_SECRET:?defina JWT_SECRET no arquivo .env}
   LOG_LEVEL: ${LOG_LEVEL:-info}
 
@@ -19,7 +19,7 @@ services:
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-postgres}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?defina POSTGRES_PASSWORD no arquivo .env}
       POSTGRES_DB: ${POSTGRES_DB:-br_autos_api}
     ports:
       - '127.0.0.1:5432:5432'

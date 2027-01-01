@@ -153,7 +153,7 @@ npm start
 
 ## Running with Docker
 
-Set `JWT_SECRET`, `ADMIN_EMAIL` and `ADMIN_PASSWORD` in `.env`, then:
+Set `JWT_SECRET`, `POSTGRES_PASSWORD`, `ADMIN_EMAIL` and `ADMIN_PASSWORD` in `.env`, then:
 
 ```bash
 # PostgreSQL, migrations and API on http://localhost:3333
