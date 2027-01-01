@@ -3,9 +3,10 @@ import { migrate } from 'drizzle-orm/node-postgres/migrator';
 import { Pool } from 'pg';
 
 import { env } from '../config/env';
+import logger from '../config/logger';
 
 const runMigrations = async () => {
-  console.log('🔄 Running migrations...');
+  logger.info('🔄 Running migrations...');
 
   const pool = new Pool({
     connectionString: env.DATABASE_URL,
@@ -18,10 +19,10 @@ const runMigrations = async () => {
 
   try {
     await migrate(db, { migrationsFolder: './drizzle' });
-    console.log('✅ Migrations completed successfully.');
+    logger.info('✅ Migrations completed successfully.');
   } catch (error) {
-    console.error('❌ Error running migrations:', error);
-    process.exit(1);
+    logger.error('❌ Error running migrations', { error: String(error) });
+    process.exitCode = 1;
   } finally {
     await pool.end();
   }

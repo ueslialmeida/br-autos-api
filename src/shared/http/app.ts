@@ -1,3 +1,4 @@
+import { db } from '@config/database';
 import logger from '@config/logger';
 import { openApiDocument } from '@docs/index';
 import { authRouter } from '@modules/auth/auth.routes';
@@ -6,18 +7,18 @@ import { manufacturersRouter } from '@modules/manufacturers/manufacturers.routes
 import { usersRouter } from '@modules/users/users.routes';
 import { vehiclesRouter } from '@modules/vehicles/vehicles.routes';
 import { errorHandler } from '@shared/http/middlewares/error-handler.middleware';
+import { requestLogger } from '@shared/http/middlewares/request-logger.middleware';
 import express from 'express';
 import helmet from 'helmet';
-import morgan from 'morgan';
 import swaggerUi from 'swagger-ui-express';
 
 const app = express();
 
 // Middlewares
+app.use(requestLogger); // First, so rejected bodies are logged too
 app.use(helmet()); // Security headers
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-app.use(morgan('combined', { stream: { write: (message) => logger.info(message.trim()) } })); // HTTP request logging
 
 // API routes
 app.use('/api/v1/manufacturers', manufacturersRouter);
@@ -38,6 +39,17 @@ app.get('/health', (_req, res) => {
     timestamp: new Date().toISOString(),
     uptime: process.uptime(),
   });
+});
+
+// Readiness: only OK when the database answers. /health stays as the liveness probe.
+app.get('/ready', async (_req, res) => {
+  try {
+    await db.$client.query('SELECT 1');
+    res.status(200).json({ status: 'OK' });
+  } catch (error) {
+    logger.error(`Readiness check failed: ${String(error)}`);
+    res.status(503).json({ status: 'UNAVAILABLE' });
+  }
 });
 
 app.get('/api', (_req, res) => {
